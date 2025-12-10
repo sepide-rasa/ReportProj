@@ -1,0 +1,415 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="binPersonalStatus.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>155, 17</value>
+  </metadata>
+  <metadata name="rasaFMSDBDataSet.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>312, 17</value>
+  </metadata>
+  <metadata name="rasaFMSDBDataSet.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>312, 17</value>
+  </metadata>
+  <metadata name="sp_Prs_rptPersonalStatusTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>477, 17</value>
+  </metadata>
+  <metadata name="PersonalStatus.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="PersonalStatus.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="08/31/2015 09:39:50" ReportInfo.Modified="09/16/2015 11:41:35" ReportInfo.CreatorVersion="2015.3.1.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="248, 188, 139"/&gt;
+    &lt;Style Name="Style2" Fill.Color="255, 210, 210"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="sp_Com_tblPictureSelect" ReferenceName="rasaFMSDBDataSet.sp_Com_tblPictureSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldPicture" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldSettingId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="sp_GetReportSigners" ReferenceName="rasaFMSDBDataSet.sp_GetReportSigners" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="t1" DataType="System.String"/&gt;
+      &lt;Column Name="t2" DataType="System.String"/&gt;
+      &lt;Column Name="t3" DataType="System.String"/&gt;
+      &lt;Column Name="t4" DataType="System.String"/&gt;
+      &lt;Column Name="t5" DataType="System.String"/&gt;
+      &lt;Column Name="id" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="sp_Com_tblSettingSelect" ReferenceName="rasaFMSDBDataSet.sp_Com_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldCity" DataType="System.String"/&gt;
+      &lt;Column Name="fldState" DataType="System.String"/&gt;
+      &lt;Column Name="fldShahrdarName" DataType="System.String"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="sp_Prs_rptPersonalStatus" ReferenceName="rasaFMSDBDataSet.sp_Prs_rptPersonalStatus" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldNationalCode" DataType="System.String"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldStatus" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Total Name="count" TotalType="Count" Evaluator="Data1"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9"&gt;
+    &lt;ReportTitleBand Name="ReportTitle1" Width="1047.06" Height="94.5"&gt;
+      &lt;PictureObject Name="Picture1" Left="957.69" Top="-18.9" Width="75.6" Height="75.6" DataColumn="sp_Com_tblPictureSelect.fldPicture"/&gt;
+      &lt;TextObject Name="Text3" Left="33.48" Top="-6.6" Width="139.84" Height="24.57" HorzAlign="Right" Font="RasaFont, 12pt"/&gt;
+      &lt;TextObject Name="Text1" Left="280.55" Top="-0.47" Width="494.32" Height="60.51" Text="[sp_Com_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش پرسنل  پرسنل [sp_Prs_rptPersonalStatus.fldStatus]" HorzAlign="Center" RightToLeft="true" Font="RasaFont, 14pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text4" Left="33.48" Top="17.94" Width="139.84" Height="24.57" HorzAlign="Right" Font="RasaFont, 12pt"/&gt;
+      &lt;TextObject Name="Text2" Left="33.48" Top="33.08" Width="139.84" Height="24.57" Text="صفحه [Page] از [Page#]" HorzAlign="Right" Font="RasaFont, 12pt"/&gt;
+    &lt;/ReportTitleBand&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Top="98.5" Width="1047.06" Height="49.11"&gt;
+      &lt;TableObject Name="Table1" Left="111.42" Top="3.76" Width="824.23" Height="45.35" Fill.Color="248, 188, 139" Style="Style1"&gt;
+        &lt;TableColumn Name="Column1" Width="237.19"/&gt;
+        &lt;TableColumn Name="Column2" Width="249.58"/&gt;
+        &lt;TableColumn Name="Column3" Width="280.69"/&gt;
+        &lt;TableColumn Name="Column4" Width="56.77"/&gt;
+        &lt;TableRow Name="Row1" Height="45.35"&gt;
+          &lt;TableCell Name="Cell1" Border.Lines="All" Text="توضیحات" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell22" Border.Lines="All" Text="کد ملی" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell23" Border.Lines="All" Text="نام ونام خانوادگی" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12.2264156pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell24" Border.Lines="All" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="151.61" Width="1047.06" Height="45.35" DataSource="sp_Prs_rptPersonalStatus"&gt;
+      &lt;TableObject Name="Table2" Left="111.42" Width="824.23" Height="45.35" Border.Lines="All" EvenStyle="Style2"&gt;
+        &lt;TableColumn Name="Column5" Width="237.19"/&gt;
+        &lt;TableColumn Name="Column6" Width="249.58"/&gt;
+        &lt;TableColumn Name="Column7" Width="280.69"/&gt;
+        &lt;TableColumn Name="Column8" Width="56.77"/&gt;
+        &lt;TableRow Name="Row2" Height="45.35"&gt;
+          &lt;TableCell Name="Cell25" Border.Lines="All" Text="[sp_Prs_rptPersonalStatus.fldDesc]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell26" Border.Lines="All" Text="[sp_Prs_rptPersonalStatus.fldNationalCode]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell27" Border.Lines="All" Text="[sp_Prs_rptPersonalStatus.fldName]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell28" Border.Lines="All" Text="[Row#]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="200.96" Width="1047.06" Height="45.35"&gt;
+      &lt;TableObject Name="Table3" Left="111.42" Width="486.77" Height="45.35" Border.Lines="All"&gt;
+        &lt;TableColumn Name="Column9" Width="237.19"/&gt;
+        &lt;TableColumn Name="Column10" Width="249.58"/&gt;
+        &lt;TableRow Name="Row3" Height="45.35"&gt;
+          &lt;TableCell Name="Cell29" Border.Lines="All" Text="[count] نفر" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12.2264156pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell30" Border.Lines="All" Text="جمــــــــــــــــع:" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12.2264156pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/ReportSummaryBand&gt;
+    &lt;PageFooterBand Name="PageFooter1" Top="250.31" Width="1047.06" Height="18.9"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="sp_Com_tblPictureSelectTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 57</value>
+  </metadata>
+  <metadata name="sp_GetReportSignersTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>292, 57</value>
+  </metadata>
+  <metadata name="sp_Com_tblSettingSelectTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>546, 57</value>
+  </metadata>
+  <metadata name="binKosurtBank.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 97</value>
+  </metadata>
+  <metadata name="sp_Pay_rptKosuratBankTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>154, 97</value>
+  </metadata>
+  <metadata name="Rpt_SanadMovaghatKarPardazi.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>421, 97</value>
+  </metadata>
+  <data name="Rpt_SanadMovaghatKarPardazi.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="09/07/2015 11:10:34" ReportInfo.Modified="09/16/2015 11:41:35" ReportInfo.CreatorVersion="2015.3.1.0"&gt;
+  &lt;ScriptText&gt;using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Windows.Forms;
+using System.Drawing;
+using System.Data;
+using FastReport;
+using FastReport.Data;
+using FastReport.Dialog;
+using FastReport.Barcode;
+using FastReport.Table;
+using FastReport.Utils;
+
+namespace FastReport
+{
+  public class ReportScript
+  {
+    
+        int m1;
+    private void ReportSummary1_AfterData(object sender, EventArgs e)
+    {  
+      
+      m1=(int)Report.GetTotalValue(&amp;quot;SumMablagh&amp;quot;);
+     Text5.Text=&amp;quot;مبلغ به حروف :&amp;quot;+ MyLib.NumberTool.Num2Str(Convert.ToUInt32(m1,1))+&amp;quot; ریال&amp;quot;;
+    }
+  }
+  
+}
+&lt;/ScriptText&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="sp_Com_tblPictureSelect" ReferenceName="rasaFMSDBDataSet.sp_Com_tblPictureSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldPicture" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldSettingId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="sp_GetReportSigners" ReferenceName="rasaFMSDBDataSet.sp_GetReportSigners" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="t1" DataType="System.String"/&gt;
+      &lt;Column Name="t2" DataType="System.String"/&gt;
+      &lt;Column Name="t3" DataType="System.String"/&gt;
+      &lt;Column Name="t4" DataType="System.String"/&gt;
+      &lt;Column Name="t5" DataType="System.String"/&gt;
+      &lt;Column Name="id" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="sp_Com_tblSettingSelect" ReferenceName="rasaFMSDBDataSet.sp_Com_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldCity" DataType="System.String"/&gt;
+      &lt;Column Name="fldState" DataType="System.String"/&gt;
+      &lt;Column Name="fldShahrdarName" DataType="System.String"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="ACC_rptSanadMovaghatKarpardazi" ReferenceName="rasaFMSDBDataSet.ACC_rptSanadMovaghatKarpardazi" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldMablagh" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldKosurat" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Total Name="SumMablagh" Expression="[ACC_rptSanadMovaghatKarpardazi.fldMablagh]" Evaluator="Data1"/&gt;
+    &lt;Total Name="SumKosurat" Expression="[ACC_rptSanadMovaghatKarpardazi.fldKosurat]" Evaluator="Data1"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1"&gt;
+    &lt;ReportTitleBand Name="ReportTitle1" Width="718.2"/&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Top="4" Width="718.2" Height="139.85"&gt;
+      &lt;TextObject Name="Text3" Top="9.45" Width="102.04" Height="24.57" HorzAlign="Right" Font="RasaFont, 12pt"/&gt;
+      &lt;TextObject Name="Text4" Top="43.44" Width="102.04" Height="24.57" HorzAlign="Right" Font="RasaFont, 12pt"/&gt;
+      &lt;TextObject Name="Text2" Top="49.13" Width="102.04" Height="24.57" Text="صفحه [Page] از [Page#]" HorzAlign="Right" Font="RasaFont, 12pt"/&gt;
+      &lt;TextObject Name="Text1" Left="122.85" Top="9.45" Width="494.32" Height="60.51" Text="[sp_Com_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;سند هزینه قطعی /علی الحساب&amp;#13;&amp;#10;" HorzAlign="Center" RightToLeft="true" Font="RasaFont, 14pt, style=Bold"/&gt;
+      &lt;PictureObject Name="Picture1" Left="633.15" Width="66.15" Height="75.6" DataColumn="sp_Com_tblPictureSelect.fldPicture"/&gt;
+      &lt;TableObject Name="Table2" Left="3.68" Top="113.4" Width="710.85" Height="26.45"&gt;
+        &lt;TableColumn Name="Column7" Width="71.85"/&gt;
+        &lt;TableColumn Name="Column8" Width="74.79"/&gt;
+        &lt;TableColumn Name="Column9" Width="77.55"/&gt;
+        &lt;TableColumn Name="Column10" Width="316.56"/&gt;
+        &lt;TableColumn Name="Column11" Width="132.3"/&gt;
+        &lt;TableColumn Name="Column12" Width="37.8"/&gt;
+        &lt;TableRow Name="Row2" Height="26.45"&gt;
+          &lt;TableCell Name="Cell27" Border.Lines="All" Text="خالص" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell28" Border.Lines="All" Text="کسورات" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell29" Border.Lines="All" Text="مبلغ" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11.2264156pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell30" Border.Lines="All" Text="شرح" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10.8679247pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell31" Border.Lines="All" Text="گیرنده وجه" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11.8679247pt"/&gt;
+          &lt;TableCell Name="Cell32" Border.Lines="All" Text="ردیف" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10.8679247pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="147.85" Width="718.2" Height="45.35" DataSource="ACC_rptSanadMovaghatKarpardazi"&gt;
+      &lt;TableObject Name="Table1" Left="3.68" Width="710.85" Height="45.35"&gt;
+        &lt;TableColumn Name="Column1" Width="71.85"/&gt;
+        &lt;TableColumn Name="Column2" Width="74.79"/&gt;
+        &lt;TableColumn Name="Column3" Width="77.55"/&gt;
+        &lt;TableColumn Name="Column4" Width="316.56"/&gt;
+        &lt;TableColumn Name="Column5" Width="132.3"/&gt;
+        &lt;TableColumn Name="Column6" Width="37.8"/&gt;
+        &lt;TableRow Name="Row1" Height="45.35"&gt;
+          &lt;TableCell Name="Cell1" Border.Lines="All" Text="([ACC_rptSanadMovaghatKarpardazi.fldMablagh]-[ACC_rptSanadMovaghatKarpardazi.fldKosurat])" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell22" Border.Lines="All" Text="[ACC_rptSanadMovaghatKarpardazi.fldKosurat]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell23" Border.Lines="All" Text="[ACC_rptSanadMovaghatKarpardazi.fldMablagh]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12.2264156pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell24" Border.Lines="All" Text="[ACC_rptSanadMovaghatKarpardazi.fldDesc]" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell25" Border.Lines="All" Text="[ACC_rptSanadMovaghatKarpardazi.fldName]"/&gt;
+          &lt;TableCell Name="Cell26" Border.Lines="All" Text="[Row#]"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="197.2" Width="718.2" Height="92.6" AfterDataEvent="ReportSummary1_AfterData" Guides="28.35,28.35,28.35,28.35"&gt;
+      &lt;TableObject Name="Table3" Left="3.68" Width="710.85" Height="26.45"&gt;
+        &lt;TableColumn Name="Column13" Width="71.85"/&gt;
+        &lt;TableColumn Name="Column14" Width="74.79"/&gt;
+        &lt;TableColumn Name="Column15" Width="77.55"/&gt;
+        &lt;TableColumn Name="Column16" Width="316.56"/&gt;
+        &lt;TableColumn Name="Column17" Width="132.3"/&gt;
+        &lt;TableColumn Name="Column18" Width="37.8"/&gt;
+        &lt;TableRow Name="Row3" Height="26.45"&gt;
+          &lt;TableCell Name="Cell33" Border.Lines="All" Text="([SumMablagh]-[SumKosurat])" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"&gt;
+            &lt;Formats&gt;
+              &lt;NumberFormat UseLocale="false" DecimalDigits="0" NegativePattern="1"/&gt;
+              &lt;GeneralFormat/&gt;
+            &lt;/Formats&gt;
+          &lt;/TableCell&gt;
+          &lt;TableCell Name="Cell34" Border.Lines="All" Text="[SumKosurat]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell35" Border.Lines="All" Text="[SumMablagh]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12.2264156pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell36" Text="جمع" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell37"/&gt;
+          &lt;TableCell Name="Cell38"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;SubreportObject Name="Subreport2" Top="66.15" Width="94.5" Height="18.9" ReportPage="Page3"/&gt;
+      &lt;TextObject Name="Text5" Left="623.7" Top="28.35" Width="94.5" Height="18.9" RightToLeft="true"/&gt;
+    &lt;/ReportSummaryBand&gt;
+    &lt;PageFooterBand Name="PageFooter1" Top="293.8" Width="718.2" Height="18.9"/&gt;
+  &lt;/ReportPage&gt;
+  &lt;ReportPage Name="Page3"&gt;
+    &lt;DataBand Name="Data3" Width="718.2" Height="75.6" Guides="18.9,18.9"&gt;
+      &lt;TableObject Name="Table4" Left="3.38" Top="18.9" Width="711.45" Height="34.01"&gt;
+        &lt;TableColumn Name="Column37" Width="138.51"/&gt;
+        &lt;TableColumn Name="Column38" Width="147.96"/&gt;
+        &lt;TableColumn Name="Column39" Width="138.51"/&gt;
+        &lt;TableColumn Name="Column40" Width="147.96"/&gt;
+        &lt;TableColumn Name="Column41" Width="138.51"/&gt;
+        &lt;TableRow Name="Row4" Height="34.01"&gt;
+          &lt;TableCell Name="Cell57" Text="[sp_GetReportSigners.t5]" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell58" Text="[sp_GetReportSigners.t4]" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell59" Text="[sp_GetReportSigners.t3]" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell60" Text="[sp_GetReportSigners.t2]" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell61" Text="[sp_GetReportSigners.t1]" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/DataBand&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="binُSanadMovaghatKarpardazi.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>652, 97</value>
+  </metadata>
+  <metadata name="aCC_rptSanadMovaghatKarpardaziTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 137</value>
+  </metadata>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>181</value>
+  </metadata>
+</root>

@@ -1,0 +1,929 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="bindingSource1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>47, 9</value>
+  </metadata>
+  <metadata name="dataSetAccounting.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>283, 9</value>
+  </metadata>
+  <metadata name="report24.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>184, 9</value>
+  </metadata>
+  <data name="report24.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" TextQuality="AntiAlias" SmoothGraphics="true" ReportInfo.Created="05/24/2010 10:18:50" ReportInfo.Modified="05/15/2023 13:19:10" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;ScriptText&gt;using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Windows.Forms;
+using System.Drawing;
+using System.Data;
+using FastReport;
+using FastReport.Data;
+using FastReport.Dialog;
+using FastReport.Barcode;
+using FastReport.Table;
+using FastReport.Utils;
+
+namespace FastReport
+{
+  public class ReportScript
+  { 
+
+    private void Data1_AfterData(object sender, EventArgs e)
+    {  
+    }
+  }
+}
+&lt;/ScriptText&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="spr_GetDate" ReferenceName="dataSetAccounting.spr_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.TimeSpan"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_RptCodingStatus" ReferenceName="dataSetAccounting.spr_RptCodingStatus" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldParentTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldMande" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldTypeName" DataType="System.String"/&gt;
+      &lt;Column Name="fldType" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_LogoReportWithUserId" ReferenceName="dataSetAccounting.spr_LogoReportWithUserId" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldImage" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldCityName" DataType="System.String"/&gt;
+      &lt;Column Name="fldStateName" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="Sal" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" RawPaperSize="9" LeftMargin="6.3" TopMargin="6.3" RightMargin="6.3" BottomMargin="6.3" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="746.17" Height="143.88"&gt;
+      &lt;TableObject Name="Table8" Left="3.49" Top="2.51" Width="739.18" Height="97.16"&gt;
+        &lt;TableColumn Name="Column39" Width="171.58"/&gt;
+        &lt;TableColumn Name="Column40" Width="444.85"/&gt;
+        &lt;TableColumn Name="Column41" Width="15.75"/&gt;
+        &lt;TableColumn Name="Column49" Width="107"/&gt;
+        &lt;TableRow Name="Row8" Height="23.91"&gt;
+          &lt;TableCell Name="Cell58" Text="تاریخ چاپ: [spr_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell59" Text="سامانه یکپارچه مالی و اداری&amp;#13;&amp;#10;[spr_LogoReportWithUserId.fldName]&amp;#13;&amp;#10;گزارش وضعیت کدینگ حسابداری" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell60" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell71" RowSpan="4"&gt;
+            &lt;PictureObject Name="Picture2" Left="14.39" Top="7.18" Width="80.89" Height="80.9" DataColumn="spr_LogoReportWithUserId.fldImage"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row2" Height="24.67"&gt;
+          &lt;TableCell Name="Cell6" Text="ساعت چاپ: [spr_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell7" RightToLeft="true"/&gt;
+          &lt;TableCell Name="Cell8"/&gt;
+          &lt;TableCell Name="Cell72"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row3" Height="23.91"&gt;
+          &lt;TableCell Name="Cell11" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell12" RightToLeft="true"/&gt;
+          &lt;TableCell Name="Cell13"/&gt;
+          &lt;TableCell Name="Cell73"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row9" Height="24.67"&gt;
+          &lt;TableCell Name="Cell61" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell62" RightToLeft="true"/&gt;
+          &lt;TableCell Name="Cell63"/&gt;
+          &lt;TableCell Name="Cell74"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table1" Left="24.99" Top="116.68" Width="696.18" Height="27.2" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true"&gt;
+        &lt;TableColumn Name="Column1" Width="120.67"/&gt;
+        &lt;TableColumn Name="Column2" Width="103.82"/&gt;
+        &lt;TableColumn Name="Column3" Width="275.42"/&gt;
+        &lt;TableColumn Name="Column4" Width="126.37"/&gt;
+        &lt;TableColumn Name="Column56" Width="69.9"/&gt;
+        &lt;TableRow Name="Row1" Height="27.2"&gt;
+          &lt;TableCell Name="Cell1" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="مانده حساب" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell2" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ماهیت" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell3" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="عنوان کدینگ پدر" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell4" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="عنوان کدینگ" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell101" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="147.88" Width="746.17" Height="27.2" CanGrow="true" AfterDataEvent="Data1_AfterData" DataSource="spr_RptCodingStatus"&gt;
+      &lt;TableObject Name="Table9" Left="24.99" Width="696.18" Height="27.2" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" EvenStyle="Style1"&gt;
+        &lt;TableColumn Name="Column57" Width="120.67"/&gt;
+        &lt;TableColumn Name="Column58" Width="103.82"/&gt;
+        &lt;TableColumn Name="Column59" Width="275.42"/&gt;
+        &lt;TableColumn Name="Column60" Width="126.37"/&gt;
+        &lt;TableColumn Name="Column61" Width="69.9"/&gt;
+        &lt;TableRow Name="Row10" Height="27.2"&gt;
+          &lt;TableCell Name="Cell102" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingStatus.fldMande]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="0" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell103" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingStatus.fldTypeName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell104" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingStatus.fldParentTitle]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell105" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingStatus.fldTitle]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell106" Border.Lines="All" Fill.Color="White" Text="[Row#]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/DataBand&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="spr_RptCodingStatusTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>438, 9</value>
+  </metadata>
+  <metadata name="RptSanadHesabdari.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>676, 9</value>
+  </metadata>
+  <data name="RptSanadHesabdari.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" TextQuality="AntiAlias" SmoothGraphics="true" ReportInfo.Created="05/24/2010 10:18:50" ReportInfo.Modified="05/15/2023 13:19:10" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;ScriptText&gt;using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Windows.Forms;
+using System.Drawing;
+using System.Data;
+using FastReport;
+using FastReport.Data;
+using FastReport.Dialog;
+using FastReport.Barcode;
+using FastReport.Table;
+using FastReport.Utils;
+
+namespace FastReport
+{
+  public class ReportScript
+  { 
+
+   
+
+    private void PageHeader1_AfterData(object sender, EventArgs e)
+    {
+      if(((String)Report.GetColumnValue(&amp;quot;spr_RptPrintDocument.fldArchiveNum&amp;quot;))!=&amp;quot;&amp;quot; ) {
+           Text12.Text=&amp;quot;شماره بایگانی: &amp;quot;+((String)Report.GetColumnValue(&amp;quot;spr_RptPrintDocument.fldArchiveNum&amp;quot;));
+      }
+      
+      if( ((String)Report.GetColumnValue(&amp;quot;spr_RptPrintDocument.fldShomareFaree&amp;quot;))!=&amp;quot;&amp;quot;){
+           Text13.Text=&amp;quot;شماره فرعی: &amp;quot;+((String)Report.GetColumnValue(&amp;quot;spr_RptPrintDocument.fldShomareFaree&amp;quot;));
+      }
+      if(((String)Report.GetColumnValue(&amp;quot;spr_RptPrintDocument.fldModuleErsalName&amp;quot;))!=&amp;quot;&amp;quot;){
+        Cell62.Text=&amp;quot;مرجع &amp;quot;+((String)Report.GetColumnValue(&amp;quot;spr_RptPrintDocument.fldModuleErsalName&amp;quot;));
+      }
+    }
+
+    private void Data1_AfterData(object sender, EventArgs e)
+    {
+      if(((Int32)Report.GetColumnValue(&amp;quot;spr_RptPrintDocument.fldType&amp;quot;))==1){
+        Line1.Visible=true;
+      }
+      else
+         Line1.Visible=false;
+    }
+  }
+}
+&lt;/ScriptText&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="spr_GetDate" ReferenceName="dataSetAccounting.spr_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.TimeSpan"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_LogoReportWithUserId" ReferenceName="dataSetAccounting.spr_LogoReportWithUserId" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldImage" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldCityName" DataType="System.String"/&gt;
+      &lt;Column Name="fldStateName" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_RptPrintDocument" ReferenceName="dataSetAccounting.spr_RptPrintDocument" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDocumentNum" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTarikhDocument" DataType="System.String"/&gt;
+      &lt;Column Name="fldTypeName" DataType="System.String"/&gt;
+      &lt;Column Name="fldDescriptionDocu" DataType="System.String"/&gt;
+      &lt;Column Name="fldTypeSanadName" DataType="System.String"/&gt;
+      &lt;Column Name="fldCode" DataType="System.String"/&gt;
+      &lt;Column Name="fldDescriptionCoding" DataType="System.String"/&gt;
+      &lt;Column Name="fldMablaghJoz" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldBedehkar" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldBestankar" DataType="System.String"/&gt;
+      &lt;Column Name="fldNameParvande" DataType="System.String"/&gt;
+      &lt;Column Name="fldDescription" DataType="System.String"/&gt;
+      &lt;Column Name="fldAtfNum" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldArchiveNum" DataType="System.String"/&gt;
+      &lt;Column Name="fldShomareFaree" DataType="System.String"/&gt;
+      &lt;Column Name="fldModuleErsalName" DataType="System.String"/&gt;
+      &lt;Column Name="fldBestankarInt" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldorder" DataType="System.Int16"/&gt;
+      &lt;Column Name="bed_sum" DataType="System.Int64"/&gt;
+      &lt;Column Name="bes_sum" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldType" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="Sal" DataType="System.String"/&gt;
+    &lt;Total Name="Bedehkar" Expression="[spr_RptPrintDocument.fldBedehkar]" Evaluator="Data1" PrintOn="ReportSummary1"/&gt;
+    &lt;Total Name="Bestankar" Expression="[spr_RptPrintDocument.fldBestankarInt]" Evaluator="Data1" PrintOn="ReportSummary1"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9" LeftMargin="6.3" TopMargin="6.3" RightMargin="6.3" BottomMargin="6.3" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="1075.03" Height="165.16" AfterDataEvent="PageHeader1_AfterData"&gt;
+      &lt;TableObject Name="Table8" Left="5.58" Top="2.51" Width="1063.87" Height="102.8"&gt;
+        &lt;TableColumn Name="Column39" Width="200.34"/&gt;
+        &lt;TableColumn Name="Column40" Width="444.85"/&gt;
+        &lt;TableColumn Name="Column41" Width="247.82"/&gt;
+        &lt;TableColumn Name="Column49" Width="170.86"/&gt;
+        &lt;TableRow Name="Row8" Height="25.32"&gt;
+          &lt;TableCell Name="Cell58" Text="تاریخ چاپ: [spr_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell59" Text="سامانه یکپارچه مالی و اداری&amp;#13;&amp;#10;" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 16pt, style=Bold" ColSpan="2"/&gt;
+          &lt;TableCell Name="Cell60" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell71" RowSpan="4"&gt;
+            &lt;PictureObject Name="Picture2" Left="78.26" Top="10.19" Width="80.89" Height="80.9" DataColumn="spr_LogoReportWithUserId.fldImage"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row2" Height="26.08"&gt;
+          &lt;TableCell Name="Cell6" Text="ساعت چاپ: [spr_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell7" Text="[spr_LogoReportWithUserId.fldName]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 14pt, style=Bold" ColSpan="2"/&gt;
+          &lt;TableCell Name="Cell8" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell72"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row3" Height="25.32"&gt;
+          &lt;TableCell Name="Cell11" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell12" Text="سند حسابداری ([spr_RptPrintDocument.fldTypeSanadName]-[spr_RptPrintDocument.fldTypeName])" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold" ColSpan="2"/&gt;
+          &lt;TableCell Name="Cell13" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell73"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row9" Height="26.08"&gt;
+          &lt;TableCell Name="Cell61" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell62" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold" ColSpan="2"/&gt;
+          &lt;TableCell Name="Cell63" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell74"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table1" Left="5.94" Top="137.96" Width="1063.17" Height="27.2" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true"&gt;
+        &lt;TableColumn Name="Column1" Width="137.3"/&gt;
+        &lt;TableColumn Name="Column2" Width="125.74"/&gt;
+        &lt;TableColumn Name="Column3" Width="115.16"/&gt;
+        &lt;TableColumn Name="Column4" Width="335.02"/&gt;
+        &lt;TableColumn Name="Column56" Width="206.31"/&gt;
+        &lt;TableColumn Name="Column62" Width="96.38"/&gt;
+        &lt;TableColumn Name="Column69" Width="47.26"/&gt;
+        &lt;TableRow Name="Row1" Height="27.2"&gt;
+          &lt;TableCell Name="Cell1" Border.Lines="All" Fill.Color="White" Text="بستانکار" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell2" Border.Lines="All" Fill.Color="White" Text="بدهکار" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell3" Border.Lines="All" Fill.Color="White" Text="مبلغ جزء" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell4" Border.Lines="All" Fill.Color="White" Text="شرح سند" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell101" Border.Lines="All" Fill.Color="White" Text="عنوان حساب" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 13pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell107" Border.Lines="All" Fill.Color="White" Text="کد حساب" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 13pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell114" Border.Lines="All" Fill.Color="White" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 13pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TextObject Name="Text9" Left="914.85" Top="110.76" Width="151.16" Height="24.57" Text="شماره سند: [spr_RptPrintDocument.fldDocumentNum]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 14pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text10" Left="712.87" Top="111.17" Width="196.13" Height="24.57" Text="تاریخ سند: [spr_RptPrintDocument.fldTarikhDocument]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 14pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text11" Left="537.46" Top="111.17" Width="170.47" Height="24.94" Text="شماره عطف: [spr_RptPrintDocument.fldAtfNum]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text12" Left="362.93" Top="110.75" Width="172.36" Height="25.7" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text13" Left="170.91" Top="111.13" Width="190.09" Height="24.18" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="169.16" Width="1075.03" Height="32.83" CanGrow="true" AfterDataEvent="Data1_AfterData" DataSource="spr_RptPrintDocument"&gt;
+      &lt;TextObject Name="Text2" Left="142.93" Width="125.87" Height="29.86" Border.Lines="All" CanGrow="true" GrowToBottom="true" Text="[spr_RptPrintDocument.fldBedehkar]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="0" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text3" Left="384.47" Width="334.47" Height="29.86" Border.Lines="All" CanGrow="true" GrowToBottom="true" Text="[spr_RptPrintDocument.fldDescription]" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text4" Left="718.98" Width="205.53" Height="29.86" Border.Lines="Left, Top, Bottom" CanGrow="true" GrowToBottom="true" Text="[spr_RptPrintDocument.fldDescriptionCoding]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text5" Left="924.96" Width="97.15" Height="29.86" Border.Lines="All" CanGrow="true" GrowToBottom="true" Text="[spr_RptPrintDocument.fldCode]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text6" Left="1022.05" Width="47.28" Height="29.86" Border.Lines="All" CanGrow="true" GrowToBottom="true" Text="[Row#]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text7" Left="269.5" Width="114.94" Height="29.86" Border.Lines="All" CanGrow="true" GrowToBottom="true" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="0" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text14" Left="6.47" Width="137.58" Height="29.86" Border.Lines="Left, Top, Bottom" CanGrow="true" GrowToBottom="true" Text="[spr_RptPrintDocument.fldBestankar]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="0" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;LineObject Name="Line1" Left="6.05" Top="32.83" Width="1063.48" Visible="false" Border.Width="4" CanGrow="true"/&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="205.99" Width="1075.03" Height="30.24" CanGrow="true"&gt;
+      &lt;TableObject Name="Table9" Left="5.66" Top="3.04" Width="378.16" Height="27.2" Border.Lines="Left, Right, Bottom" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true"&gt;
+        &lt;TableColumn Name="Column63" Width="137.3"/&gt;
+        &lt;TableColumn Name="Column64" Width="125.74"/&gt;
+        &lt;TableColumn Name="Column65" Width="115.12"/&gt;
+        &lt;TableRow Name="Row10" Height="27.2"&gt;
+          &lt;TableCell Name="Cell108" Border.Lines="Left, Right, Bottom" Fill.Color="White" Text="[Bestankar]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell109" Border.Lines="Left, Right, Bottom" Fill.Color="White" Text="[Bedehkar]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell110" Border.Lines="Left, Right, Bottom" Fill.Color="White" Text="جـــــــمع" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TextObject Name="Text8" Left="389.36" Top="1.86" Width="681.37" Height="26.08" CanGrow="true" GrowToBottom="true" Text="شرح سند: [spr_RptPrintDocument.fldDescriptionDocu]" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+    &lt;/ReportSummaryBand&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="RptDaftarRozname.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>844, 9</value>
+  </metadata>
+  <data name="RptDaftarRozname.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" TextQuality="AntiAlias" SmoothGraphics="true" ReportInfo.Created="05/24/2010 10:18:50" ReportInfo.Modified="05/15/2023 13:19:10" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;ScriptText&gt;using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Windows.Forms;
+using System.Drawing;
+using System.Data;
+using FastReport;
+using FastReport.Data;
+using FastReport.Dialog;
+using FastReport.Barcode;
+using FastReport.Table;
+using FastReport.Utils;
+
+namespace FastReport
+{
+  public class ReportScript
+  { 
+
+    private void Data1_AfterData(object sender, EventArgs e)
+    {  
+    }
+  }
+}
+&lt;/ScriptText&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="spr_GetDate" ReferenceName="dataSetAccounting.spr_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.TimeSpan"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_LogoReportWithUserId" ReferenceName="dataSetAccounting.spr_LogoReportWithUserId" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldImage" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldCityName" DataType="System.String"/&gt;
+      &lt;Column Name="fldStateName" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_RptDaftarRoozName" ReferenceName="dataSetAccounting.spr_RptDaftarRoozName" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldid" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDocumentNum" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDescriptionDocu" DataType="System.String"/&gt;
+      &lt;Column Name="fldTarikhDocument" DataType="System.String"/&gt;
+      &lt;Column Name="fldBedehkar" DataType="System.String"/&gt;
+      &lt;Column Name="fldBestankar" DataType="System.String"/&gt;
+      &lt;Column Name="fldDescriptionBedehkar" DataType="System.String"/&gt;
+      &lt;Column Name="fldDescriptionBestankar" DataType="System.String"/&gt;
+      &lt;Column Name="fldBedehkar_sum" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldBestankar_sum" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldTotal" DataType="System.Int64"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="Sal" DataType="System.String"/&gt;
+    &lt;Parameter Name="AzTarikh" DataType="System.String"/&gt;
+    &lt;Parameter Name="TaTarikh" DataType="System.String"/&gt;
+    &lt;Total Name="Bedehkar" Expression="[spr_RptDaftarRoozName.fldBedehkar_sum]" Evaluator="Data1" PrintOn="ReportSummary1"/&gt;
+    &lt;Total Name="Bestankar" Expression="[spr_RptDaftarRoozName.fldBestankar_sum]" Evaluator="Data1" PrintOn="ReportSummary1"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" RawPaperSize="9" LeftMargin="6.3" TopMargin="6.3" RightMargin="6.3" BottomMargin="6.3" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="746.17" Height="156.72"&gt;
+      &lt;TableObject Name="Table8" Left="3.49" Top="2.51" Width="739.18" Height="97.16"&gt;
+        &lt;TableColumn Name="Column39" Width="171.58"/&gt;
+        &lt;TableColumn Name="Column40" Width="444.85"/&gt;
+        &lt;TableColumn Name="Column41" Width="15.75"/&gt;
+        &lt;TableColumn Name="Column49" Width="107"/&gt;
+        &lt;TableRow Name="Row8" Height="23.91"&gt;
+          &lt;TableCell Name="Cell58" Text="تاریخ چاپ: [spr_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell59" Text="سامانه یکپارچه مالی و اداری&amp;#13;&amp;#10;[spr_LogoReportWithUserId.fldName]&amp;#13;&amp;#10;دفتر روزنامه از تاریخ [AzTarikh] تا تاریخ [TaTarikh]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell60" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell71" RowSpan="4"&gt;
+            &lt;PictureObject Name="Picture2" Left="14.39" Top="7.18" Width="80.89" Height="80.9" DataColumn="spr_LogoReportWithUserId.fldImage"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row2" Height="24.67"&gt;
+          &lt;TableCell Name="Cell6" Text="ساعت چاپ: [spr_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell7" RightToLeft="true"/&gt;
+          &lt;TableCell Name="Cell8"/&gt;
+          &lt;TableCell Name="Cell72"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row3" Height="23.91"&gt;
+          &lt;TableCell Name="Cell11" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell12" RightToLeft="true"/&gt;
+          &lt;TableCell Name="Cell13"/&gt;
+          &lt;TableCell Name="Cell73"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row9" Height="24.67"&gt;
+          &lt;TableCell Name="Cell61" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell62" RightToLeft="true"/&gt;
+          &lt;TableCell Name="Cell63"/&gt;
+          &lt;TableCell Name="Cell74"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table1" Left="3.64" Top="116.68" Width="738.89" Height="40.04" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true"&gt;
+        &lt;TableColumn Name="Column1" Width="104.43"/&gt;
+        &lt;TableColumn Name="Column2" Width="103.82"/&gt;
+        &lt;TableColumn Name="Column3" Width="40.74"/&gt;
+        &lt;TableColumn Name="Column4" Width="306.24"/&gt;
+        &lt;TableColumn Name="Column56" Width="105.8"/&gt;
+        &lt;TableColumn Name="Column62" Width="77.86"/&gt;
+        &lt;TableRow Name="Row1" Height="40.04"&gt;
+          &lt;TableCell Name="Cell1" Border.Lines="All" Fill.Color="White" Text="بستانکار" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell2" Border.Lines="All" Fill.Color="White" Text="بدهکار" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell3" Border.Lines="All" Fill.Color="White" Text="عطف" HorzAlign="Center" VertAlign="Center" Angle="270" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell4" Border.Lines="All" Fill.Color="White" Text="شرح" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell101" Border.Lines="All" Fill.Color="White" Text="تاریخ" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell107" Border.Lines="All" Fill.Color="White" Text="شماره سند حسابداری" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="160.72" Width="746.17" Height="67.64" CanGrow="true" AfterDataEvent="Data1_AfterData" DataSource="spr_RptDaftarRoozName"&gt;
+      &lt;TextObject Name="Text1" Left="4.14" Width="103.95" Height="23.45" Border.Lines="Left, Right, Top" CanGrow="true" GrowToBottom="true" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text2" Left="108.49" Width="103.56" Height="21.93" Border.Lines="Left, Right, Top" CanGrow="true" GrowToBottom="true" Text="[spr_RptDaftarRoozName.fldBedehkar]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text3" Left="253.28" Width="306.14" Height="23.06" Border.Lines="Left, Right, Top" CanGrow="true" GrowToBottom="true" Text="[spr_RptDaftarRoozName.fldDescriptionBedehkar]" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text4" Left="212.05" Width="40.86" Height="67.25" Border.Lines="All" CanGrow="true" GrowToBottom="true" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text5" Left="559.41" Width="105.45" Height="66.91" Border.Lines="All" CanGrow="true" GrowToBottom="true" Text="[spr_RptDaftarRoozName.fldTarikhDocument]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text6" Left="664.53" Width="77.47" Height="67.64" Border.Lines="All" CanGrow="true" GrowToBottom="true" Text="[spr_RptDaftarRoozName.fldDocumentNum]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text7" Left="252.57" Top="23.43" Width="306.14" Height="23.06" Border.Lines="Left, Right" CanGrow="true" GrowToBottom="true" EvenStyle="Style1" Text="[spr_RptDaftarRoozName.fldDescriptionBestankar]" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text8" Left="253.28" Top="46.1" Width="306.14" Height="20.79" Border.Lines="Left, Right, Bottom" CanGrow="true" GrowToBottom="true" Text="[spr_RptDaftarRoozName.fldDescriptionDocu]" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text9" Left="3.84" Top="22.32" Width="103.95" Height="21.56" Border.Lines="Left, Right" CanGrow="true" GrowToBottom="true" Text="[spr_RptDaftarRoozName.fldBestankar]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text10" Left="108.19" Top="22.32" Width="103.56" Height="21.93" Border.Lines="Left, Right" CanGrow="true" GrowToBottom="true" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text11" Left="3.8" Top="44.96" Width="103.95" Height="21.56" Border.Lines="Left, Right, Bottom" CanGrow="true" GrowToBottom="true" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text12" Left="108.15" Top="44.96" Width="103.56" Height="21.93" Border.Lines="Left, Right, Bottom" CanGrow="true" GrowToBottom="true" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="232.36" Width="746.17" Height="24.55"&gt;
+      &lt;TableObject Name="Table9" Left="3.64" Width="738.89" Height="24.55" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true"&gt;
+        &lt;TableColumn Name="Column63" Width="104.43"/&gt;
+        &lt;TableColumn Name="Column64" Width="103.82"/&gt;
+        &lt;TableColumn Name="Column65" Width="40.74"/&gt;
+        &lt;TableColumn Name="Column66" Width="306.24"/&gt;
+        &lt;TableColumn Name="Column67" Width="105.8"/&gt;
+        &lt;TableColumn Name="Column68" Width="77.86"/&gt;
+        &lt;TableRow Name="Row10" Height="24.55"&gt;
+          &lt;TableCell Name="Cell108" Border.Lines="All" Fill.Color="White" Text="[Bestankar]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell109" Border.Lines="All" Fill.Color="White" Text="[Bedehkar]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell110" Border.Lines="All" Fill.Color="White" Text="جـــــــــــــــــمع" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold" ColSpan="4"/&gt;
+          &lt;TableCell Name="Cell111" Border.Lines="All" Fill.Color="White" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell112" Border.Lines="All" Fill.Color="White" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell113" Border.Lines="All" Fill.Color="White" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/ReportSummaryBand&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="report1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>999, 9</value>
+  </metadata>
+  <data name="report1.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" TextQuality="AntiAlias" SmoothGraphics="true" ReportInfo.Created="05/24/2010 10:18:50" ReportInfo.Modified="05/15/2023 13:19:10" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;ScriptText&gt;using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Windows.Forms;
+using System.Drawing;
+using System.Data;
+using FastReport;
+using FastReport.Data;
+using FastReport.Dialog;
+using FastReport.Barcode;
+using FastReport.Table;
+using FastReport.Utils;
+
+namespace FastReport
+{
+  public class ReportScript
+  { 
+
+   
+
+    private void PageHeader1_AfterData(object sender, EventArgs e)
+    {
+     
+    }
+
+    private void Data1_AfterData(object sender, EventArgs e)
+    {
+    }
+  }
+}
+&lt;/ScriptText&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="spr_GetDate" ReferenceName="dataSetAccounting.spr_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.TimeSpan"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_LogoReportWithUserId" ReferenceName="dataSetAccounting.spr_LogoReportWithUserId" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldImage" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldCityName" DataType="System.String"/&gt;
+      &lt;Column Name="fldStateName" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_RptCodingTurnover_Tarikh" ReferenceName="dataSetAccounting.spr_RptCodingTurnover_Tarikh" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldParentTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldMande_t" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldBedehkar" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldBestankar" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldBedehkar_t" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldBestankar_t" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldTypeName_t" DataType="System.String"/&gt;
+      &lt;Column Name="fldType" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDocumentNum" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDescriptionDocu" DataType="System.String"/&gt;
+      &lt;Column Name="fldDocument_HedearId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldParvande" DataType="System.String"/&gt;
+      &lt;Column Name="fldTarikhDocument" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="Sal" DataType="System.String"/&gt;
+    &lt;Parameter Name="Mah" DataType="System.String"/&gt;
+    &lt;Parameter Name="AzTarikh" DataType="System.String"/&gt;
+    &lt;Parameter Name="TaTarikh" DataType="System.String"/&gt;
+    &lt;Total Name="TotalBedehkar" Expression="[spr_RptCodingTurnover.fldBedehkar]" Evaluator="Data1"/&gt;
+    &lt;Total Name="TotalBestankar" Expression="[spr_RptCodingTurnover.fldBestankar]" Evaluator="Data1"/&gt;
+    &lt;Total Name="TotalMande" Expression="[spr_RptCodingTurnover.fldMande_t]" Evaluator="Data1"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9" LeftMargin="6.3" TopMargin="6.3" RightMargin="6.3" BottomMargin="6.3" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="1075.03" Height="174.16" Fill.Color="White" AfterDataEvent="PageHeader1_AfterData" Guides="175.77"&gt;
+      &lt;TableObject Name="Table8" Left="16.45" Top="2.51" Width="1043.66" Height="102.8"&gt;
+        &lt;TableColumn Name="Column39" Width="172.75"/&gt;
+        &lt;TableColumn Name="Column40" MaxWidth="768.85" Width="768.85"/&gt;
+        &lt;TableColumn Name="Column41" MaxWidth="0" Width="0"/&gt;
+        &lt;TableColumn Name="Column49" Width="102.06"/&gt;
+        &lt;TableRow Name="Row8" Height="25.32"&gt;
+          &lt;TableCell Name="Cell58" Text="تاریخ چاپ: [spr_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell59" Text="سامانه یکپارچه مالی و اداری&amp;#13;&amp;#10;" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 16pt, style=Bold" ColSpan="2"/&gt;
+          &lt;TableCell Name="Cell60" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell71" HorzAlign="Center" VertAlign="Center" RowSpan="4"&gt;
+            &lt;PictureObject Name="Picture2" Left="13.28" Top="9.43" Width="80.89" Height="80.9" DataColumn="spr_LogoReportWithUserId.fldImage"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row2" Height="26.08"&gt;
+          &lt;TableCell Name="Cell6" Text="ساعت چاپ: [spr_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell7" Text="[spr_LogoReportWithUserId.fldName]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 14pt, style=Bold" ColSpan="2"/&gt;
+          &lt;TableCell Name="Cell8" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell72"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row3" Height="25.32"&gt;
+          &lt;TableCell Name="Cell11" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell12" Fill.Color="White" Text="گزارش جامع تراز از تاریخ [AzTarikh] تا تاریخ [TaTarikh]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold" ColSpan="2"/&gt;
+          &lt;TableCell Name="Cell13" Fill.Color="White" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell73"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row9" Height="26.08"&gt;
+          &lt;TableCell Name="Cell61" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell62" Fill.Color="White" Text="سال مالی [Sal]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold" ColSpan="2"/&gt;
+          &lt;TableCell Name="Cell63" Fill.Color="White" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell74"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table1" Left="15.67" Top="141.29" Width="1043.69" Height="32.87" Border.Lines="Left, Right" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true"&gt;
+        &lt;TableColumn Name="Column1" Width="129.96"/&gt;
+        &lt;TableColumn Name="Column2" Width="129.96"/&gt;
+        &lt;TableColumn Name="Column3" Width="129.96"/&gt;
+        &lt;TableColumn Name="Column4" Width="198.75"/&gt;
+        &lt;TableColumn Name="Column56" Width="208.96"/&gt;
+        &lt;TableColumn Name="Column118" Width="110.3"/&gt;
+        &lt;TableColumn Name="Column88" Width="67.96"/&gt;
+        &lt;TableColumn Name="Column89" Width="67.84"/&gt;
+        &lt;TableRow Name="Row1" Height="32.87"&gt;
+          &lt;TableCell Name="Cell1" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="مانده" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell2" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="بستانکار" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell3" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="بدهکار" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell4" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام پرونده" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell101" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="شرح سند" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell173" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="تاریخ" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell143" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="شماره سند" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell144" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="178.16" Width="1075.03" Height="23.79" CanGrow="true" AfterDataEvent="Data1_AfterData" DataSource="spr_RptCodingTurnover_Tarikh"&gt;
+      &lt;TableObject Name="Table13" Left="15.5" Top="-0.76" Width="1044.03" Height="23.79" Border.Lines="Left, Right" Fill.Color="White"&gt;
+        &lt;TableColumn Name="Column104" Width="130.03"/&gt;
+        &lt;TableColumn Name="Column105" Width="130.03"/&gt;
+        &lt;TableColumn Name="Column106" Width="130.03"/&gt;
+        &lt;TableColumn Name="Column107" Width="198.83"/&gt;
+        &lt;TableColumn Name="Column108" Width="209.03"/&gt;
+        &lt;TableColumn Name="Column119" Width="110.38"/&gt;
+        &lt;TableColumn Name="Column109" Width="68.04"/&gt;
+        &lt;TableColumn Name="Column110" Width="67.66"/&gt;
+        &lt;TableRow Name="Row16" Height="23.79"&gt;
+          &lt;TableCell Name="Cell159" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingTurnover_Tarikh.fldMande_t]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell160" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingTurnover_Tarikh.fldBestankar]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell161" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingTurnover_Tarikh.fldBedehkar]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell162" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingTurnover_Tarikh.fldParvande]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell163" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingTurnover_Tarikh.fldDescriptionDocu]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell174" Border.Lines="All" Text="[spr_RptCodingTurnover_Tarikh.fldTarikhDocument]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell164" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingTurnover_Tarikh.fldDocumentNum]" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell165" Border.Lines="All" Fill.Color="White" Text="[Row#]" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/DataBand&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="report2.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>1091, 9</value>
+  </metadata>
+  <data name="report2.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" TextQuality="AntiAlias" SmoothGraphics="true" ReportInfo.Created="05/24/2010 10:18:50" ReportInfo.Modified="05/15/2023 13:19:10" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;ScriptText&gt;using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Windows.Forms;
+using System.Drawing;
+using System.Data;
+using FastReport;
+using FastReport.Data;
+using FastReport.Dialog;
+using FastReport.Barcode;
+using FastReport.Table;
+using FastReport.Utils;
+
+namespace FastReport
+{
+  public class ReportScript
+  { 
+
+   
+
+    private void PageHeader1_AfterData(object sender, EventArgs e)
+    {
+     
+    }
+
+    private void Data1_AfterData(object sender, EventArgs e)
+    {
+    }
+  }
+}
+&lt;/ScriptText&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="spr_GetDate" ReferenceName="dataSetAccounting.spr_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.TimeSpan"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_LogoReportWithUserId" ReferenceName="dataSetAccounting.spr_LogoReportWithUserId" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldImage" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldCityName" DataType="System.String"/&gt;
+      &lt;Column Name="fldStateName" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_RptCodingTurnover_Tarikh" ReferenceName="dataSetAccounting.spr_RptCodingTurnover_Tarikh" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldParentTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldMande_t" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldBedehkar" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldBestankar" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldBedehkar_t" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldBestankar_t" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldTypeName_t" DataType="System.String"/&gt;
+      &lt;Column Name="fldType" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDocumentNum" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDescriptionDocu" DataType="System.String"/&gt;
+      &lt;Column Name="fldDocument_HedearId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldParvande" DataType="System.String"/&gt;
+      &lt;Column Name="fldTarikhDocument" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="Sal" DataType="System.String"/&gt;
+    &lt;Parameter Name="Mah" DataType="System.String"/&gt;
+    &lt;Parameter Name="AzTarikh" DataType="System.String"/&gt;
+    &lt;Parameter Name="TaTarikh" DataType="System.String"/&gt;
+    &lt;Total Name="TotalBedehkar" Expression="[spr_RptCodingTurnover_Tarikh.fldBedehkar]" Evaluator="Data1" PrintOn="ReportSummary1"/&gt;
+    &lt;Total Name="TotalBestankar" Expression="[spr_RptCodingTurnover_Tarikh.fldBestankar]" Evaluator="Data1" PrintOn="ReportSummary1"/&gt;
+    &lt;Total Name="TotalMande" Expression="[spr_RptCodingTurnover_Tarikh.fldMande_t]" Evaluator="Data1" PrintOn="ReportSummary1"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" RawPaperSize="9" LeftMargin="6.3" TopMargin="6.3" RightMargin="6.3" BottomMargin="6.3" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="746.17" Height="174.16" Fill.Color="White" AfterDataEvent="PageHeader1_AfterData" Guides="175.77"&gt;
+      &lt;TableObject Name="Table8" Left="5.38" Top="2.51" Width="735.41" Height="102.8"&gt;
+        &lt;TableColumn Name="Column39" Width="172.75"/&gt;
+        &lt;TableColumn Name="Column40" Width="459.58"/&gt;
+        &lt;TableColumn Name="Column41" Width="1"/&gt;
+        &lt;TableColumn Name="Column49" Width="102.08"/&gt;
+        &lt;TableRow Name="Row8" Height="25.32"&gt;
+          &lt;TableCell Name="Cell58" Text="تاریخ چاپ: [spr_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell59" Text="سامانه یکپارچه مالی و اداری&amp;#13;&amp;#10;" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 16pt, style=Bold" ColSpan="2"/&gt;
+          &lt;TableCell Name="Cell60" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell71" RowSpan="4"&gt;
+            &lt;PictureObject Name="Picture2" Left="13.28" Top="9.43" Width="80.89" Height="80.9" DataColumn="spr_LogoReportWithUserId.fldImage"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row2" Height="26.08"&gt;
+          &lt;TableCell Name="Cell6" Text="ساعت چاپ: [spr_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell7" Text="[spr_LogoReportWithUserId.fldName]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 14pt, style=Bold" ColSpan="2"/&gt;
+          &lt;TableCell Name="Cell8" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell72"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row3" Height="25.32"&gt;
+          &lt;TableCell Name="Cell11" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell12" Fill.Color="White" Text="گزارش جامع تراز از تاریخ [AzTarikh] تا تاریخ [TaTarikh]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold" ColSpan="2"/&gt;
+          &lt;TableCell Name="Cell13" Fill.Color="White" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell73"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row9" Height="26.08"&gt;
+          &lt;TableCell Name="Cell61" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell62" Fill.Color="White" Text="سال مالی [Sal]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold" ColSpan="2"/&gt;
+          &lt;TableCell Name="Cell63" Fill.Color="White" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell74"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table1" Left="5.41" Top="141.29" Width="735.35" Height="32.87" Border.Lines="Left, Right" Fill.Color="White"&gt;
+        &lt;TableColumn Name="Column1" Width="114.05"/&gt;
+        &lt;TableColumn Name="Column2" Width="105.17"/&gt;
+        &lt;TableColumn Name="Column3" Width="108.9"/&gt;
+        &lt;TableColumn Name="Column4" Width="132.36"/&gt;
+        &lt;TableColumn Name="Column56" Width="142.52"/&gt;
+        &lt;TableColumn Name="Column88" Width="91.68"/&gt;
+        &lt;TableColumn Name="Column89" Width="40.67"/&gt;
+        &lt;TableRow Name="Row1" Height="32.87"&gt;
+          &lt;TableCell Name="Cell1" Border.Lines="All" Fill.Color="White" Text="مانده" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell2" Border.Lines="All" Fill.Color="White" Text="بستانکار" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell3" Border.Lines="All" Fill.Color="White" Text="بدهکار" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell4" Border.Lines="All" Fill.Color="White" Text="نام پرونده" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell101" Border.Lines="All" Fill.Color="White" Text="شرح سند" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell143" Border.Lines="All" Fill.Color="White" Text="شماره سند" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell144" Border.Lines="All" Fill.Color="White" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="178.16" Width="746.17" Height="23.79" CanGrow="true" AfterDataEvent="Data1_AfterData" DataSource="spr_RptCodingTurnover_Tarikh"&gt;
+      &lt;TableObject Name="Table13" Left="5.41" Top="-0.76" Width="735.35" Height="23.79" Border.Lines="Left, Right" Fill.Color="White"&gt;
+        &lt;TableColumn Name="Column104" Width="114.05"/&gt;
+        &lt;TableColumn Name="Column105" Width="105.17"/&gt;
+        &lt;TableColumn Name="Column106" Width="108.9"/&gt;
+        &lt;TableColumn Name="Column107" Width="132.36"/&gt;
+        &lt;TableColumn Name="Column108" Width="142.52"/&gt;
+        &lt;TableColumn Name="Column109" Width="91.68"/&gt;
+        &lt;TableColumn Name="Column110" Width="40.67"/&gt;
+        &lt;TableRow Name="Row16" Height="23.79"&gt;
+          &lt;TableCell Name="Cell159" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingTurnover_Tarikh.fldMande_t]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="2" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell160" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingTurnover_Tarikh.fldBestankar]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="2" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell161" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingTurnover_Tarikh.fldBedehkar]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="2" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell162" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingTurnover_Tarikh.fldParvande]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell163" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingTurnover_Tarikh.fldDescriptionDocu]" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell164" Border.Lines="All" Fill.Color="White" Text="[spr_RptCodingTurnover_Tarikh.fldDocumentNum]" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell165" Border.Lines="All" Fill.Color="White" Text="[Row#]" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="205.95" Width="746.17" Height="23.79" CanGrow="true"&gt;
+      &lt;TableObject Name="Table14" Left="5.41" Width="735.35" Height="23.79" Border.Lines="Left, Right" Fill.Color="White"&gt;
+        &lt;TableColumn Name="Column111" Width="114.05"/&gt;
+        &lt;TableColumn Name="Column112" Width="105.17"/&gt;
+        &lt;TableColumn Name="Column113" Width="108.9"/&gt;
+        &lt;TableColumn Name="Column114" Width="132.36"/&gt;
+        &lt;TableColumn Name="Column115" Width="142.52"/&gt;
+        &lt;TableColumn Name="Column116" Width="91.68"/&gt;
+        &lt;TableColumn Name="Column117" Width="40.67"/&gt;
+        &lt;TableRow Name="Row17" Height="23.79"&gt;
+          &lt;TableCell Name="Cell166" Border.Lines="All" Fill.Color="White" Text="[TotalMande]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="2" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell167" Border.Lines="All" Fill.Color="White" Text="[TotalBestankar]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="2" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell168" Border.Lines="All" Fill.Color="White" Text="[TotalBedehkar]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="2" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell169" Border.Lines="All" Fill.Color="White" Text="جمـــــــــــــــع" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold" ColSpan="4"/&gt;
+          &lt;TableCell Name="Cell170" Border.Lines="All" Fill.Color="White" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell171" Border.Lines="All" Fill.Color="White" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell172" Border.Lines="All" Fill.Color="White" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/ReportSummaryBand&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+</root>

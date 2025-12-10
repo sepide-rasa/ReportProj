@@ -1,0 +1,542 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="RptEjareName.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="RptEjareName.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="11/28/2020 11:01:12" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_RptGhardadEjare" ReferenceName="ayMelk.prs_RptGhardadEjare" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDalilMostajer_Vekalat" DataType="System.String"/&gt;
+      &lt;Column Name="fldPelakSabti" DataType="System.String"/&gt;
+      &lt;Column Name="fldFaree" DataType="System.String"/&gt;
+      &lt;Column Name="fldAsli" DataType="System.String"/&gt;
+      &lt;Column Name="fldBakhsh" DataType="System.String"/&gt;
+      &lt;Column Name="fldSerialSanad" DataType="System.String"/&gt;
+      &lt;Column Name="fldAB" DataType="System.String"/&gt;
+      &lt;Column Name="fldBargh" DataType="System.String"/&gt;
+      &lt;Column Name="fldGaz" DataType="System.String"/&gt;
+      &lt;Column Name="fldShoofaj" DataType="System.String"/&gt;
+      &lt;Column Name="fldCooler" DataType="System.String"/&gt;
+      &lt;Column Name="fldParking" DataType="System.String"/&gt;
+      &lt;Column Name="fldAnbari" DataType="System.String"/&gt;
+      &lt;Column Name="fldTelephon" DataType="System.String"/&gt;
+      &lt;Column Name="fldTarikhTaslim" DataType="System.String"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="TitleContracting" DataType="System.String"/&gt;
+      &lt;Column Name="fldHozeSabti" DataType="System.String"/&gt;
+      &lt;Column Name="CodemeliVakalatMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="nameVakalatMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="familyVakalatMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="fathernameVakalatMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="mobileVakalatMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="addressVakalatMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="shenasnameNoVakalatMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="tarihtavalodVakalatMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="mahalsodoorVakalatMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="mahaltavalodVakalatMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="fldAzTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="TaTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldVadie" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldEjare" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldMablaghKhesarat" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldHaghSarGhofli" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldDalilMelak_Vekalat" DataType="System.String"/&gt;
+      &lt;Column Name="codemeliVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="NameVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="familyVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="fathernameVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="mobileVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="addressVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="shenasnamenoVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="tarikhtavaloVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="mahalsodoorVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="mahaltavalodVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="fldRentalId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldSafeDaftar" DataType="System.String"/&gt;
+      &lt;Column Name="fldJeldDaftar" DataType="System.String"/&gt;
+      &lt;Column Name="fldShomareDaftar" DataType="System.String"/&gt;
+      &lt;Column Name="fldTarikhGHarardad" DataType="System.String"/&gt;
+      &lt;Column Name="fldDong" DataType="System.String"/&gt;
+      &lt;Column Name="fldTarikhCheck" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldShomareCheck" DataType="System.String"/&gt;
+      &lt;Column Name="fldMablaghCheck" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldSahebHesab" DataType="System.String"/&gt;
+      &lt;Column Name="fldNameShobe" DataType="System.String"/&gt;
+      &lt;Column Name="NameMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="familyMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="codemeliMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="fathernameMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="mobileMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="addressMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="shenasnameMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="TarikhTavalodMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="MahaltavalodMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="MahalSodoorMostajer" DataType="System.String"/&gt;
+      &lt;Column Name="NameMalek" DataType="System.String"/&gt;
+      &lt;Column Name="FamilyMalek" DataType="System.String"/&gt;
+      &lt;Column Name="CodeMeliMalek" DataType="System.String"/&gt;
+      &lt;Column Name="FatherNameMalek" DataType="System.String"/&gt;
+      &lt;Column Name="MobileMalek" DataType="System.String"/&gt;
+      &lt;Column Name="addressMalek" DataType="System.String"/&gt;
+      &lt;Column Name="ShenasnameMalek" DataType="System.String"/&gt;
+      &lt;Column Name="TarikhTavalodMalek" DataType="System.String"/&gt;
+      &lt;Column Name="MahaltavalodMalek" DataType="System.String"/&gt;
+      &lt;Column Name="MahalSodoorMalek" DataType="System.String"/&gt;
+      &lt;Column Name="fldMetraj" DataType="System.Decimal"/&gt;
+      &lt;Column Name="TitleMelk" DataType="System.String"/&gt;
+      &lt;Column Name="fldModat" DataType="System.String"/&gt;
+      &lt;Column Name="fldSafe" DataType="System.String"/&gt;
+      &lt;Column Name="fldAddressMelk" DataType="System.String"/&gt;
+      &lt;Column Name="fldDaftar" DataType="System.String"/&gt;
+      &lt;Column Name="fldNameBank" DataType="System.String"/&gt;
+      &lt;Column Name="fldBeNam" DataType="System.String"/&gt;
+      &lt;Column Name="fldTeadaOtagh" DataType="System.Byte"/&gt;
+      &lt;Column Name="AddressBongah" DataType="System.String"/&gt;
+      &lt;Column Name="NameShahed1" DataType="System.String"/&gt;
+      &lt;Column Name="NameShahed2" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" RawPaperSize="9" LeftMargin="5" TopMargin="5" RightMargin="5" BottomMargin="5" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;DataBand Name="Data1" Width="756" Height="1820.5" Guides="1967.868"&gt;
+      &lt;TextObject Name="Text30" Left="4.23" Top="294.56" Width="163.68" Height="18.9" Text="به موجب [prs_RptGhardadEjare.fldDalilMostajer_Vekalat]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TableObject Name="Table1" Left="3.65" Top="2.27" Width="748.7" Height="83.07"&gt;
+        &lt;TableColumn Name="Column1" Width="194.98"/&gt;
+        &lt;TableColumn Name="Column2" Width="379.17"/&gt;
+        &lt;TableColumn Name="Column3" Width="174.55"/&gt;
+        &lt;TableRow Name="Row1" Height="25.31"&gt;
+          &lt;TableCell Name="Cell1" Text="شرکت بازرگانی&amp;#13;&amp;#10;مجمع امور صنفی توزیعی-خدماتی اتحادیه&amp;#13;&amp;#10;صنف مشاورین معاملات املاک" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell2" Text="به نام خدا&amp;#13;&amp;#10;یا ایها الذین آمنوا اوفوا بالعقود&amp;#13;&amp;#10;اي کسانی که ایمان آورده اید به عهد و ایمانی که می بندید وفا کنید." HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell3" Text="قوه قضائیه&amp;#13;&amp;#10;سازمان ثبت اسناد و املاک کشور&amp;#13;&amp;#10;اداره کل امور اسناد و سردفتران" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold" RowSpan="4"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row2" Height="25.31"&gt;
+          &lt;TableCell Name="Cell6" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell7" Font="IRANSansWeb(FaNum), 10pt"/&gt;
+          &lt;TableCell Name="Cell8" RightToLeft="true" Font="IRANSansWeb(FaNum), 10pt"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row3" Height="25.31"&gt;
+          &lt;TableCell Name="Cell11" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell12" Font="IRANSansWeb(FaNum), 10pt"/&gt;
+          &lt;TableCell Name="Cell13" RightToLeft="true" Font="IRANSansWeb(FaNum), 10pt"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row4" Height="7.14"&gt;
+          &lt;TableCell Name="Cell16" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell17" Font="IRANSansWeb(FaNum), 10pt"/&gt;
+          &lt;TableCell Name="Cell18" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 10pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TextObject Name="Text1" Left="340.25" Top="107.02" Width="94.5" Height="29.85" Text="اجاره نامه" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 14pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text3" Left="3.07" Top="88.6" Width="194.63" Height="63.87" Text="مشاور املاك [prs_RptGhardadEjare.TitleContracting]&amp;#13;&amp;#10;حوزه ثبتی [prs_RptGhardadEjare.fldHozeSabti]" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text4" Left="609.72" Top="164.86" Width="140.19" Height="18.9" Text="ماده 1 - طرفین قرارداد" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text5" Left="566.23" Top="184.92" Width="184.42" Height="18.9" Text="1-1 موجر/موجرین [prs_RptGhardadEjare.NameMalek] [prs_RptGhardadEjare.FamilyMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text6" Left="474.41" Top="184.17" Width="91.49" Height="18.9" Text="فرزند [prs_RptGhardadEjare.FatherNameMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text7" Left="326.39" Top="184.15" Width="148.14" Height="18.9" Text="به شماره شناسنامه [prs_RptGhardadEjare.ShenasnameMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text8" Left="221.67" Top="184.19" Width="103.18" Height="18.9" Text="صادره از [prs_RptGhardadEjare.MahalSodoorMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text9" Left="102.82" Top="184.23" Width="119.04" Height="18.9" Text="کد ملی [prs_RptGhardadEjare.CodeMeliMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text10" Left="2.7" Top="183.4" Width="98.64" Height="18.9" Text="متولد [prs_RptGhardadEjare.TarikhTavalodMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text11" Left="220.79" Top="204.17" Width="530.25" Height="18.9" Text="ساکن [prs_RptGhardadEjare.addressMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text12" Left="2.65" Top="203.82" Width="218.1" Height="18.9" Text="تلفن [prs_RptGhardadEjare.MobileMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text13" Left="504.51" Top="224.22" Width="243.45" Height="18.9" Text="با وکالت/قیومیت/ولایت/وصایت [prs_RptGhardadEjare.NameVekalatMalek] [prs_RptGhardadEjare.familyVekalatMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text14" Left="427.02" Top="224.21" Width="79.78" Height="18.9" Text="فرزند [prs_RptGhardadEjare.fathernameVekalatMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text15" Left="265.22" Top="224.97" Width="159.88" Height="18.9" Text="به شماره شناسنامه [prs_RptGhardadEjare.shenasnamenoVekalatMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text16" Left="165.74" Top="224.61" Width="98.64" Height="18.9" Text="متولد [prs_RptGhardadEjare.tarikhtavaloVekalatMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text17" Left="2.59" Top="225.38" Width="163.68" Height="18.9" Text="به موجب [prs_RptGhardadEjare.fldDalilMelak_Vekalat]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text18" Left="565.9" Top="254.17" Width="184.42" Height="18.9" Text="1-2 مستاجر/مستاجرین [prs_RptGhardadEjare.NameMostajer] [prs_RptGhardadEjare.familyMostajer]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text19" Left="474.72" Top="253.75" Width="91.49" Height="18.9" Text="فرزند [prs_RptGhardadEjare.fathernameMostajer]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text20" Left="326.7" Top="253.73" Width="148.14" Height="18.9" Text="به شماره شناسنامه [prs_RptGhardadEjare.shenasnameMostajer]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text21" Left="221.98" Top="253.77" Width="103.18" Height="18.9" Text="صادره از [prs_RptGhardadEjare.MahalSodoorMostajer]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text22" Left="103.13" Top="253.81" Width="119.04" Height="18.9" Text="کد ملی [prs_RptGhardadEjare.codemeliMostajer]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text23" Left="3.01" Top="252.98" Width="98.64" Height="18.9" Text="متولد [prs_RptGhardadEjare.TarikhTavalodMostajer]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text24" Left="222.43" Top="274.11" Width="528.36" Height="18.9" Text="ساکن [prs_RptGhardadEjare.addressMostajer]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text25" Left="3.53" Top="273.76" Width="218.86" Height="18.9" Text="تلفن [prs_RptGhardadEjare.mobileMostajer]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text26" Left="506.14" Top="294.16" Width="245.35" Height="18.9" Text="با وکالت/قیومیت/ولایت/وصایت [prs_RptGhardadEjare.nameVakalatMostajer] [prs_RptGhardadEjare.familyVakalatMostajer]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text27" Left="428.66" Top="294.15" Width="77.52" Height="18.9" Text="فرزند [prs_RptGhardadEjare.fathernameVakalatMostajer]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text28" Left="268.77" Top="294.15" Width="157.97" Height="18.9" Text="به شماره شناسنامه [prs_RptGhardadEjare.shenasnameNoVakalatMostajer]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text29" Left="169.28" Top="294.55" Width="98.64" Height="18.9" Text="متولد [prs_RptGhardadEjare.tarihtavalodVakalatMostajer]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text2" Left="540.2" Top="89.37" Width="209.36" Height="71.04" Text="خلاصه این قرارداد در صفحه دفتر [prs_RptGhardadEjare.fldSafeDaftar]&amp;#13;&amp;#10;ثبت مشاور ، جلد [prs_RptGhardadEjare.fldJeldDaftar] به شماره [prs_RptGhardadEjare.fldShomareDaftar]&amp;#13;&amp;#10;در تاریخ [prs_RptGhardadEjare.fldTarikhGHarardad] ثبت شده است ." VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text31" Left="469.58" Top="320.14" Width="279.98" Height="18.9" Text="ماده 2 - موضوع قرارداد و مشخصات مورد اجاره" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text32" Left="6.99" Top="342.16" Width="742.02" Height="129.58" Text="عبارتست از تملیک منافع [prs_RptGhardadEjare.fldDong] دانگ/یک باب [prs_RptGhardadEjare.TitleMelk] واقع در [prs_RptGhardadEjare.fldAddressMelk] داراي پلاك ثبتی شماره [prs_RptGhardadEjare.fldPelakSabti] فرعی از [prs_RptGhardadEjare.fldFaree] اصلی [prs_RptGhardadEjare.fldAsli] بخش [prs_RptGhardadEjare.fldBakhsh] به مساحت [prs_RptGhardadEjare.fldMetraj] متر مربع داراي سند مالکیت به شماره سریال [prs_RptGhardadEjare.fldSerialSanad] صفحه [prs_RptGhardadEjare.fldSafe] دفتر [prs_RptGhardadEjare.fldDaftar] بنام [prs_RptGhardadEjare.fldBeNam] مشتمل بر  اتاق خواب با حق استفاده برق [prs_RptGhardadEjare.fldBargh]/آب [prs_RptGhardadEjare.fldAB]/گاز [prs_RptGhardadEjare.fldGaz] /شوفاژ [prs_RptGhardadEjare.fldShoofaj] /کولر [prs_RptGhardadEjare.fldCooler]/پارکینگ [prs_RptGhardadEjare.fldParking]/انباري [prs_RptGhardadEjare.fldAnbari] تلفن دایر/غیر دایر به شماره [prs_RptGhardadEjare.fldTelephon] و سایر لوازم و منصوبات و مشا عات مربوطه که جهت استفاده به رویت مستاجر/مستاجرین رسیده و مورد قبول قرار گرفته است." HorzAlign="Justify" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text33" Left="559.9" Top="478.11" Width="188.92" Height="18.9" Text="ماده 3 - مدت اجاره" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text34" Left="7.75" Top="498.46" Width="742.02" Height="29.51" Text="مدت اجاره [prs_RptGhardadEjare.fldModat] از تاریخ [prs_RptGhardadEjare.fldAzTarikh] الی [prs_RptGhardadEjare.TaTarikh] میباشد." HorzAlign="Justify" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text35" Left="548.49" Top="534.83" Width="200.64" Height="18.9" Text="ماده 4 - اجاره بها و نحوه پرداخت" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text36" Left="6.99" Top="556.72" Width="742.02" Height="119.39" Text="1 -4 میزان اجاره بها جمعاً [prs_RptGhardadEjare.fldVadie] تومان،از قرار ماهیانه مبلغ [prs_RptGhardadEjare.fldEjare] تومان که در اول/آخر هر ماه به مو جب قبض رسید پرداخت می شود.&amp;#13;&amp;#10;2-4 مبلغ [prs_RptGhardadEjare.fldMablaghCheck] تومان از طرف مستاجر/مستاجرین طی چک به شماره [prs_RptGhardadEjare.fldShomareCheck] بانک شعبه [prs_RptGhardadEjare.fldNameShobe] پرداخت شد در تاریخ [prs_RptGhardadEjare.fldTarikhCheck] به موجر پرداخت خواهد شد . معادل مبلغ پرداختی به عنوان قرض الحسنه با انقضاء مدت اجاره و فسخ آن همزمان با تخلیه عین مستاجره به مستاجر مسترد خواهد شد. &amp;#13;" HorzAlign="Justify" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text37" Left="560.95" Top="681.14" Width="188.92" Height="18.9" Text="ماده 5 - تسلیم مورد اجاره" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text38" Left="6.99" Top="703.11" Width="742.02" Height="29.51" Text="موجر مکلف است در تاریخ [prs_RptGhardadEjare.fldTarikhTaslim] مورد اجاره را با تمام توابع و ملحقات و منضمات آن جهت استیفاء به مستاجر/ مستاجرین تسلیم کند ." HorzAlign="Justify" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text39" Left="560.95" Top="739.37" Width="188.92" Height="18.9" Text="ماده 6 - شرایط و آثار قرارداد" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text40" Left="6.99" Top="761.27" Width="742.02" Height="540.38" Text="1-6 مستاجر نمی تواند از مورد اجاره بر خلاف منطور قرارداد (مسکونی، تجاري، اداري) استفاده نماید. مستاجر مکلف است به نحو متعارف از مورد اجاره استفاده نماید.&amp;#13;&amp;#10;2-6 مستاجر حق استفاده از مورد اجاره را به نحو مباشرت دارد و بایستی شخصاً از مورد  جاره استفاده کند. علاوه بر این مستاجر حق انتقال و واگذاري مورد اجاره را به یردارد/ندارد.در صورت تخلف و انتقال به غیر ،اعتبار اجاره منوط به تنفیذ مالک خواهد بود در صورتیکه ستاجر مورد اجاره را به غیر بدون اذن مالک تسلیم کرده باشد شخص متصرف در صورت عدم تنفیذ در برابر مالک در حدود مقررات قانونی مسئو ل خواهد بود.&amp;#13;&amp;#10;3-6 موجر باید مالک یا متصرف قانونی یا قراردادي مورد اجاره باشد و در صورتیکه به عنوان ولایت، وصایت،وکالت، قیومیت ،اجاره با حق انتقال و از این قبیل اختیار اجاره دادن داشته باشد. بایستی اسناد و مدارك مثبت حق انتقال را ضمیمه کند و مشاوره موظف به احراز موضوع فوق است . &amp;#13;&amp;#10;4-6 در صورتی که مستاجر از پرداخت اجاره بها بیش ازیکماه تاخیر نماید،موجر میتواند قرارداد را فسخ و تخلیه مورد اجاره را از مراجع ذي صلاح بخواهد&amp;#13;&amp;#10;5-6 پرداخت هزنه هاي مصرفی آب/ برق/گاز/ تلفن/شارژ/فاضلاب شهري بر عهده مستاجر است و باید در موعد تخلیه یا فسخ قبوض پرداختی را به مستاجر ارائه نماید.&amp;#13;&amp;#10;6-6 پرداخت هزینه نگهداري آپارتمان ( حق شارژ و غیره) و همچنین افزایش احتمالی آن بر مبناي مصوب مسئول یا مسئولین ساختمان بر عهده مستاجر است.&amp;#13;&amp;#10;7-6 پرداخت هزینه تعمیرات و هزینه هاي کلی از قبیل نصب و راه اندازي به منظور بهره برداري از دستگاه تهویه، ،شوفاژ ،کولر ،آسانسور و شبکه آب و برق و گاز با مالک است و هزینه هاي جزئی مربوط به استفاده از مورد اجاره به عهده مستاجر است و نوع هزینه ها و میزان آن را عرف تعیین میکند.&amp;#13;&amp;#10;8-6 مالیات مستغلات و تعمیرات اساسی و عوارض شهرداري با موجر است و مالیات بردرآمد و مشاغل(تجاري،اداري) بر عهده مستاجر میباشد.&amp;#13;&amp;#10;9-6 در خصوص اماکن تجاري مبلغ ریال به حروف ریال به عنوان حق سر قفلی توسط مستاجر به موجر تسلیم و پرداخت گردیده / نگردیده است.&amp;#13;&amp;#10;10-6 مستاجر مکلف است در زمان تخلیه ، مورد اجاره را به همان وضعی که تحویل گرفته به موجر تحویل داده و رسید دریافت نماید. در صورت حدوث خسارات نسبت ب عین مستاجره . مستاجر متعهد به جبران خسارت وارده خواهد بود. &amp;#13;&amp;#13;&amp;#10;11-6 موجر ملزم است در زمان تخلیه نهایی و با تسویه حساب بدهی هاي زمان اجاره ،نسبت به استرداد قرض الحسنه دریافتی از مستاجر، با اخذ رسید اقدام نماید. &amp;#13;&amp;#10;12-6 در صورتیکه موحر نسبت به پرداخت هزینه هایی که موجب انتفاع مستاجر از ملک میباشد. اقدام نکند و به مستاجر اجازه انجام تعمیرات لازم ندهد مستاجر میتواند شخصاً نسبت به انجام تعمیرات مربوطه اقدام و هزینه هاي مربوطه را با موجر محاسبه کند . &amp;#13;&amp;#13;&amp;#10;13-6 تمدید قرارداد اجاره فقط با توافق طرفین قبل از انقضاء مدت قرارداد ممکن است . در صورت تمدید قرارداد اجاره الحاقی با شرایط و تغییرات مورد توتفق بخش لا ینفکی از قرارداد اجاره خواهد بود.&amp;#13;&amp;#10;14-6 مستاجر مکلف است به محض اتمام مدت اجاره، عین مستاجره را بدون هیچ عذر و بهانه اي تخلیه و به موجر تسلیم نماید ،چنانچه مستاجر مورد اجاره را راس تاریخ انقضاء دتخلیه کامل ننماید و یا به هر دلیلی از تسلسن آن به موجر خودداري نماید موظف است روزانه مبلغ  ریال به عنوان اجرت المثل ابام تصرف بعد از اتمام قرارداد به موجر بپردازد و تهاتر خسارت ناشی از تخلیه (اجرت المثل) با مبلغ قرض الحسنه بلا اشکال است ." HorzAlign="Justify" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text41" Left="702.33" Top="1309.39" Width="46.44" Height="18.9" Text="ماده 7-" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text42" Left="20.13" Top="1309.02" Width="683.08" Height="18.53" Text="کلیه اختیارات ولو اختیار غبن به استثناء اختیار تدلیس از طرفین ساقط گردید." HorzAlign="Justify" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text43" Left="702.32" Top="1333.97" Width="46.44" Height="18.9" Text="ماده 8-" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text44" Left="20.08" Top="1334.37" Width="683.08" Height="18.53" Text="این قرارداد در سایر موارد تابع مقررات قانون مدنی و قانون روابط موجر و مستاجر مصوب سال 1376 خواهد بود." HorzAlign="Justify" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text45" Left="702.27" Top="1360.03" Width="46.44" Height="18.9" Text="ماده 9-" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text46" Left="20.03" Top="1360.43" Width="683.08" Height="18.53" Text="به استنلد ماده 2 قانون روابط موجر و مستاجر سال 1376 شهود با مشخصات زیر این قرارداد را امضاء و گواهی مینماید" HorzAlign="Justify" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text47" Left="696.25" Top="1385.01" Width="53.62" Height="18.9" Text="ماده 10" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text48" Left="6.82" Top="1406.57" Width="743.18" Height="64.28" Text="حق الزحمه مشاور املاك طبق تعرفه کمیسیون نظارت شهرستان بطور جداگانه اي به عهده طرفین است که همزمان با امضاي این قرارداد مبلغ ریال پرداخت شده و رسید دریافت نمایند،فسخ یا اقاله قرارداد تاثیري در میزان حق الزحمه نخواهد داشت ." HorzAlign="Justify" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text49" Left="696.62" Top="1479.52" Width="53.62" Height="18.9" Text="ماده 11" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text50" Left="7.19" Top="1501.08" Width="743.18" Height="118.69" Text="این قرارداد در تاریخ [prs_RptGhardadEjare.fldTarikhGHarardad] در دفتر مشاور املاك [prs_RptGhardadEjare.TitleContracting] به نشانی    در سه نسخه بین طرفین تنظیم ، امضاء و مبادله گردید . مشاور املاك مکلف است نسخ قرارداد را به مهر دفتر املاك و نسخه اول و دوم را به موجر و مستاجر تسلیم نماید و نسخه سوم را در دفتر مخصوص بایگانی کند و هر سه نسخه داراي اعتبار واحد است . &amp;#13;" HorzAlign="Justify" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text51" Left="697.73" Top="1627.29" Width="52.12" Height="18.9" Text="ماده 12-" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text52" Left="21.17" Top="1627.69" Width="675.91" Height="18.53" Text="موارد حقوقی این قرارداد مطابق با مقررات جاري است و تایید می شود ." HorzAlign="Justify" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text53" Left="688.33" Top="1657.91" Width="61.94" Height="18.9" Text="توضیحات" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text54" Left="6.41" Top="1679.88" Width="743.18" Height="140.62" Text="[prs_RptGhardadEjare.fldDesc]" HorzAlign="Justify" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="1824.54" Width="756"/&gt;
+    &lt;PageFooterBand Name="PageFooter1" Top="1828.58" Width="756" Height="137.19" PrintOn="LastPage, OddPages, EvenPages"&gt;
+      &lt;TableObject Name="Table2" Left="3.21" Width="749.58" Height="137.19"&gt;
+        &lt;TableColumn Name="Column4" Width="271.41"/&gt;
+        &lt;TableColumn Name="Column5" Width="184.09"/&gt;
+        &lt;TableColumn Name="Column6" Width="143.64"/&gt;
+        &lt;TableColumn Name="Column7" Width="150.44"/&gt;
+        &lt;TableRow Name="Row5" Height="137.19"&gt;
+          &lt;TableCell Name="Cell19" Text="نام و نام خانوادگی کارشناس حقوقی&amp;#13;&amp;#10;با احراز هویت متعاملین و مدارك و اسناد مورد&amp;#13;&amp;#10;معامله تمام مراتب مندرج در این قرارداد به تایید&amp;#13;&amp;#10;و گواهی اینجانب می رسد .&amp;#13;&amp;#10;مهر و امضاء مشاور املاك" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Text="نام و نام خانوادگی&amp;#13;&amp;#10;شاهد1 [prs_RptGhardadEjare.NameShahed1]&amp;#13;&amp;#10;شاهد2 [prs_RptGhardadEjare.NameShahed2]" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Text="نام و نام خانوادگی&amp;#13;&amp;#10;مستاجر&amp;#13;&amp;#10;[prs_RptGhardadEjare.NameMostajer] [prs_RptGhardadEjare.familyMostajer]" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell22" Text="نام و نام خانوادگی&amp;#13;&amp;#10;موجر&amp;#13;&amp;#10;[prs_RptGhardadEjare.NameMalek] [prs_RptGhardadEjare.FamilyMalek]" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageFooterBand&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="ayMelk.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>419, 17</value>
+  </metadata>
+  <metadata name="RptForosh.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>175, 17</value>
+  </metadata>
+  <data name="RptForosh.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="11/28/2020 11:01:12" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_RptGharardadForoosh" ReferenceName="ayMelk.prs_RptGharardadForoosh" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDalilkharidar_Vekalat" DataType="System.String"/&gt;
+      &lt;Column Name="fldPelakSabti" DataType="System.String"/&gt;
+      &lt;Column Name="fldFaree" DataType="System.String"/&gt;
+      &lt;Column Name="fldAsli" DataType="System.String"/&gt;
+      &lt;Column Name="fldBakhsh" DataType="System.String"/&gt;
+      &lt;Column Name="fldSerialSanad" DataType="System.String"/&gt;
+      &lt;Column Name="fldAB" DataType="System.String"/&gt;
+      &lt;Column Name="fldBargh" DataType="System.String"/&gt;
+      &lt;Column Name="fldGaz" DataType="System.String"/&gt;
+      &lt;Column Name="fldShoofaj" DataType="System.String"/&gt;
+      &lt;Column Name="fldCooler" DataType="System.String"/&gt;
+      &lt;Column Name="fldParking" DataType="System.String"/&gt;
+      &lt;Column Name="fldAnbari" DataType="System.String"/&gt;
+      &lt;Column Name="fldTelephon" DataType="System.String"/&gt;
+      &lt;Column Name="fldTarikhTaslim" DataType="System.String"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="TitleContracting" DataType="System.String"/&gt;
+      &lt;Column Name="fldHozeSabti" DataType="System.String"/&gt;
+      &lt;Column Name="CodemeliVakalatkharidar" DataType="System.String"/&gt;
+      &lt;Column Name="nameVakalatkharidar" DataType="System.String"/&gt;
+      &lt;Column Name="familyVakalatkharidar" DataType="System.String"/&gt;
+      &lt;Column Name="fathernameVakalatkharidar" DataType="System.String"/&gt;
+      &lt;Column Name="mobileVakalatkharidar" DataType="System.String"/&gt;
+      &lt;Column Name="addressVakalatkharidar" DataType="System.String"/&gt;
+      &lt;Column Name="shenasnameNoVakalatkharidar" DataType="System.String"/&gt;
+      &lt;Column Name="tarihtavalodVakalatkharidar" DataType="System.String"/&gt;
+      &lt;Column Name="mahalsodoorVakalatkharidar" DataType="System.String"/&gt;
+      &lt;Column Name="mahaltavalodVakalatkharidar" DataType="System.String"/&gt;
+      &lt;Column Name="fldMablaghKol" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldMablaghNaghdi" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldKhesarat" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldKhesaratTakhalof" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldMablaghTakhirKharidar" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldMablaghTakhirForooshande" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldTarikhDaftarkhane" DataType="System.String"/&gt;
+      &lt;Column Name="fldSaatdaftarkhane" DataType="System.String"/&gt;
+      &lt;Column Name="fldDalilMelak_Vekalat" DataType="System.String"/&gt;
+      &lt;Column Name="codemeliVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="NameVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="familyVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="fathernameVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="mobileVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="addressVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="shenasnamenoVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="tarikhtavaloVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="mahalsodoorVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="mahaltavalodVekalatMalek" DataType="System.String"/&gt;
+      &lt;Column Name="fldSaleableId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldSafeDaftar" DataType="System.String"/&gt;
+      &lt;Column Name="fldJeldDaftar" DataType="System.String"/&gt;
+      &lt;Column Name="fldShomareDaftar" DataType="System.String"/&gt;
+      &lt;Column Name="fldTarikhGHarardad" DataType="System.String"/&gt;
+      &lt;Column Name="fldDong" DataType="System.String"/&gt;
+      &lt;Column Name="fldTarikhCheck1" DataType="System.String"/&gt;
+      &lt;Column Name="fldShomarecheck1" DataType="System.String"/&gt;
+      &lt;Column Name="fldMablaghCheck1" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldSahebHesab1" DataType="System.String"/&gt;
+      &lt;Column Name="fldNameShobe1" DataType="System.String"/&gt;
+      &lt;Column Name="fldTarikhCheck2" DataType="System.String"/&gt;
+      &lt;Column Name="fldShomarecheck2" DataType="System.String"/&gt;
+      &lt;Column Name="fldMablaghCheck2" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldSahebHesab2" DataType="System.String"/&gt;
+      &lt;Column Name="fldNameShobe2" DataType="System.String"/&gt;
+      &lt;Column Name="fldMetraj" DataType="System.Decimal"/&gt;
+      &lt;Column Name="TitleMelk" DataType="System.String"/&gt;
+      &lt;Column Name="Namekharidar" DataType="System.String"/&gt;
+      &lt;Column Name="familykharidar" DataType="System.String"/&gt;
+      &lt;Column Name="codemelikharidar" DataType="System.String"/&gt;
+      &lt;Column Name="fathernamekharidar" DataType="System.String"/&gt;
+      &lt;Column Name="mobilekharidar" DataType="System.String"/&gt;
+      &lt;Column Name="addresskharidar" DataType="System.String"/&gt;
+      &lt;Column Name="shenasnamekharidar" DataType="System.String"/&gt;
+      &lt;Column Name="TarikhTavalodkharidar" DataType="System.String"/&gt;
+      &lt;Column Name="Mahaltavalodkharidar" DataType="System.String"/&gt;
+      &lt;Column Name="MahalSodoorkharidar" DataType="System.String"/&gt;
+      &lt;Column Name="NameMalek" DataType="System.String"/&gt;
+      &lt;Column Name="FamilyMalek" DataType="System.String"/&gt;
+      &lt;Column Name="CodeMeliMalek" DataType="System.String"/&gt;
+      &lt;Column Name="FatherNameMalek" DataType="System.String"/&gt;
+      &lt;Column Name="MobileMalek" DataType="System.String"/&gt;
+      &lt;Column Name="addressMalek" DataType="System.String"/&gt;
+      &lt;Column Name="ShenasnameMalek" DataType="System.String"/&gt;
+      &lt;Column Name="TarikhTavalodMalek" DataType="System.String"/&gt;
+      &lt;Column Name="MahaltavalodMalek" DataType="System.String"/&gt;
+      &lt;Column Name="MahalSodoorMalek" DataType="System.String"/&gt;
+      &lt;Column Name="fldShomareDaftarkhane" DataType="System.String"/&gt;
+      &lt;Column Name="fldBaghimande" DataType="System.Int64"/&gt;
+      &lt;Column Name="MablaghBeHoroof" DataType="System.String"/&gt;
+      &lt;Column Name="fldSafe" DataType="System.String"/&gt;
+      &lt;Column Name="fldDaftar" DataType="System.String"/&gt;
+      &lt;Column Name="fldBeNam" DataType="System.String"/&gt;
+      &lt;Column Name="fldNameBank1" DataType="System.String"/&gt;
+      &lt;Column Name="fldNameBank2" DataType="System.String"/&gt;
+      &lt;Column Name="fldTeadaOtagh" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldAddressMelk" DataType="System.String"/&gt;
+      &lt;Column Name="AddressBongah" DataType="System.String"/&gt;
+      &lt;Column Name="NameShahed1" DataType="System.String"/&gt;
+      &lt;Column Name="NameShahed2" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" RawPaperSize="9" LeftMargin="5" TopMargin="5" RightMargin="5" BottomMargin="5" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;DataBand Name="Data1" Width="756" Height="1625.83" Guides="1967.868"&gt;
+      &lt;TextObject Name="Text30" Left="3.86" Top="294.56" Width="165.94" Height="18.9" Text="به موجب [prs_RptGharardadForoosh.fldDalilkharidar_Vekalat]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TableObject Name="Table1" Left="3.65" Top="2.27" Width="748.7" Height="83.07"&gt;
+        &lt;TableColumn Name="Column1" Width="194.98"/&gt;
+        &lt;TableColumn Name="Column2" Width="379.17"/&gt;
+        &lt;TableColumn Name="Column3" Width="174.55"/&gt;
+        &lt;TableRow Name="Row1" Height="25.31"&gt;
+          &lt;TableCell Name="Cell1" Text="وزارت بازرگانی&amp;#13;&amp;#10;مجمع امور صنفی توزیعی-خدماتی اتحادیه&amp;#13;&amp;#10;صنف مشاورین معاملات املاک" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell2" Text="به نام خدا&amp;#13;&amp;#10;یا ایها الذین آمنوا اوفوا بالعقود" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell3" Text="قوه قضائیه&amp;#13;&amp;#10;سازمان ثبت اسناد و املاک کشور&amp;#13;&amp;#10;اداره کل امور اسناد و سردفتران" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold" RowSpan="4"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row2" Height="25.31"&gt;
+          &lt;TableCell Name="Cell6" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell7" Font="IRANSansWeb(FaNum), 10pt"/&gt;
+          &lt;TableCell Name="Cell8" RightToLeft="true" Font="IRANSansWeb(FaNum), 10pt"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row3" Height="25.31"&gt;
+          &lt;TableCell Name="Cell11" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell12" Font="IRANSansWeb(FaNum), 10pt"/&gt;
+          &lt;TableCell Name="Cell13" RightToLeft="true" Font="IRANSansWeb(FaNum), 10pt"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row4" Height="7.14"&gt;
+          &lt;TableCell Name="Cell16" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell17" Font="IRANSansWeb(FaNum), 10pt"/&gt;
+          &lt;TableCell Name="Cell18" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 10pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TextObject Name="Text1" Left="323.61" Top="103.24" Width="165.16" Height="44.22" Text="مبایعه نامه &amp;#13;&amp;#10;املاک" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 12pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text3" Left="3.07" Top="88.6" Width="194.63" Height="63.87" Text="مشاور املاك&amp;#13;&amp;#10;حوزه ثبتی " VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text4" Left="609.72" Top="164.86" Width="140.19" Height="18.9" Text="ماده 1 - طرفین قرارداد" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text5" Left="566.23" Top="184.92" Width="184.42" Height="18.9" Text="1-1 فروشنده/فروشندگان [prs_RptGharardadForoosh.NameMalek] [prs_RptGharardadForoosh.FamilyMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text6" Left="474.41" Top="184.17" Width="91.49" Height="18.9" Text="فرزند [prs_RptGharardadForoosh.FatherNameMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text7" Left="326.39" Top="184.15" Width="148.14" Height="18.9" Text="به شماره شناسنامه [prs_RptGharardadForoosh.ShenasnameMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text8" Left="221.67" Top="184.19" Width="103.18" Height="18.9" Text="صادره از [prs_RptGharardadForoosh.MahalSodoorMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text9" Left="102.82" Top="184.23" Width="119.04" Height="18.9" Text="کد ملی [prs_RptGharardadForoosh.CodeMeliMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text10" Left="2.7" Top="183.4" Width="98.64" Height="18.9" Text="متولد [prs_RptGharardadForoosh.TarikhTavalodMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text11" Left="220.79" Top="204.17" Width="530.25" Height="18.9" Text="ساکن" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text12" Left="2.65" Top="203.82" Width="218.1" Height="18.9" Text="تلفن" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text13" Left="506.4" Top="224.22" Width="243.45" Height="18.9" Text="با وکالت/قیومیت/ولایت/وصایت [prs_RptGharardadForoosh.NameVekalatMalek] [prs_RptGharardadForoosh.familyVekalatMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text14" Left="427.02" Top="224.21" Width="79.78" Height="18.9" Text="فرزند [prs_RptGharardadForoosh.fathernameVekalatMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text15" Left="265.22" Top="224.21" Width="159.88" Height="18.9" Text="به شماره شناسنامه [prs_RptGharardadForoosh.codemeliVekalatMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text16" Left="165.74" Top="224.61" Width="98.64" Height="18.9" Text="متولد [prs_RptGharardadForoosh.tarikhtavaloVekalatMalek]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text17" Left="2.59" Top="225.38" Width="163.68" Height="18.9" Text="به موجب [prs_RptGharardadForoosh.fldDalilMelak_Vekalat]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text18" Left="565.9" Top="254.17" Width="184.42" Height="18.9" Text="1-2 خریدار/خریداران [prs_RptGharardadForoosh.Namekharidar] [prs_RptGharardadForoosh.familykharidar]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text19" Left="474.72" Top="253.75" Width="91.49" Height="18.9" Text="فرزند [prs_RptGharardadForoosh.fathernamekharidar]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text20" Left="326.7" Top="253.73" Width="148.14" Height="18.9" Text="به شماره شناسنامه [prs_RptGharardadForoosh.shenasnamekharidar]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text21" Left="221.98" Top="253.77" Width="103.18" Height="18.9" Text="صادره از [prs_RptGharardadForoosh.MahalSodoorkharidar]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text22" Left="103.13" Top="253.81" Width="119.04" Height="18.9" Text="کد ملی [prs_RptGharardadForoosh.codemelikharidar]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text23" Left="3.01" Top="252.98" Width="98.64" Height="18.9" Text="متولد" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text24" Left="222.43" Top="274.11" Width="528.36" Height="18.9" Text="ساکن [prs_RptGharardadForoosh.addresskharidar]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text25" Left="3.53" Top="273.76" Width="218.86" Height="18.9" Text="تلفن [prs_RptGharardadForoosh.mobilekharidar]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text26" Left="506.14" Top="294.16" Width="245.35" Height="18.9" Text="با وکالت/قیومیت/ولایت/وصایت [prs_RptGharardadForoosh.nameVakalatkharidar] [prs_RptGharardadForoosh.familyVakalatkharidar]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text27" Left="428.66" Top="294.15" Width="77.52" Height="18.9" Text="فرزند [prs_RptGharardadForoosh.fathernameVakalatkharidar]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text28" Left="268.77" Top="294.15" Width="157.97" Height="18.9" Text="به شماره شناسنامه [prs_RptGharardadForoosh.shenasnameNoVakalatkharidar]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text29" Left="169.28" Top="294.55" Width="98.64" Height="18.9" Text="متولد [prs_RptGharardadForoosh.tarihtavalodVakalatkharidar]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text2" Left="540.2" Top="89.37" Width="209.36" Height="71.04" Text="خلاصه این قرارداد در صفحه دفتر&amp;#13;&amp;#10;ثبت مشاور ، جلد به شماره&amp;#13;&amp;#10;در تاریخ  ثبت شده است ." VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text31" Left="469.58" Top="320.14" Width="279.98" Height="18.9" Text="ماده 2 - موضوع و مشخصات مورد معامله" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text32" Left="6.99" Top="342.16" Width="742.02" Height="107.65" Text="عبارتست از انتقال [prs_RptGharardadForoosh.fldDong] دانگ/یک باب [prs_RptGharardadForoosh.TitleMelk] واقع در [prs_RptGharardadForoosh.fldAddressMelk] داراي پلاك ثبتی شماره   فرعی از   اصلی قطعه   واقع در بخش   حوزه ثبتی   به مساحت عرصه   متر مربع و اعیان   متر مربع بانضمام پارکینگ   و انباری    دارای حق اشتراک آب/ برق/ گاز اختصاصی/ اشتراکی/ شوفاژ/ روشن/ غیرروشن/ کولر/ تلفن دایر/ غیردایر به شماره   و دارای سند چاپی به شماره    به نشانی" HorzAlign="Justify" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text33" Left="559.9" Top="453.41" Width="188.92" Height="18.9" Text="ماده 3 - ثمن معامله" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text34" Left="6.99" Top="473.51" Width="742.02" Height="88.85" Text="3-1 ثمن مورد معامله به طور مقطوع    ریال به حروف      ریال تعیین گردید.&amp;#13;&amp;#10;3-2 همزمان با این توافق مبلغ    ریال معادل   تومان نقدا/طی چک شماره    بانک     شعبه     به فروشنده پرداخت گردید باقیمانده ثمن   ریال در زمان تنظیم سند  در دفتر اسناد رسمی پرداخت خواهد شد.&amp;#13;&amp;#10;" HorzAlign="Justify" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text35" Left="548.49" Top="562.95" Width="200.64" Height="18.9" Text="ماده 4 - شرایط مربوط به تنظیم سند" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text36" Left="6.99" Top="586.59" Width="742.02" Height="119.37" Text="1 -4 طرفین متعهد شدند جهت تنظیم سند طبق قرارداد در تاریخ    در دفتر اسناد رسمی شماره    حاضر شوند و فروشنده متعهد گردید سند را به نام خریدار و یا هرکس که خریدار معرفی نماید انتقال دهد، در ضمن اجرای تعهد به تنظیم سند از طرف فروشنده بنام انتقال گیرنده بعدی موکول به احراز انتقال از طریق ارائه قرارداد میباشد. در صورت عدم حضور هر یک از طرفین در دفترخانه اسناد رسمی برای تنظیم سند گواهی سردفتر مثبت تخلف نامبرده می باشد.&amp;#13;&amp;#10;2-4 عدم ارائه مستندات و مدارک لازم جهت تنظیم سند از طرف فروشنده و عدم پرداخت ثمن توسط خریدار در حکم عدم حضور است و سردفتر در موارد مذکور مجاز به صدور گواهی عدم حضور می باشد.&amp;#13;" HorzAlign="Justify" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text37" Left="560.95" Top="708.5" Width="188.92" Height="18.9" Text="ماده 5 - شرایط تسلیم مورد معامله" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text38" Left="6.99" Top="727.3" Width="742.02" Height="182.54" Text="5-1 فروشنده مکلف است مورد معامله را در تاریخ   با تمام توابع و ملحقات و منضمات آن تسلیم خریدار کند و هرگونه موانع در استیفاء و بهره برداری کامل از مورد معامله را برطرف کند.&amp;#13;&amp;#10;5-2 در صورتیکه معلوم گردد مورد معامله به جهت قوه قاهره قابلیت انتقال نداشته و این عامل مربوط به زمان انعقاد مبایعه نامه باشد عقد باطل است و فروشنده موظف است ثمن دریافتی را به خریدار عودت نماید.&amp;#13;&amp;#10;5-3 در صورتیکه معلوم گردد مورد معامله به هر علتی غیر از عامل قوه قاهره مانند رهن، اجاره، مصادره، عملیات اجرایی دادگستری و یا اجرای اسناد رسمی، مستحق للغیر و غصبی بودن قانونا قابل انتقال به خریدار نبوده، فروشنده موظف است علاوه بر استرداد ثمن معامله، معادل    ریال را بعنوان خسارت به خریدار بپردازد.&amp;#13;&amp;#10;5-4 کلیه هزینه های ناشی از تسلیم مورد معامله بر عهده فروشنده است مگر اینکه به صورت دیگری توافق شده باشد." HorzAlign="Justify" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text39" Left="561.33" Top="917.4" Width="188.92" Height="18.9" Text="ماده 6 - آثار قرارداد" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text40" Left="6.99" Top="939.66" Width="742.02" Height="337.77" Text="1-6 این قرارداد فروشنده را از هرگونه انتقال مورد معامله به هر عنوان و دلیل به غیر از خریدار منع میکند. در صورت تخلف و انتقال به غیر، خریدار حق خواهد داشت در خواست فسخ قرارداد را نموده و یا با اقامه دعوی ابطال به طرفیت فروشنده و منقل الیه، الزام فروشنده را به انتقال مورد معامله بخواهد در صورتیکه الزام ممکن نباشد خریدار حق فسخ معامله را دارد و فروشنده موظف است کلیه هزینه هایی که خریدار متقبل شده یپردازد و معادل   ریال بعنوان خسارت تخلف از عدم انجام تعهد به وی پرداخت نماید.&amp;#13;&amp;#10;2-6 فروشنده متعهد است قبلا و یا حداکثر تا زمان مقرر برای تنطیم سند رسمی کلیه جوازها و مدارک لازم را از مرجع مختلف در خصوص مورد معامله از قبیل مفاصا حساب شهرداری، مالیاتی و غیره را اخذ نماید.&amp;#13;&amp;#10;3-6 فروشنده مکلف است کلیه بدهی های احتمالی در خصوص توابع، اعیان، مستحدثات و امکانات موجود در مورد معامله را حداکثر تا زمان تنظیم سند رسمی تسویه نماید.&amp;#13;&amp;#10;4-6 هزینه های نقل و انتقال اعم از دارائی، شهرداری و ... بعهده فروشنده است و هزینه حق الثبت و حق التحریر بر عهده طرفین می باشد.&amp;#13;&amp;#10;5-6 قیمت توافق شده برای معامله در بند 1 ماده 3 به هیچ عنوان و به جهت نوسان قیمت مورد معامله قابل تغییر نیست و از این حیث حق ادعایی برای فروشنده یا خریدار متصور نیست.&amp;#13;&amp;#10;6-6 کلیه خیارات از جمله خیار غبن به استثنای خیار تدلیس با اقرار طرفیت اسقاط گردید.&amp;#13;&amp;#10;7-6 در صورتیکه عدم اجرای تعهد از جانب فروشنده باشد وی مکلف است به ازای هر روز تاخیر مبلغ    ریال به عنوان خسارت تاخیر اجرای تعهد به طرف مقابل پرداخت نماید و در صورتیکه ممتنع خریدار باشد وی مکلف است به ازای هر روز تاخیر مبلغ    ریال بعنوان خسارت تاخیر اجرای تعهد در وجه طرف مقابل پرداخت نماید. خسارت مذکور علاوه بر انجام تعهد اصلی بوده و با آن قابل جمع است" HorzAlign="Justify" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text41" Left="702.33" Top="1280.13" Width="46.44" Height="18.9" Text="ماده 7" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text42" Left="7.99" Top="1299.79" Width="740.96" Height="49.51" Text="حق الزحمه مشاور املاک طبق تعرکمیسیون نظارت شهرستان بالمناصفه بعهده طرفین است که همزمان با امضاء این قرارداد به موجب قبوض شماره    و   پرداخت شد." HorzAlign="Justify" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text43" Left="702.7" Top="1358.54" Width="46.44" Height="18.9" Text="ماده 8" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text44" Left="9.13" Top="1378.57" Width="739.76" Height="79.39" Text="این قرارداد در تاریخ    در دفتر مشاوره املاک شماره   به نشانی    در سه نسخه بین طرفین تنظیم، امضاء و مبادله گردید که با تنظیم سند رسمی از درجه اعتبار ساقط است. و مفاد 343 و 344 و 352 قانون تجارت توسط مشاور املاک به متعاملین تفهیم گردید." HorzAlign="Justify" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+      &lt;TextObject Name="Text53" Left="687.23" Top="1463.24" Width="61.94" Height="18.9" Text="توضیحات" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+      &lt;TextObject Name="Text54" Left="5.31" Top="1485.21" Width="743.18" Height="140.62" HorzAlign="Justify" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt"/&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="1629.87" Width="756"/&gt;
+    &lt;PageFooterBand Name="PageFooter1" Top="1633.91" Width="756" Height="137.19" PrintOn="LastPage, OddPages, EvenPages"&gt;
+      &lt;TableObject Name="Table2" Left="3.21" Width="750.77" Height="137.19"&gt;
+        &lt;TableColumn Name="Column4" Width="173.55"/&gt;
+        &lt;TableColumn Name="Column5" Width="152.34"/&gt;
+        &lt;TableColumn Name="Column6" Width="143.64"/&gt;
+        &lt;TableColumn Name="Column7" Width="150.44"/&gt;
+        &lt;TableColumn Name="Column8" Width="130.8"/&gt;
+        &lt;TableRow Name="Row5" Height="137.19"&gt;
+          &lt;TableCell Name="Cell19" Text="با احراز هویت متعاملین و مدارك و اسناد مورد&amp;#13;&amp;#10;معامله تمام مراتب مندرج در این مبایعه نامه به تایید&amp;#13;&amp;#10;و گواهی اینجانب می رسد .&amp;#13;&amp;#10;مهر و امضاء مشاور املاك" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Text="امضای شاهد2" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Text="امضای شاهد1" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell22" Text="امضای فروشنده" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell23" Text="امضای خریدار" HorzAlign="Center" VertAlign="Center" Font="IRANSansWeb(FaNum), 9pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageFooterBand&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="bindingSource1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>282, 17</value>
+  </metadata>
+  <metadata name="prs_RptGhardadEjareTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>509, 17</value>
+  </metadata>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>150</value>
+  </metadata>
+</root>

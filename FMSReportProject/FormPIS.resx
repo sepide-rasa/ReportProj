@@ -1,0 +1,542 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="RptListGhatarVoroodi.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="RptListGhatarVoroodi.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="04/16/2022 07:48:13" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="pIS.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="pIS.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="flddesc" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_RptListGhatarVoroodi_Khoroji" ReferenceName="pIS.prs_RptListGhatarVoroodi_Khoroji" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTrain_P_DetailId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldLine_No" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldTrain_No" DataType="System.String"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldCompanyName" DataType="System.String"/&gt;
+      &lt;Column Name="fldStName" DataType="System.String"/&gt;
+      &lt;Column Name="fldMabda_StName" DataType="System.String"/&gt;
+      &lt;Column Name="fldMaghsad_StName" DataType="System.String"/&gt;
+      &lt;Column Name="fldStatusTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldGateName" DataType="System.String"/&gt;
+      &lt;Column Name="fldLine_NoStr" DataType="System.String"/&gt;
+      &lt;Column Name="fldMabda_NahiName" DataType="System.String"/&gt;
+      &lt;Column Name="fldMaghsad_NahiName" DataType="System.String"/&gt;
+      &lt;Column Name="fldTrainGroupName" DataType="System.String"/&gt;
+      &lt;Column Name="fldNameNahi" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="AzTarikh" DataType="System.String"/&gt;
+    &lt;Parameter Name="TaTarikh" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9" LeftMargin="5" TopMargin="5" RightMargin="5" BottomMargin="5" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="1084.86" Height="123.18"&gt;
+      &lt;TableObject Name="Table8" Left="6.89" Top="1.14" Width="1071.09" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="217.06"/&gt;
+        &lt;TableColumn Name="Column11" Width="500"/&gt;
+        &lt;TableColumn Name="Column57" Width="1"/&gt;
+        &lt;TableColumn Name="Column58" Width="177.29"/&gt;
+        &lt;TableColumn Name="Column79" Width="175.74"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش لیست قطارهای ورودی از تاریخ [AzTarikh] تا تاریخ [TaTarikh]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="3" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87"/&gt;
+          &lt;TableCell Name="Cell111" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+          &lt;TableCell Name="Cell112"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell113" Text="وزارت راه و شهرسازی &amp;#13;&amp;#10;شرکت راه آهن جمهوری اسلامی ایران&amp;#13;&amp;#10;(سهامی خاص)" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 9pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+          &lt;TableCell Name="Cell114"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;GroupHeaderBand Name="GroupHeader1" Top="127.18" Width="1084.86" Height="0.76" RepeatOnEveryPage="true" Condition="[prs_RptListGhatarVoroodi_Khoroji.fldStName]"&gt;
+      &lt;GroupHeaderBand Name="GroupHeader2" Top="131.94" Width="1084.86" Height="60.16" RepeatOnEveryPage="true" Condition="[prs_RptListGhatarVoroodi_Khoroji.fldStatusTitle]"&gt;
+        &lt;TableObject Name="Table2" Left="10.34" Top="36.11" Width="1064.19" Height="24.05" Border.Lines="All"&gt;
+          &lt;TableColumn Name="Column6" Width="120.96"/&gt;
+          &lt;TableColumn Name="Column7" Width="114.54"/&gt;
+          &lt;TableColumn Name="Column8" Width="7.8"/&gt;
+          &lt;TableColumn Name="Column68" Width="121.33"/&gt;
+          &lt;TableColumn Name="Column69" Width="108.83"/&gt;
+          &lt;TableColumn Name="Column70" Width="102.05"/&gt;
+          &lt;TableColumn Name="Column71" Width="150.77"/&gt;
+          &lt;TableColumn Name="Column72" Width="83.16"/&gt;
+          &lt;TableColumn Name="Column73" Width="94.1"/&gt;
+          &lt;TableColumn Name="Column74" Width="94.5"/&gt;
+          &lt;TableColumn Name="Column75"/&gt;
+          &lt;TableRow Name="Row5" Height="24.05"&gt;
+            &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ایستگاه مقصد" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ناحیه مقصد" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold" ColSpan="2"/&gt;
+            &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell100" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ایستگاه مبدا" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell101" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ناحیه مبدا" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell102" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="تاریخ" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell103" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام شرکت" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell104" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="گیت" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell105" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="شماره خط" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell106" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="شماره قطار" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell107" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+        &lt;/TableObject&gt;
+        &lt;TableObject Name="Table1" Left="416.17" Top="2.83" Width="657.47" Height="25.7"&gt;
+          &lt;TableColumn Name="Column76" Width="241.82"/&gt;
+          &lt;TableColumn Name="Column77" Width="207.83"/&gt;
+          &lt;TableColumn Name="Column78" Width="207.82"/&gt;
+          &lt;TableRow Name="Row17" Height="25.7"&gt;
+            &lt;TableCell Name="Cell108" Text="وضعیت قطار: [prs_RptListGhatarVoroodi_Khoroji.fldStatusTitle]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell109" Text="دپو: [prs_RptListGhatarVoroodi_Khoroji.fldStName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell110" Text="ناحیه: [prs_RptListGhatarVoroodi_Khoroji.fldNameNahi]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;/TableRow&gt;
+        &lt;/TableObject&gt;
+        &lt;DataBand Name="Data1" Top="196.1" Width="1084.86" Height="24.05" DataSource="prs_RptListGhatarVoroodi_Khoroji"&gt;
+          &lt;TableObject Name="Table11" Left="10.34" Width="1064.19" Height="24.05" Border.Lines="All" EvenStyle="Style1"&gt;
+            &lt;TableColumn Name="Column80" Width="120.96"/&gt;
+            &lt;TableColumn Name="Column81" Width="114.54"/&gt;
+            &lt;TableColumn Name="Column82" Width="7.8"/&gt;
+            &lt;TableColumn Name="Column83" Width="121.33"/&gt;
+            &lt;TableColumn Name="Column84" Width="108.83"/&gt;
+            &lt;TableColumn Name="Column85" Width="102.05"/&gt;
+            &lt;TableColumn Name="Column86" Width="150.77"/&gt;
+            &lt;TableColumn Name="Column87" Width="83.16"/&gt;
+            &lt;TableColumn Name="Column88" Width="94.1"/&gt;
+            &lt;TableColumn Name="Column89" Width="94.5"/&gt;
+            &lt;TableColumn Name="Column90"/&gt;
+            &lt;TableRow Name="Row18" Height="24.05"&gt;
+              &lt;TableCell Name="Cell115" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji.fldMaghsad_StName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell116" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji.fldMaghsad_NahiName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt" ColSpan="2"/&gt;
+              &lt;TableCell Name="Cell117" Border.Lines="Left" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell118" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji.fldMabda_StName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell119" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji.fldMabda_NahiName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell120" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji.fldTarikh]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell121" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji.fldCompanyName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell122" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji.fldGateName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell123" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji.fldLine_No]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell124" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji.fldTrain_No]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell125" Border.Lines="Left" Text="[Row#]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;/TableRow&gt;
+          &lt;/TableObject&gt;
+        &lt;/DataBand&gt;
+        &lt;GroupFooterBand Name="GroupFooter2" Top="224.15" Width="1084.86"/&gt;
+      &lt;/GroupHeaderBand&gt;
+      &lt;GroupFooterBand Name="GroupFooter1" Top="228.15" Width="1084.86"/&gt;
+    &lt;/GroupHeaderBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="232.15" Width="1084.86"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="pIS.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>307, 20</value>
+  </metadata>
+  <metadata name="bindingSource1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>179, 17</value>
+  </metadata>
+  <metadata name="prs_GetDateTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>424, 10</value>
+  </metadata>
+  <metadata name="RptListGhatarVoroodi_Khoroji.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>615, 10</value>
+  </metadata>
+  <data name="RptListGhatarVoroodi_Khoroji.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="04/16/2022 07:48:13" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="pIS.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="pIS.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="flddesc" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_RptListGhatarVoroodi_Khoroji1" ReferenceName="pIS.prs_RptListGhatarVoroodi_Khoroji1" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTrain_P_DetailId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldLine_No" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldTrain_No" DataType="System.String"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldCompanyName" DataType="System.String"/&gt;
+      &lt;Column Name="fldStName" DataType="System.String"/&gt;
+      &lt;Column Name="fldMabda_StName" DataType="System.String"/&gt;
+      &lt;Column Name="fldMaghsad_StName" DataType="System.String"/&gt;
+      &lt;Column Name="fldStatusTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldGateName" DataType="System.String"/&gt;
+      &lt;Column Name="fldLine_NoStr" DataType="System.String"/&gt;
+      &lt;Column Name="fldMabda_NahiName" DataType="System.String"/&gt;
+      &lt;Column Name="fldMaghsad_NahiName" DataType="System.String"/&gt;
+      &lt;Column Name="fldTrainGroupName" DataType="System.String"/&gt;
+      &lt;Column Name="fldNameNahi" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="AzTarikh" DataType="System.String"/&gt;
+    &lt;Parameter Name="TaTarikh" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9" LeftMargin="5" TopMargin="5" RightMargin="5" BottomMargin="5" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="1084.86" Height="123.18"&gt;
+      &lt;TableObject Name="Table8" Left="6.89" Top="1.14" Width="1071.09" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="217.06"/&gt;
+        &lt;TableColumn Name="Column11" Width="500"/&gt;
+        &lt;TableColumn Name="Column57" Width="1"/&gt;
+        &lt;TableColumn Name="Column58" Width="177.29"/&gt;
+        &lt;TableColumn Name="Column79" Width="175.74"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش لیست قطارهای خروجی از تاریخ [AzTarikh] تا تاریخ [TaTarikh]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="3" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87"/&gt;
+          &lt;TableCell Name="Cell111" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+          &lt;TableCell Name="Cell112"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell113" Text="وزارت راه و شهرسازی &amp;#13;&amp;#10;شرکت راه آهن جمهوری اسلامی ایران&amp;#13;&amp;#10;(سهامی خاص)" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 9pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+          &lt;TableCell Name="Cell114"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;GroupHeaderBand Name="GroupHeader1" Top="127.18" Width="1084.86" Height="0.76" RepeatOnEveryPage="true" Condition="[prs_RptListGhatarVoroodi_Khoroji1.fldStName]"&gt;
+      &lt;GroupHeaderBand Name="GroupHeader2" Top="131.94" Width="1084.86" Height="60.16" RepeatOnEveryPage="true" Condition="[prs_RptListGhatarVoroodi_Khoroji1.fldStatusTitle]"&gt;
+        &lt;TableObject Name="Table2" Left="10.34" Top="36.11" Width="1064.19" Height="24.05" Border.Lines="All"&gt;
+          &lt;TableColumn Name="Column6" Width="120.96"/&gt;
+          &lt;TableColumn Name="Column7" Width="114.54"/&gt;
+          &lt;TableColumn Name="Column8" Width="7.8"/&gt;
+          &lt;TableColumn Name="Column68" Width="121.33"/&gt;
+          &lt;TableColumn Name="Column69" Width="108.83"/&gt;
+          &lt;TableColumn Name="Column70" Width="102.05"/&gt;
+          &lt;TableColumn Name="Column71" Width="150.77"/&gt;
+          &lt;TableColumn Name="Column72" Width="83.16"/&gt;
+          &lt;TableColumn Name="Column73" Width="94.1"/&gt;
+          &lt;TableColumn Name="Column74" Width="94.5"/&gt;
+          &lt;TableColumn Name="Column75"/&gt;
+          &lt;TableRow Name="Row5" Height="24.05"&gt;
+            &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ایستگاه مقصد" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ناحیه مقصد" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold" ColSpan="2"/&gt;
+            &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell100" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ایستگاه مبدا" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell101" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ناحیه مبدا" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell102" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="تاریخ" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell103" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام شرکت" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell104" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="گیت" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell105" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="شماره خط" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell106" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="شماره قطار" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell107" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+        &lt;/TableObject&gt;
+        &lt;TableObject Name="Table1" Left="416.17" Top="2.83" Width="657.47" Height="25.7"&gt;
+          &lt;TableColumn Name="Column76" Width="241.82"/&gt;
+          &lt;TableColumn Name="Column77" Width="207.83"/&gt;
+          &lt;TableColumn Name="Column78" Width="207.82"/&gt;
+          &lt;TableRow Name="Row17" Height="25.7"&gt;
+            &lt;TableCell Name="Cell108" Text="وضعیت قطار: [prs_RptListGhatarVoroodi_Khoroji.fldStatusTitle]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell109" Text="دپو: [prs_RptListGhatarVoroodi_Khoroji.fldStName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell110" Text="ناحیه: [prs_RptListGhatarVoroodi_Khoroji.fldNameNahi]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;/TableRow&gt;
+        &lt;/TableObject&gt;
+        &lt;DataBand Name="Data1" Top="196.1" Width="1084.86" Height="24.05" DataSource="prs_RptListGhatarVoroodi_Khoroji1"&gt;
+          &lt;TableObject Name="Table11" Left="10.34" Width="1064.19" Height="24.05" Border.Lines="All" EvenStyle="Style1"&gt;
+            &lt;TableColumn Name="Column80" Width="120.96"/&gt;
+            &lt;TableColumn Name="Column81" Width="114.54"/&gt;
+            &lt;TableColumn Name="Column82" Width="7.8"/&gt;
+            &lt;TableColumn Name="Column83" Width="121.33"/&gt;
+            &lt;TableColumn Name="Column84" Width="108.83"/&gt;
+            &lt;TableColumn Name="Column85" Width="102.05"/&gt;
+            &lt;TableColumn Name="Column86" Width="150.77"/&gt;
+            &lt;TableColumn Name="Column87" Width="83.16"/&gt;
+            &lt;TableColumn Name="Column88" Width="94.1"/&gt;
+            &lt;TableColumn Name="Column89" Width="94.5"/&gt;
+            &lt;TableColumn Name="Column90"/&gt;
+            &lt;TableRow Name="Row18" Height="24.05"&gt;
+              &lt;TableCell Name="Cell115" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji1.fldMaghsad_StName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell116" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji1.fldMaghsad_NahiName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt" ColSpan="2"/&gt;
+              &lt;TableCell Name="Cell117" Border.Lines="Left" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell118" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji1.fldMabda_StName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell119" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji1.fldMabda_NahiName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell120" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji1.fldTarikh]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell121" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji1.fldCompanyName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell122" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji1.fldGateName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell123" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji1.fldLine_No]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell124" Border.Lines="Left" Text="[prs_RptListGhatarVoroodi_Khoroji1.fldTrain_No]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;TableCell Name="Cell125" Border.Lines="Left" Text="[Row#]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;/TableRow&gt;
+          &lt;/TableObject&gt;
+        &lt;/DataBand&gt;
+        &lt;GroupFooterBand Name="GroupFooter2" Top="224.15" Width="1084.86"/&gt;
+      &lt;/GroupHeaderBand&gt;
+      &lt;GroupFooterBand Name="GroupFooter1" Top="228.15" Width="1084.86"/&gt;
+    &lt;/GroupHeaderBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="232.15" Width="1084.86"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="report1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>833, 14</value>
+  </metadata>
+  <data name="report1.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="04/16/2022 07:48:13" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="pIS.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="pIS.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="flddesc" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_RptPaggingLog" ReferenceName="pIS.prs_RptPaggingLog" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldMatn" DataType="System.String"/&gt;
+      &lt;Column Name="fldNameNahi" DataType="System.String"/&gt;
+      &lt;Column Name="fldNamePagger" DataType="System.String"/&gt;
+      &lt;Column Name="StartTimes" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldtime" DataType="System.TimeSpan"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="Tarikh" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" RawPaperSize="9" LeftMargin="5" TopMargin="5" RightMargin="5" BottomMargin="5" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="756" Height="163"&gt;
+      &lt;TableObject Name="Table8" Left="3.54" Top="1.14" Width="748.92" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="170.98"/&gt;
+        &lt;TableColumn Name="Column11" Width="409.27"/&gt;
+        &lt;TableColumn Name="Column57" Width="1"/&gt;
+        &lt;TableColumn Name="Column58" Width="0.24"/&gt;
+        &lt;TableColumn Name="Column79" Width="167.43"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش متن های پیج شده در تاریخ [Tarikh]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt" ColSpan="3" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87"/&gt;
+          &lt;TableCell Name="Cell111" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+          &lt;TableCell Name="Cell112"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell113" Text="وزارت راه و شهرسازی &amp;#13;&amp;#10;شرکت راه آهن جمهوری اسلامی ایران&amp;#13;&amp;#10;(سهامی خاص)" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 9pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+          &lt;TableCell Name="Cell114"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table2" Left="8.45" Top="138.95" Width="739.09" Height="24.05" Border.Lines="All"&gt;
+        &lt;TableColumn Name="Column6" Width="105.08"/&gt;
+        &lt;TableColumn Name="Column7" Width="129.29"/&gt;
+        &lt;TableColumn Name="Column8" Width="324.44"/&gt;
+        &lt;TableColumn Name="Column68" Width="128.13"/&gt;
+        &lt;TableColumn Name="Column69" Width="52.15"/&gt;
+        &lt;TableRow Name="Row5" Height="24.05"&gt;
+          &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ساعت" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام و نام خانوادگی" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="متن" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell100" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ناحیه" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell101" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="167" Width="756" Height="23.81" CanGrow="true" DataSource="prs_RptPaggingLog"&gt;
+      &lt;TextObject Name="Text1" Left="7.84" Width="106.6" Height="23.81" Border.Lines="All" CanGrow="true" GrowToBottom="true" EvenStyle="Style1" Text="[prs_RptPaggingLog.StartTimes]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text2" Left="114.18" Width="127.37" Height="23.81" Border.Lines="All" CanGrow="true" GrowToBottom="true" EvenStyle="Style1" Text="[prs_RptPaggingLog.fldNamePagger]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text3" Left="242.37" Width="324.95" Height="23.81" Border.Lines="All" CanGrow="true" GrowToBottom="true" EvenStyle="Style1" Text="[prs_RptPaggingLog.fldMatn]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text4" Left="567.39" Width="127.72" Height="23.81" Border.Lines="All" CanGrow="true" GrowToBottom="true" EvenStyle="Style1" Text="[prs_RptPaggingLog.fldNameNahi]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text5" Left="695.48" Width="51.41" Height="23.81" Border.Lines="All" CanGrow="true" GrowToBottom="true" EvenStyle="Style1" Text="[Row#]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="194.81" Width="756"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+</root>

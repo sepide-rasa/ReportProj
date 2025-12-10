@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="RasaFMSPayRollDBModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityContainer Name="RasaFMSPayRollDBEntities" annotation:LazyLoadingEnabled="true">
+    <FunctionImport Name="spr_Pay_RptFishEydi" ReturnType="Collection(RasaFMSPayRollDBModel.spr_Pay_RptFishEydi_Result)">
+      <Parameter Name="Year" Mode="In" Type="Int16" />
+      <Parameter Name="Month" Mode="In" Type="Byte" />
+      <Parameter Name="NobatPardakht" Mode="In" Type="Byte" />
+      <Parameter Name="Personal" Mode="In" Type="Int32" />
+    </FunctionImport>
+  </EntityContainer>
+  <ComplexType Name="spr_Pay_RptFishEydi_Result">
+    <Property Type="Int32" Name="fldMablagh" Nullable="true" />
+    <Property Type="String" Name="fldShomareHesab" Nullable="true" MaxLength="50" />
+    <Property Type="String" Name="fldSh_Personali" Nullable="true" MaxLength="50" />
+    <Property Type="Int32" Name="fldPersonalId" Nullable="true" />
+    <Property Type="String" Name="fldName" Nullable="true" MaxLength="50" />
+    <Property Type="String" Name="fldFamily" Nullable="true" MaxLength="50" />
+    <Property Type="String" Name="fldFatherName" Nullable="true" MaxLength="50" />
+    <Property Type="Byte" Name="fldType" Nullable="true" />
+    <Property Type="String" Name="Title" Nullable="true" MaxLength="50" />
+    <Property Type="String" Name="fldMahaleKhedmat" Nullable="true" MaxLength="150" />
+  </ComplexType>
+</Schema>

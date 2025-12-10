@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="RasaFMSPayRollDBModelStoreContainer" CdmEntityContainer="RasaFMSPayRollDBEntities">
+    <FunctionImportMapping FunctionImportName="spr_Pay_RptFishEydi" FunctionName="RasaFMSPayRollDBModel.Store.spr_Pay_RptFishEydi">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="RasaFMSPayRollDBModel.spr_Pay_RptFishEydi_Result">
+          <ScalarProperty Name="fldMablagh" ColumnName="fldMablagh" />
+          <ScalarProperty Name="fldShomareHesab" ColumnName="fldShomareHesab" />
+          <ScalarProperty Name="fldSh_Personali" ColumnName="fldSh_Personali" />
+          <ScalarProperty Name="fldPersonalId" ColumnName="fldPersonalId" />
+          <ScalarProperty Name="fldName" ColumnName="fldName" />
+          <ScalarProperty Name="fldFamily" ColumnName="fldFamily" />
+          <ScalarProperty Name="fldFatherName" ColumnName="fldFatherName" />
+          <ScalarProperty Name="fldType" ColumnName="fldType" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="fldMahaleKhedmat" ColumnName="fldMahaleKhedmat" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+  </EntityContainerMapping>
+</Mapping>

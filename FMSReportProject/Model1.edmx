@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="RasaFMSPayRollDBModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <Function Name="spr_Pay_RptFishEydi" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="Year" Type="smallint" Mode="In" />
+          <Parameter Name="Month" Type="tinyint" Mode="In" />
+          <Parameter Name="NobatPardakht" Type="tinyint" Mode="In" />
+          <Parameter Name="Personal" Type="int" Mode="In" />
+        </Function>
+        <EntityContainer Name="RasaFMSPayRollDBModelStoreContainer" />
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="RasaFMSPayRollDBModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityContainer Name="RasaFMSPayRollDBEntities" annotation:LazyLoadingEnabled="true" >
+          <FunctionImport Name="spr_Pay_RptFishEydi" ReturnType="Collection(RasaFMSPayRollDBModel.spr_Pay_RptFishEydi_Result)">
+            <Parameter Name="Year" Mode="In" Type="Int16" />
+            <Parameter Name="Month" Mode="In" Type="Byte" />
+            <Parameter Name="NobatPardakht" Mode="In" Type="Byte" />
+            <Parameter Name="Personal" Mode="In" Type="Int32" />
+          </FunctionImport>
+        </EntityContainer>
+        <ComplexType Name="spr_Pay_RptFishEydi_Result">
+          <Property Type="Int32" Name="fldMablagh" Nullable="true" />
+          <Property Type="String" Name="fldShomareHesab" Nullable="true" MaxLength="50" />
+          <Property Type="String" Name="fldSh_Personali" Nullable="true" MaxLength="50" />
+          <Property Type="Int32" Name="fldPersonalId" Nullable="true" />
+          <Property Type="String" Name="fldName" Nullable="true" MaxLength="50" />
+          <Property Type="String" Name="fldFamily" Nullable="true" MaxLength="50" />
+          <Property Type="String" Name="fldFatherName" Nullable="true" MaxLength="50" />
+          <Property Type="Byte" Name="fldType" Nullable="true" />
+          <Property Type="String" Name="Title" Nullable="true" MaxLength="50" />
+          <Property Type="String" Name="fldMahaleKhedmat" Nullable="true" MaxLength="150" />
+        </ComplexType>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="RasaFMSPayRollDBModelStoreContainer" CdmEntityContainer="RasaFMSPayRollDBEntities" >
+          <FunctionImportMapping FunctionImportName="spr_Pay_RptFishEydi" FunctionName="RasaFMSPayRollDBModel.Store.spr_Pay_RptFishEydi">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="RasaFMSPayRollDBModel.spr_Pay_RptFishEydi_Result">
+                <ScalarProperty Name="fldMablagh" ColumnName="fldMablagh" />
+                <ScalarProperty Name="fldShomareHesab" ColumnName="fldShomareHesab" />
+                <ScalarProperty Name="fldSh_Personali" ColumnName="fldSh_Personali" />
+                <ScalarProperty Name="fldPersonalId" ColumnName="fldPersonalId" />
+                <ScalarProperty Name="fldName" ColumnName="fldName" />
+                <ScalarProperty Name="fldFamily" ColumnName="fldFamily" />
+                <ScalarProperty Name="fldFatherName" ColumnName="fldFatherName" />
+                <ScalarProperty Name="fldType" ColumnName="fldType" />
+                <ScalarProperty Name="Title" ColumnName="Title" />
+                <ScalarProperty Name="fldMahaleKhedmat" ColumnName="fldMahaleKhedmat" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

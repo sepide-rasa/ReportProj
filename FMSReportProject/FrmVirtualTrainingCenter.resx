@@ -1,0 +1,1644 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="RptTeacher.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="RptTeacher.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="07/01/2020 07:45:02" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="virtualTrainingCenter.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="virtualTrainingCenter.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblAshakhasTeacherSelect" ReferenceName="virtualTrainingCenter.prs_tblAshakhasTeacherSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldFamily" DataType="System.String"/&gt;
+      &lt;Column Name="fldNameFamily" DataType="System.String"/&gt;
+      &lt;Column Name="fldFileId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldCodeMeli" DataType="System.String"/&gt;
+      &lt;Column Name="fldEmail" DataType="System.String"/&gt;
+      &lt;Column Name="fldMobile" DataType="System.String"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldFatherName" DataType="System.String"/&gt;
+      &lt;Column Name="fldUniversityName" DataType="System.String"/&gt;
+      &lt;Column Name="fldSeen" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldFollow" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldCodeCollege" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="NameState" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="1047.06" Height="123.18"&gt;
+      &lt;TableObject Name="Table8" Left="6.76" Top="1.14" Width="1033.55" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="191.03"/&gt;
+        &lt;TableColumn Name="Column11" Width="500"/&gt;
+        &lt;TableColumn Name="Column57" Width="175.81"/&gt;
+        &lt;TableColumn Name="Column58" Width="166.71"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش اساتید استان [NameState]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87" RowSpan="2"&gt;
+            &lt;PictureObject Name="Picture1" Left="47.25" Width="75.6" Height="75.6" DataColumn="prs_tblSettingSelect.fldFile"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" Text="وزارت علوم، تحقیقات و فناوری&amp;#13;&amp;#10;دانشگاه فنی و حرفه ای" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;GroupHeaderBand Name="GroupHeader1" Top="127.18" Width="1047.06" Height="67.62" RepeatOnEveryPage="true" Condition="[prs_tblAshakhasTeacherSelect.fldUniversityName]"&gt;
+      &lt;TableObject Name="Table2" Left="95.84" Top="43.57" Width="855.39" Height="24.05" Border.Lines="All"&gt;
+        &lt;TableColumn Name="Column6" Width="290.26"/&gt;
+        &lt;TableColumn Name="Column7" Width="98.66"/&gt;
+        &lt;TableColumn Name="Column8" Width="128.92"/&gt;
+        &lt;TableColumn Name="Column12" Width="148.55"/&gt;
+        &lt;TableColumn Name="Column71" Width="122.85"/&gt;
+        &lt;TableColumn Name="Column72"/&gt;
+        &lt;TableRow Name="Row5" Height="24.05"&gt;
+          &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ایمیل" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام پدر" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="کد ملی" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell25" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام خانوادگی" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell103" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell104" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table1" Left="236.25" Top="9.45" Width="718.17" Height="28.35"&gt;
+        &lt;TableColumn Name="Column65" Width="283.49"/&gt;
+        &lt;TableColumn Name="Column66" Width="434.68"/&gt;
+        &lt;TableRow Name="Row16" Height="28.35"&gt;
+          &lt;TableCell Name="Cell97" Text="کد دانشگاه: [prs_tblAshakhasTeacherSelect.fldCodeCollege]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt"/&gt;
+          &lt;TableCell Name="Cell98" Text="نام دانشگاه: [prs_tblAshakhasTeacherSelect.fldUniversityName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TextObject Name="Text1" Left="94.5" Top="18.9" Width="75.6" Height="18.9" PrintOn="RepeatedBand" Text="ادامه از قبل..." VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold" TextFill.Color="Red"/&gt;
+      &lt;DataBand Name="Data1" Top="198.8" Width="1047.06" Height="30.24" DataSource="prs_tblAshakhasTeacherSelect"&gt;
+        &lt;TableObject Name="Table11" Left="95.84" Width="855.39" Height="30.24" Border.Lines="All" EvenStyle="Style1"&gt;
+          &lt;TableColumn Name="Column73" Width="290.26"/&gt;
+          &lt;TableColumn Name="Column74" Width="98.66"/&gt;
+          &lt;TableColumn Name="Column75" Width="128.92"/&gt;
+          &lt;TableColumn Name="Column76" Width="148.55"/&gt;
+          &lt;TableColumn Name="Column77" Width="122.85"/&gt;
+          &lt;TableColumn Name="Column78"/&gt;
+          &lt;TableRow Name="Row18" Height="30.24"&gt;
+            &lt;TableCell Name="Cell105" Border.Lines="Left" Text="[prs_tblAshakhasTeacherSelect.fldEmail]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell106" Border.Lines="Left" Text="[prs_tblAshakhasTeacherSelect.fldFatherName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell107" Border.Lines="Left" Text="[prs_tblAshakhasTeacherSelect.fldCodeMeli]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell108" Border.Lines="Left" Text="[prs_tblAshakhasTeacherSelect.fldFamily]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell109" Border.Lines="Left" Text="[prs_tblAshakhasTeacherSelect.fldName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell110" Border.Lines="Left" Text="[Row#]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;/TableRow&gt;
+        &lt;/TableObject&gt;
+      &lt;/DataBand&gt;
+      &lt;GroupFooterBand Name="GroupFooter1" Top="233.04" Width="1047.06"/&gt;
+    &lt;/GroupHeaderBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="237.04" Width="1047.06"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="virtualTrainingCenter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>269, 17</value>
+  </metadata>
+  <metadata name="bindingTeachers.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>132, 17</value>
+  </metadata>
+  <metadata name="prs_tblTeachersSelectTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>435, 17</value>
+  </metadata>
+  <metadata name="RptDepartmentOfEducation.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>676, 17</value>
+  </metadata>
+  <data name="RptDepartmentOfEducation.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="07/01/2020 07:45:03" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="virtualTrainingCenter.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="virtualTrainingCenter.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblDepartmentOfEducationSelect" ReferenceName="virtualTrainingCenter.prs_tblDepartmentOfEducationSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="NameReport" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="1047.06" Height="162.12"&gt;
+      &lt;TableObject Name="Table8" Left="6.76" Top="1.14" Width="1033.55" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="191.03"/&gt;
+        &lt;TableColumn Name="Column11" Width="500"/&gt;
+        &lt;TableColumn Name="Column57" Width="175.81"/&gt;
+        &lt;TableColumn Name="Column58" Width="166.71"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش گروه مستندات" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87" RowSpan="2"&gt;
+            &lt;PictureObject Name="Picture1" Left="47.25" Width="75.6" Height="75.6" DataColumn="prs_tblSettingSelect.fldFile"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" Text="وزارت علوم، تحقیقات و فناوری&amp;#13;&amp;#10;دانشگاه فنی و حرفه ای" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table2" Left="189.01" Top="138.07" Width="669.04" Height="24.05" Border.Lines="All"&gt;
+        &lt;TableColumn Name="Column6" Width="337.51"/&gt;
+        &lt;TableColumn Name="Column7" Width="240.41"/&gt;
+        &lt;TableColumn Name="Column8" Width="91.12"/&gt;
+        &lt;TableRow Name="Row5" Height="24.05"&gt;
+          &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="توضیحات" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="عنوان" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف " HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="166.12" Width="1047.06" Height="30.24" DataSource="prs_tblDepartmentOfEducationSelect"&gt;
+      &lt;TableObject Name="Table12" Left="189.01" Width="669.04" Height="30.24" Border.Lines="All" EvenStyle="Style1"&gt;
+        &lt;TableColumn Name="Column79" Width="337.51"/&gt;
+        &lt;TableColumn Name="Column80" Width="240.41"/&gt;
+        &lt;TableColumn Name="Column81" Width="91.12"/&gt;
+        &lt;TableRow Name="Row19" Height="30.24"&gt;
+          &lt;TableCell Name="Cell111" Border.Lines="Left" Text="[prs_tblDepartmentOfEducationSelect.fldDesc]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell112" Border.Lines="Left" Text="[prs_tblDepartmentOfEducationSelect.fldName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell113" Border.Lines="Left" Text="[Row#]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="200.36" Width="1047.06"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="RptFormatFile.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>881, 21</value>
+  </metadata>
+  <data name="RptFormatFile.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="07/01/2020 07:45:03" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="virtualTrainingCenter.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="virtualTrainingCenter.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblFormatFileSelect" ReferenceName="virtualTrainingCenter.prs_tblFormatFileSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldFormatName" DataType="System.String"/&gt;
+      &lt;Column Name="fldPassvand" DataType="System.String"/&gt;
+      &lt;Column Name="fldIcon" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldSize" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldInputId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="NameReport" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="1047.06" Height="162.12"&gt;
+      &lt;TableObject Name="Table8" Left="6.76" Top="1.14" Width="1033.55" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="191.03"/&gt;
+        &lt;TableColumn Name="Column11" Width="500"/&gt;
+        &lt;TableColumn Name="Column57" Width="175.81"/&gt;
+        &lt;TableColumn Name="Column58" Width="166.71"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش فرمت های مجاز" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87" RowSpan="2"&gt;
+            &lt;PictureObject Name="Picture1" Left="47.25" Width="75.6" Height="75.6" DataColumn="prs_tblSettingSelect.fldFile"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" Text="وزارت علوم، تحقیقات و فناوری&amp;#13;&amp;#10;دانشگاه فنی و حرفه ای" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table2" Left="70.89" Top="138.07" Width="905.29" Height="24.05" Border.Lines="All"&gt;
+        &lt;TableColumn Name="Column6" Width="243.01"/&gt;
+        &lt;TableColumn Name="Column7" Width="127.01"/&gt;
+        &lt;TableColumn Name="Column8" Width="261.22"/&gt;
+        &lt;TableColumn Name="Column82" Width="122.85"/&gt;
+        &lt;TableColumn Name="Column83" Width="85.05"/&gt;
+        &lt;TableColumn Name="Column84"/&gt;
+        &lt;TableRow Name="Row5" Height="24.05"&gt;
+          &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="توضیحات" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="حداکثر حجم مجاز" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="پسوند های مجاز" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell114" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام فرمت" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell115" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell116" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف " HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="166.12" Width="1047.06" Height="31.37" DataSource="prs_tblFormatFileSelect"&gt;
+      &lt;TableObject Name="Table13" Left="70.89" Width="905.29" Height="31.37" Border.Lines="All" EvenStyle="Style1"&gt;
+        &lt;TableColumn Name="Column85" Width="243.01"/&gt;
+        &lt;TableColumn Name="Column86" Width="127.01"/&gt;
+        &lt;TableColumn Name="Column87" Width="261.22"/&gt;
+        &lt;TableColumn Name="Column88" Width="122.85"/&gt;
+        &lt;TableColumn Name="Column89" Width="85.05"/&gt;
+        &lt;TableColumn Name="Column90"/&gt;
+        &lt;TableRow Name="Row20" Height="31.37"&gt;
+          &lt;TableCell Name="Cell117" Border.Lines="Left" Text="[prs_tblFormatFileSelect.fldDesc]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell118" Border.Lines="Left" Text="[prs_tblFormatFileSelect.fldSize]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell119" Border.Lines="Left" Text="[prs_tblFormatFileSelect.fldPassvand]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell120" Border.Lines="Left" Text="[prs_tblFormatFileSelect.fldFormatName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell121" Border.Lines="Left" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"&gt;
+            &lt;PictureObject Name="Picture2" Left="28.35" Top="3.78" Width="24.57" Height="24.57" DataColumn="prs_tblFormatFileSelect.fldIcon"/&gt;
+          &lt;/TableCell&gt;
+          &lt;TableCell Name="Cell122" Border.Lines="Left" Text="[Row#]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="201.49" Width="1047.06"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="RptStudent.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>1009, 21</value>
+  </metadata>
+  <data name="RptStudent.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="07/01/2020 07:45:03" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="virtualTrainingCenter.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="virtualTrainingCenter.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblStudentSelect" ReferenceName="virtualTrainingCenter.prs_tblStudentSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldFamily" DataType="System.String"/&gt;
+      &lt;Column Name="fldFatherName" DataType="System.String"/&gt;
+      &lt;Column Name="fldCodeMeli" DataType="System.String"/&gt;
+      &lt;Column Name="fldStudentNumber" DataType="System.String"/&gt;
+      &lt;Column Name="fldUniversityId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldFieldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldSex" DataType="System.Boolean" BindableControl="CheckBox"/&gt;
+      &lt;Column Name="fldDegreeId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTerm" DataType="System.String"/&gt;
+      &lt;Column Name="fldEmail" DataType="System.String"/&gt;
+      &lt;Column Name="fldMobile" DataType="System.String"/&gt;
+      &lt;Column Name="fldFileId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldPassword" DataType="System.String"/&gt;
+      &lt;Column Name="fldNameFamily" DataType="System.String"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldInputId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldFieldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldFieldCode" DataType="System.String"/&gt;
+      &lt;Column Name="fldUniName" DataType="System.String"/&gt;
+      &lt;Column Name="fldCollegeCode" DataType="System.String"/&gt;
+      &lt;Column Name="fldDegreeName" DataType="System.String"/&gt;
+      &lt;Column Name="fldDegreeCode" DataType="System.String"/&gt;
+      &lt;Column Name="fldFirstLogin" DataType="System.Boolean" BindableControl="CheckBox"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="NameState" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="1047.06" Height="123.18"&gt;
+      &lt;TableObject Name="Table8" Left="6.76" Top="1.14" Width="1033.55" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="191.03"/&gt;
+        &lt;TableColumn Name="Column11" Width="500"/&gt;
+        &lt;TableColumn Name="Column57" Width="175.81"/&gt;
+        &lt;TableColumn Name="Column58" Width="166.71"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش دانشجویان استان [NameState]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87" RowSpan="2"&gt;
+            &lt;PictureObject Name="Picture1" Left="47.25" Width="75.6" Height="75.6" DataColumn="prs_tblSettingSelect.fldFile"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" Text="وزارت علوم، تحقیقات و فناوری&amp;#13;&amp;#10;دانشگاه فنی و حرفه ای" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;GroupHeaderBand Name="GroupHeader1" Top="127.18" Width="1047.06" Height="0.76" RepeatOnEveryPage="true" Condition="[prs_tblStudentSelect.fldUniversityId]"&gt;
+      &lt;GroupHeaderBand Name="GroupHeader2" Top="131.94" Width="1047.06" Height="0.76" Condition="[prs_tblStudentSelect.fldDegreeId]"&gt;
+        &lt;GroupHeaderBand Name="GroupHeader3" Top="136.7" Width="1047.06" Height="95.97" Guides="0" RepeatOnEveryPage="true" Condition="[prs_tblStudentSelect.fldFieldId]"&gt;
+          &lt;TableObject Name="Table2" Left="43.86" Top="71.92" Width="959.34" Height="24.05" Border.Lines="All"&gt;
+            &lt;TableColumn Name="Column6" Width="290.26"/&gt;
+            &lt;TableColumn Name="Column7" Width="98.66"/&gt;
+            &lt;TableColumn Name="Column8" Width="81.67"/&gt;
+            &lt;TableColumn Name="Column12" Width="101.3"/&gt;
+            &lt;TableColumn Name="Column71" Width="151.2"/&gt;
+            &lt;TableColumn Name="Column72" Width="179.55"/&gt;
+            &lt;TableColumn Name="Column80" Width="56.7"/&gt;
+            &lt;TableRow Name="Row5" Height="24.05"&gt;
+              &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ایمیل" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+              &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ترم" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+              &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام پدر" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+              &lt;TableCell Name="Cell25" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="کد ملی" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+              &lt;TableCell Name="Cell103" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="شماره دانشجویی" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+              &lt;TableCell Name="Cell104" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام و نام خانوادگی" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+              &lt;TableCell Name="Cell115" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+            &lt;/TableRow&gt;
+          &lt;/TableObject&gt;
+          &lt;TextObject Name="Text1" Left="46.32" Top="47.25" Width="75.6" Height="18.9" PrintOn="RepeatedBand" Text="ادامه از قبل..." VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold" TextFill.Color="Red"/&gt;
+          &lt;TableObject Name="Table1" Left="169.17" Top="9.45" Width="831.57" Height="56.7"&gt;
+            &lt;TableColumn Name="Column65" Width="248.84"/&gt;
+            &lt;TableColumn Name="Column66" Width="201.58"/&gt;
+            &lt;TableColumn Name="Column79" Width="381.15"/&gt;
+            &lt;TableRow Name="Row16" Height="28.35"&gt;
+              &lt;TableCell Name="Cell97" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt"/&gt;
+              &lt;TableCell Name="Cell98" Text="کد دانشگاه: [prs_tblStudentSelect.fldCollegeCode]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt"/&gt;
+              &lt;TableCell Name="Cell113" Text="نام دانشگاه: [prs_tblStudentSelect.fldUniName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt"/&gt;
+            &lt;/TableRow&gt;
+            &lt;TableRow Name="Row19" Height="28.35"&gt;
+              &lt;TableCell Name="Cell111" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt"/&gt;
+              &lt;TableCell Name="Cell112" Text="مقطع: [prs_tblStudentSelect.fldDegreeName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt"/&gt;
+              &lt;TableCell Name="Cell114" Text="رشته: [prs_tblStudentSelect.fldFieldName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt"/&gt;
+            &lt;/TableRow&gt;
+          &lt;/TableObject&gt;
+          &lt;DataBand Name="Data1" Top="236.67" Width="1047.06" Height="30.24" DataSource="prs_tblStudentSelect"&gt;
+            &lt;TableObject Name="Table12" Left="43.86" Width="959.34" Height="30.24" Border.Lines="All" EvenStyle="Style1"&gt;
+              &lt;TableColumn Name="Column81" Width="290.26"/&gt;
+              &lt;TableColumn Name="Column82" Width="98.66"/&gt;
+              &lt;TableColumn Name="Column83" Width="81.67"/&gt;
+              &lt;TableColumn Name="Column84" Width="101.3"/&gt;
+              &lt;TableColumn Name="Column85" Width="151.2"/&gt;
+              &lt;TableColumn Name="Column86" Width="179.55"/&gt;
+              &lt;TableColumn Name="Column87" Width="56.7"/&gt;
+              &lt;TableRow Name="Row20" Height="30.24"&gt;
+                &lt;TableCell Name="Cell116" Border.Lines="Left" Text="[prs_tblStudentSelect.fldEmail]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+                &lt;TableCell Name="Cell117" Border.Lines="Left" Text="[prs_tblStudentSelect.fldTerm]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+                &lt;TableCell Name="Cell118" Border.Lines="Left" Text="[prs_tblStudentSelect.fldFatherName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+                &lt;TableCell Name="Cell119" Border.Lines="Left" Text="[prs_tblStudentSelect.fldCodeMeli]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+                &lt;TableCell Name="Cell120" Border.Lines="Left" Text="[prs_tblStudentSelect.fldStudentNumber]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+                &lt;TableCell Name="Cell121" Border.Lines="Left" Text="[prs_tblStudentSelect.fldNameFamily]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+                &lt;TableCell Name="Cell122" Border.Lines="Left" Text="[Row#]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+              &lt;/TableRow&gt;
+            &lt;/TableObject&gt;
+          &lt;/DataBand&gt;
+          &lt;GroupFooterBand Name="GroupFooter3" Top="270.91" Width="1047.06"/&gt;
+        &lt;/GroupHeaderBand&gt;
+        &lt;GroupFooterBand Name="GroupFooter2" Top="274.91" Width="1047.06"/&gt;
+      &lt;/GroupHeaderBand&gt;
+      &lt;GroupFooterBand Name="GroupFooter1" Top="278.91" Width="1047.06"/&gt;
+    &lt;/GroupHeaderBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="282.91" Width="1047.06"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="RptFieldOfStudy.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>1122, 21</value>
+  </metadata>
+  <data name="RptFieldOfStudy.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="07/01/2020 07:45:03" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="virtualTrainingCenter.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="virtualTrainingCenter.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblFieldOfStudySelect" ReferenceName="virtualTrainingCenter.prs_tblFieldOfStudySelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldCode" DataType="System.String"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDegreeId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDegreeName" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="1047.06" Height="162.12"&gt;
+      &lt;TableObject Name="Table8" Left="6.76" Top="1.14" Width="1033.55" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="191.03"/&gt;
+        &lt;TableColumn Name="Column11" Width="500"/&gt;
+        &lt;TableColumn Name="Column57" Width="175.81"/&gt;
+        &lt;TableColumn Name="Column58" Width="166.71"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش رشته های تحصیلی" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87" RowSpan="2"&gt;
+            &lt;PictureObject Name="Picture1" Left="47.25" Width="75.6" Height="75.6" DataColumn="prs_tblSettingSelect.fldFile"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" Text="وزارت علوم، تحقیقات و فناوری&amp;#13;&amp;#10;دانشگاه فنی و حرفه ای" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table2" Left="189.01" Top="138.07" Width="669.04" Height="24.05" Border.Lines="All"&gt;
+        &lt;TableColumn Name="Column6" Width="176.86"/&gt;
+        &lt;TableColumn Name="Column7" Width="136.46"/&gt;
+        &lt;TableColumn Name="Column8" Width="261.22"/&gt;
+        &lt;TableColumn Name="Column82" Width="94.5"/&gt;
+        &lt;TableRow Name="Row5" Height="24.05"&gt;
+          &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="مقطع" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="کد رشته" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام رشته" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell114" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف " HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="166.12" Width="1047.06" Height="30.24" DataSource="prs_tblFieldOfStudySelect"&gt;
+      &lt;TableObject Name="Table13" Left="189.01" Width="669.04" Height="30.24" Border.Lines="All" EvenStyle="Style1"&gt;
+        &lt;TableColumn Name="Column83" Width="176.86"/&gt;
+        &lt;TableColumn Name="Column84" Width="136.46"/&gt;
+        &lt;TableColumn Name="Column85" Width="261.22"/&gt;
+        &lt;TableColumn Name="Column86" Width="94.5"/&gt;
+        &lt;TableRow Name="Row20" Height="30.24"&gt;
+          &lt;TableCell Name="Cell115" Border.Lines="Left" Text="[prs_tblFieldOfStudySelect.fldDegreeName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell116" Border.Lines="Left" Text="[prs_tblFieldOfStudySelect.fldCode]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell117" Border.Lines="Left" Text="[prs_tblFieldOfStudySelect.fldName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell118" Border.Lines="Left" Text="[Row#]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="200.36" Width="1047.06"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="RptLessons.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 60</value>
+  </metadata>
+  <data name="RptLessons.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="07/01/2020 07:45:03" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="virtualTrainingCenter.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="virtualTrainingCenter.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblLessonsSelect" ReferenceName="virtualTrainingCenter.prs_tblLessonsSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldFieldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldCode" DataType="System.String"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldFieldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldFieldCode" DataType="System.String"/&gt;
+      &lt;Column Name="fldDegreeId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDegreeName" DataType="System.String"/&gt;
+      &lt;Column Name="fldDegreeCode" DataType="System.String"/&gt;
+      &lt;Column Name="fldSeen" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldFollow" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="1047.06" Height="123.18"&gt;
+      &lt;TableObject Name="Table8" Left="6.76" Top="1.14" Width="1033.55" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="191.03"/&gt;
+        &lt;TableColumn Name="Column11" Width="500"/&gt;
+        &lt;TableColumn Name="Column57" Width="175.81"/&gt;
+        &lt;TableColumn Name="Column58" Width="166.71"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش دروس" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87" RowSpan="2"&gt;
+            &lt;PictureObject Name="Picture1" Left="47.25" Width="75.6" Height="75.6" DataColumn="prs_tblSettingSelect.fldFile"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" Text="وزارت علوم، تحقیقات و فناوری&amp;#13;&amp;#10;دانشگاه فنی و حرفه ای" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;GroupHeaderBand Name="GroupHeader1" Top="127.18" Width="1047.06" Height="67.62" RepeatOnEveryPage="true" Condition="[prs_tblLessonsSelect.fldFieldId]"&gt;
+      &lt;TableObject Name="Table2" Left="212.64" Top="43.57" Width="621.79" Height="24.05" Border.Lines="All"&gt;
+        &lt;TableColumn Name="Column6" Width="148.51"/&gt;
+        &lt;TableColumn Name="Column7" Width="136.46"/&gt;
+        &lt;TableColumn Name="Column8" Width="251.77"/&gt;
+        &lt;TableColumn Name="Column90" Width="85.05"/&gt;
+        &lt;TableRow Name="Row5" Height="24.05"&gt;
+          &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="مقطع" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="کد درس" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام درس " HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell122" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table13" Left="378.01" Top="9.45" Width="455.07" Height="30.24"&gt;
+        &lt;TableColumn Name="Column83" Width="186.31"/&gt;
+        &lt;TableColumn Name="Column84" Width="268.76"/&gt;
+        &lt;TableRow Name="Row20" Height="30.24"&gt;
+          &lt;TableCell Name="Cell115" Text="کد رشته: [prs_tblLessonsSelect.fldFieldCode]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt"/&gt;
+          &lt;TableCell Name="Cell116" Text="نام رشته: [prs_tblLessonsSelect.fldFieldName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;DataBand Name="Data1" Top="198.8" Width="1047.06" Height="30.24" DataSource="prs_tblLessonsSelect"&gt;
+        &lt;TableObject Name="Table15" Left="212.64" Width="621.79" Height="30.24" Border.Lines="All" EvenStyle="Style1"&gt;
+          &lt;TableColumn Name="Column91" Width="148.51"/&gt;
+          &lt;TableColumn Name="Column92" Width="136.46"/&gt;
+          &lt;TableColumn Name="Column93" Width="251.77"/&gt;
+          &lt;TableColumn Name="Column94" Width="85.05"/&gt;
+          &lt;TableRow Name="Row22" Height="30.24"&gt;
+            &lt;TableCell Name="Cell123" Border.Lines="Left" Text="[prs_tblLessonsSelect.fldDegreeName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell124" Border.Lines="Left" Text="[prs_tblLessonsSelect.fldCode]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell125" Border.Lines="Left" Text="[prs_tblLessonsSelect.fldName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell126" Border.Lines="Left" Text="[Row#]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;/TableRow&gt;
+        &lt;/TableObject&gt;
+      &lt;/DataBand&gt;
+      &lt;GroupFooterBand Name="GroupFooter1" Top="233.04" Width="1047.06"/&gt;
+    &lt;/GroupHeaderBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="237.04" Width="1047.06"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="RptUniversity.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>130, 60</value>
+  </metadata>
+  <data name="RptUniversity.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="07/01/2020 07:45:03" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="virtualTrainingCenter.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="virtualTrainingCenter.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblUniversitySelect" ReferenceName="virtualTrainingCenter.prs_tblUniversitySelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldIPValid" DataType="System.String"/&gt;
+      &lt;Column Name="fldCollegeCode" DataType="System.String"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldStateId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldStateName" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="NameState" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="1047.06" Height="162.12"&gt;
+      &lt;TableObject Name="Table8" Left="6.76" Top="1.14" Width="1033.55" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="191.03"/&gt;
+        &lt;TableColumn Name="Column11" Width="500"/&gt;
+        &lt;TableColumn Name="Column57" Width="175.81"/&gt;
+        &lt;TableColumn Name="Column58" Width="166.71"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش دانشگاه های استان [NameState]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87" RowSpan="2"&gt;
+            &lt;PictureObject Name="Picture1" Left="47.25" Width="75.6" Height="75.6" DataColumn="prs_tblSettingSelect.fldFile"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" Text="وزارت علوم، تحقیقات و فناوری&amp;#13;&amp;#10;دانشگاه فنی و حرفه ای" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table2" Left="189.01" Top="138.07" Width="669.04" Height="24.05" Border.Lines="All"&gt;
+        &lt;TableColumn Name="Column6" Width="176.86"/&gt;
+        &lt;TableColumn Name="Column7" Width="401.06"/&gt;
+        &lt;TableColumn Name="Column8" Width="91.12"/&gt;
+        &lt;TableRow Name="Row5" Height="24.05"&gt;
+          &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="کد دانشگاه" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام دانشگاه" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="166.12" Width="1047.06" Height="30.24" DataSource="prs_tblUniversitySelect"&gt;
+      &lt;TableObject Name="Table14" Left="189.01" Width="669.04" Height="30.24" Border.Lines="All" EvenStyle="Style1"&gt;
+        &lt;TableColumn Name="Column87" Width="176.86"/&gt;
+        &lt;TableColumn Name="Column88" Width="401.06"/&gt;
+        &lt;TableColumn Name="Column89" Width="91.12"/&gt;
+        &lt;TableRow Name="Row21" Height="30.24"&gt;
+          &lt;TableCell Name="Cell119" Border.Lines="Left" Text="[prs_tblUniversitySelect.fldCollegeCode]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell120" Border.Lines="Left" Text="[prs_tblUniversitySelect.fldName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell121" Border.Lines="Left" Text="[Row#]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="200.36" Width="1047.06"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="report1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>254, 60</value>
+  </metadata>
+  <data name="report1.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="07/01/2020 07:45:03" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="virtualTrainingCenter.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="virtualTrainingCenter.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblEducationalGroup_FieldSelect" ReferenceName="virtualTrainingCenter.prs_tblEducationalGroup_FieldSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldEducationalGroupId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldFieldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldInputId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldFieldCode" DataType="System.String"/&gt;
+      &lt;Column Name="fldFieldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldDegreeName" DataType="System.String"/&gt;
+      &lt;Column Name="fldDegreeCode" DataType="System.String"/&gt;
+      &lt;Column Name="fldCodeGroup" DataType="System.String"/&gt;
+      &lt;Column Name="fldNameGroup" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="NameState" DataType="System.String"/&gt;
+    &lt;Parameter Name="UniName" DataType="System.String"/&gt;
+    &lt;Parameter Name="CollegeName" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="1047.06" Height="123.18"&gt;
+      &lt;TableObject Name="Table8" Left="6.76" Top="1.14" Width="1033.55" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="191.03"/&gt;
+        &lt;TableColumn Name="Column11" Width="500"/&gt;
+        &lt;TableColumn Name="Column57" Width="175.81"/&gt;
+        &lt;TableColumn Name="Column58" Width="166.71"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش رشته های تحصیلی استان [NameState]&amp;#13;&amp;#10;[UniName] [CollegeName]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87" RowSpan="2"&gt;
+            &lt;PictureObject Name="Picture1" Left="47.25" Width="75.6" Height="75.6" DataColumn="prs_tblSettingSelect.fldFile"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" Text="وزارت علوم، تحقیقات و فناوری&amp;#13;&amp;#10;دانشگاه فنی و حرفه ای" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;GroupHeaderBand Name="GroupHeader1" Top="127.18" Width="1047.06" Height="71.3" RepeatOnEveryPage="true" Condition="[prs_tblEducationalGroup_FieldSelect.fldCodeGroup]"&gt;
+      &lt;TableObject Name="Table14" Left="264.6" Top="9.45" Width="596.82" Height="30.24"&gt;
+        &lt;TableColumn Name="Column89" Width="243.01"/&gt;
+        &lt;TableColumn Name="Column90" Width="353.81"/&gt;
+        &lt;TableRow Name="Row21" Height="30.24"&gt;
+          &lt;TableCell Name="Cell121" Text="کد گروه آموزشی: [prs_tblEducationalGroup_FieldSelect.fldCodeGroup]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell122" Text="گروه آموزشی: [prs_tblEducationalGroup_FieldSelect.fldNameGroup]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table2" Left="189.01" Top="47.25" Width="669.04" Height="24.05" Border.Lines="All"&gt;
+        &lt;TableColumn Name="Column6" Width="176.86"/&gt;
+        &lt;TableColumn Name="Column7" Width="136.46"/&gt;
+        &lt;TableColumn Name="Column8" Width="261.22"/&gt;
+        &lt;TableColumn Name="Column82" Width="94.5"/&gt;
+        &lt;TableRow Name="Row5" Height="24.05"&gt;
+          &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="مقطع" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="کد رشته" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام رشته" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell114" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف " HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TextObject Name="Text1" Left="141.75" Top="18.9" Width="94.5" Height="18.9" PrintOn="RepeatedBand" Text="ادامه از قبل ..." VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold" TextFill.Color="Red"/&gt;
+      &lt;DataBand Name="Data1" Top="202.48" Width="1047.06" Height="30.24" DataSource="prs_tblEducationalGroup_FieldSelect"&gt;
+        &lt;TableObject Name="Table13" Left="189.01" Width="669.04" Height="30.24" Border.Lines="All" EvenStyle="Style1"&gt;
+          &lt;TableColumn Name="Column83" Width="176.86"/&gt;
+          &lt;TableColumn Name="Column84" Width="136.46"/&gt;
+          &lt;TableColumn Name="Column85" Width="261.22"/&gt;
+          &lt;TableColumn Name="Column86" Width="94.5"/&gt;
+          &lt;TableRow Name="Row20" Height="30.24"&gt;
+            &lt;TableCell Name="Cell115" Border.Lines="Left" Text="[prs_tblEducationalGroup_FieldSelect.fldDegreeName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell116" Border.Lines="Left" Text="[prs_tblEducationalGroup_FieldSelect.fldFieldCode]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell117" Border.Lines="Left" Text="[prs_tblEducationalGroup_FieldSelect.fldFieldName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+            &lt;TableCell Name="Cell118" Border.Lines="Left" Text="[Row#]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;/TableRow&gt;
+        &lt;/TableObject&gt;
+      &lt;/DataBand&gt;
+      &lt;GroupFooterBand Name="GroupFooter1" Top="236.72" Width="1047.06"/&gt;
+    &lt;/GroupHeaderBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="240.72" Width="1047.06"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="RptHistoryDownloadS.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>346, 60</value>
+  </metadata>
+  <data name="RptHistoryDownloadS.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="07/01/2020 07:45:03" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="virtualTrainingCenter.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="virtualTrainingCenter.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_RptStudentDownload_History" ReferenceName="virtualTrainingCenter.prs_RptStudentDownload_History" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="radif" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldNameFamily" DataType="System.String"/&gt;
+      &lt;Column Name="fldStudentNumber" DataType="System.String"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldPasvand" DataType="System.String"/&gt;
+      &lt;Column Name="fldtitleHeader" DataType="System.String"/&gt;
+      &lt;Column Name="fldSize" DataType="System.Decimal"/&gt;
+      &lt;Column Name="fldIcon" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldTarikhUpload" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="Name" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9" LeftMargin="5" TopMargin="5" RightMargin="5" BottomMargin="5" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="1084.86" Height="161.27"&gt;
+      &lt;TableObject Name="Table8" Left="4.67" Top="1.14" Width="1075.51" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="207.66"/&gt;
+        &lt;TableColumn Name="Column11" Width="500"/&gt;
+        &lt;TableColumn Name="Column57" Width="201.14"/&gt;
+        &lt;TableColumn Name="Column58" Width="166.71"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش جزئیات دانلود [Name]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87" RowSpan="2"&gt;
+            &lt;PictureObject Name="Picture1" Left="47.25" Width="75.6" Height="75.6" DataColumn="prs_tblSettingSelect.fldFile"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" Text="وزارت علوم، تحقیقات و فناوری&amp;#13;&amp;#10;دانشگاه فنی و حرفه ای" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table2" Left="4.36" Top="137.22" Width="1076.13" Height="24.05" Border.Lines="All"&gt;
+        &lt;TableColumn Name="Column6" Width="152.31"/&gt;
+        &lt;TableColumn Name="Column7" Width="145.54"/&gt;
+        &lt;TableColumn Name="Column8" Width="184.86"/&gt;
+        &lt;TableColumn Name="Column82" Width="143.99"/&gt;
+        &lt;TableColumn Name="Column87" Width="97.12"/&gt;
+        &lt;TableColumn Name="Column88" Width="70.3"/&gt;
+        &lt;TableColumn Name="Column89" Width="170.48"/&gt;
+        &lt;TableColumn Name="Column90" Width="59.35"/&gt;
+        &lt;TableColumn Name="Column91" Width="52.18"/&gt;
+        &lt;TableRow Name="Row5" Height="24.05"&gt;
+          &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="تاریخ دانلود" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="شماره دانشجویی" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام و نام خانوادگی دانشجو" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell114" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="تاریخ آپلود" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell119" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="حجم فایل (MB)" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell120" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="پسوند" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell121" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="عنوان فایل" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell122" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell123" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف " HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="165.27" Width="1084.86" Height="30.23" DataSource="prs_RptStudentDownload_History"&gt;
+      &lt;TextObject Name="Text8" Left="969.19" Width="58.95" Height="30.23" Border.Lines="All" EvenStyle="Style1" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text1" Left="3.77" Width="153.43" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[prs_RptStudentDownload_History.fldTarikh]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text2" Left="157.24" Width="146.25" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[prs_RptStudentDownload_History.fldStudentNumber]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text3" Left="302.81" Width="185.17" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[prs_RptStudentDownload_History.fldNameFamily]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text4" Left="487.64" Width="143.62" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[prs_RptStudentDownload_History.fldTarikhUpload]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text5" Left="630.9" Width="96.74" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[prs_RptStudentDownload_History.fldSize]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text6" Left="727.65" Width="69.16" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[prs_RptStudentDownload_History.fldPasvand]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text7" Left="797.23" Width="171.58" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[prs_RptStudentDownload_History.fldTitle]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text9" Left="1027.77" Width="52.14" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[prs_RptStudentDownload_History.radif]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;PictureObject Name="Picture3" Left="983.59" Top="3.8" Width="29.86" Height="22.3" DataColumn="prs_RptStudentDownload_History.fldIcon"/&gt;
+      &lt;Sort&gt;
+        &lt;Sort Expression="[prs_RptStudentDownload_History.radif]"/&gt;
+        &lt;Sort Expression="[prs_RptStudentDownload_History.fldNameFamily]"/&gt;
+      &lt;/Sort&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="199.5" Width="1084.86"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="report3.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>522, 63</value>
+  </metadata>
+  <data name="report3.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="07/01/2020 07:45:03" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="virtualTrainingCenter.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="virtualTrainingCenter.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="RptParticipent" ReferenceName="virtualTrainingCenter.RptParticipent" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="Name_Family" DataType="System.String"/&gt;
+      &lt;Column Name="dateBegin" DataType="System.String"/&gt;
+      &lt;Column Name="dateEnd" DataType="System.String"/&gt;
+      &lt;Column Name="duration" DataType="System.String"/&gt;
+      &lt;Column Name="CodeMeli" DataType="System.String"/&gt;
+      &lt;Column Name="RowOrder" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" RawPaperSize="9" LeftMargin="5" TopMargin="5" RightMargin="5" BottomMargin="5" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="756" Height="159.47"&gt;
+      &lt;TableObject Name="Table8" Left="3.24" Top="2.27" Width="749.52" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="177.04"/&gt;
+        &lt;TableColumn Name="Column11" Width="416.85"/&gt;
+        &lt;TableColumn Name="Column57" Width="1"/&gt;
+        &lt;TableColumn Name="Column58" Width="154.63"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش افراد حاضر در جلسه" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87" RowSpan="2"&gt;
+            &lt;PictureObject Name="Picture1" Left="43.47" Top="3.03" Width="75.6" Height="68.8" DataColumn="prs_tblSettingSelect.fldFile"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" Text="وزارت علوم، تحقیقات و فناوری&amp;#13;&amp;#10;دانشگاه فنی و حرفه ای" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table2" Left="4.93" Top="135.42" Width="744.63" Height="24.05" Border.Lines="All"&gt;
+        &lt;TableColumn Name="Column6" Width="112.26"/&gt;
+        &lt;TableColumn Name="Column7" Width="139.54"/&gt;
+        &lt;TableColumn Name="Column8" Width="134.18"/&gt;
+        &lt;TableColumn Name="Column90" Width="105.39"/&gt;
+        &lt;TableColumn Name="Column91" Width="202.23"/&gt;
+        &lt;TableColumn Name="Column92" Width="51.03"/&gt;
+        &lt;TableRow Name="Row5" Height="24.05"&gt;
+          &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="مدت حضور" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ساعت خروج" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ساعت ورود" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell122" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="کدملی" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell123" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام و نام خانوادگی" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell124" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="163.47" Width="756" Height="24.57" DataSource="RptParticipent"&gt;
+      &lt;TextObject Name="Text1" Left="4.92" Width="112.27" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[RptParticipent.duration]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text2" Left="116.79" Width="140.62" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[RptParticipent.dateEnd]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text3" Left="257.42" Width="133.42" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[RptParticipent.dateBegin]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text4" Left="496.28" Width="203.73" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[RptParticipent.Name_Family]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text5" Left="700.42" Width="49.9" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[RptParticipent.RowOrder]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text6" Left="391.22" Width="104.32" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[RptParticipent.CodeMeli]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="192.04" Width="756"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="RptTeacherOnlineClasses.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>614, 63</value>
+  </metadata>
+  <data name="RptTeacherOnlineClasses.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="07/01/2020 07:45:03" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="virtualTrainingCenter.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="virtualTrainingCenter.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="RptTeacherOnlineClasses" ReferenceName="virtualTrainingCenter.RptTeacherOnlineClasses" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="RowOrder" DataType="System.String"/&gt;
+      &lt;Column Name="Teacher" DataType="System.String"/&gt;
+      &lt;Column Name="CodeMeli" DataType="System.String"/&gt;
+      &lt;Column Name="Tarikh" DataType="System.String"/&gt;
+      &lt;Column Name="StartTime" DataType="System.String"/&gt;
+      &lt;Column Name="EndTime" DataType="System.String"/&gt;
+      &lt;Column Name="Duration" DataType="System.String"/&gt;
+      &lt;Column Name="Title" DataType="System.String"/&gt;
+      &lt;Column Name="AtendanceCount" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="UniName" DataType="System.String"/&gt;
+    &lt;Parameter Name="AzTarikh" DataType="System.String"/&gt;
+    &lt;Parameter Name="TaTarikh" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210" RawPaperSize="9" LeftMargin="5" TopMargin="5" RightMargin="5" BottomMargin="5" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="1084.86" Height="161.27"&gt;
+      &lt;TableObject Name="Table8" Left="4.67" Top="1.14" Width="1075.51" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="207.66"/&gt;
+        &lt;TableColumn Name="Column11" Width="500"/&gt;
+        &lt;TableColumn Name="Column57" Width="201.14"/&gt;
+        &lt;TableColumn Name="Column58" Width="166.71"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش کلاس های آنلاین دانشگاه [UniName]&amp;#13;&amp;#10;از تاریخ [AzTarikh] تا تاریخ [TaTarikh]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87" RowSpan="2"&gt;
+            &lt;PictureObject Name="Picture1" Left="47.25" Width="75.6" Height="75.6" DataColumn="prs_tblSettingSelect.fldFile"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" Text="وزارت علوم، تحقیقات و فناوری&amp;#13;&amp;#10;دانشگاه فنی و حرفه ای" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table2" Left="5.3" Top="137.22" Width="1074.26" Height="24.05" Border.Lines="All"&gt;
+        &lt;TableColumn Name="Column6" Width="73.32"/&gt;
+        &lt;TableColumn Name="Column7" Width="104.74"/&gt;
+        &lt;TableColumn Name="Column8" Width="106.66"/&gt;
+        &lt;TableColumn Name="Column82" Width="96.78"/&gt;
+        &lt;TableColumn Name="Column87" Width="103.16"/&gt;
+        &lt;TableColumn Name="Column88" Width="119.06"/&gt;
+        &lt;TableColumn Name="Column89" Width="190.14"/&gt;
+        &lt;TableColumn Name="Column90" Width="228.22"/&gt;
+        &lt;TableColumn Name="Column91" Width="52.18"/&gt;
+        &lt;TableRow Name="Row5" Height="24.05"&gt;
+          &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="تعداد دانشجو" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="مدت زمان (دقیقه)" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ساعت پایان" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell114" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ساعت شروع" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell119" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="تاریخ" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell120" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="کد ملی" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell121" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام استاد" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell122" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="عنوان کلاس" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell123" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف " HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="165.27" Width="1084.86" Height="30.23" DataSource="RptTeacherOnlineClasses"&gt;
+      &lt;TextObject Name="Text8" Left="799.49" Width="227.89" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[RptTeacherOnlineClasses.Title]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text1" Left="4.53" Width="74.41" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[RptTeacherOnlineClasses.AtendanceCount]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text2" Left="79" Width="103.56" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[RptTeacherOnlineClasses.Duration]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text3" Left="183.39" Width="106.87" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[RptTeacherOnlineClasses.EndTime]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text4" Left="289.98" Width="97.51" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[RptTeacherOnlineClasses.StartTime]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text5" Left="387.5" Width="103.49" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[RptTeacherOnlineClasses.Tarikh]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text6" Left="491.04" Width="116.79" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[RptTeacherOnlineClasses.CodeMeli]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text7" Left="607.52" Width="190.09" Height="30.23" Border.Lines="Left, Top, Bottom" EvenStyle="Style1" Text="[RptTeacherOnlineClasses.Teacher]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text9" Left="1027.39" Width="52.52" Height="30.23" Border.Lines="All" EvenStyle="Style1" Text="[RptTeacherOnlineClasses.RowOrder]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="199.5" Width="1084.86"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="RptOnlineExams.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>802, 63</value>
+  </metadata>
+  <data name="RptOnlineExams.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="07/01/2020 07:45:03" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="virtualTrainingCenter.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="virtualTrainingCenter.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_ReportOnlineExams" ReferenceName="virtualTrainingCenter.prs_ReportOnlineExams" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldName_Family" DataType="System.String"/&gt;
+      &lt;Column Name="fldCodeMeli" DataType="System.String"/&gt;
+      &lt;Column Name="fldTitleHeader" DataType="System.String"/&gt;
+      &lt;Column Name="fldHoldingTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldTypeTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldModdatZaman" DataType="System.String"/&gt;
+      &lt;Column Name="fldMeetingId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldZaman" DataType="System.String"/&gt;
+      &lt;Column Name="fldCountDaneshjoo" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldHeaderId" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="UniName" DataType="System.String"/&gt;
+    &lt;Parameter Name="Tarikh" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" RawPaperSize="9" LeftMargin="5" TopMargin="5" RightMargin="5" BottomMargin="5" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="756" Height="166.27"&gt;
+      &lt;TableObject Name="Table8" Left="3.24" Top="2.27" Width="749.52" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="177.04"/&gt;
+        &lt;TableColumn Name="Column11" Width="416.85"/&gt;
+        &lt;TableColumn Name="Column57" Width="1"/&gt;
+        &lt;TableColumn Name="Column58" Width="154.63"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش آزمون های آنلاین دانشگاه [UniName] در تاریخ [Tarikh]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87" RowSpan="2"&gt;
+            &lt;PictureObject Name="Picture1" Left="43.47" Top="3.03" Width="75.6" Height="68.8" DataColumn="prs_tblSettingSelect.fldFile"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" Text="وزارت علوم، تحقیقات و فناوری&amp;#13;&amp;#10;دانشگاه فنی و حرفه ای" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table2" Left="5.32" Top="135.42" Width="745.36" Height="30.85" Border.Lines="All"&gt;
+        &lt;TableColumn Name="Column6" Width="100.17"/&gt;
+        &lt;TableColumn Name="Column7" Width="90.39"/&gt;
+        &lt;TableColumn Name="Column8" Width="94.45"/&gt;
+        &lt;TableColumn Name="Column90" Width="94.43"/&gt;
+        &lt;TableColumn Name="Column91" Width="110.36"/&gt;
+        &lt;TableColumn Name="Column92" Width="88.12"/&gt;
+        &lt;TableColumn Name="Column93" Width="120.18"/&gt;
+        &lt;TableColumn Name="Column94" Width="47.26"/&gt;
+        &lt;TableRow Name="Row5" Height="30.85"&gt;
+          &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="مدت آزمون (دقیقه)" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="زمان آزمون" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نوع برگزاری" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell122" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نوع آزمون" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell123" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="عنوان آزمون" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell124" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="کدملی" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell125" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام و نام خانوادگی" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell126" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="170.27" Width="756" Height="24.57" DataSource="prs_ReportOnlineExams"&gt;
+      &lt;TextObject Name="Text1" Left="196.2" Width="94.51" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldHoldingTitle]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text2" Left="290.79" Width="93.68" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldTypeTitle]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text3" Left="384.09" Width="111.11" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldTitleHeader]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text4" Left="583.25" Width="119.8" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldName_Family]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text5" Left="703.07" Width="47.63" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[Row#]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text6" Left="495.2" Width="87.7" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldCodeMeli]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text7" Left="5.3" Width="99.82" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldModdatZaman]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+      &lt;TextObject Name="Text8" Left="105.44" Width="90.73" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldZaman]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="198.84" Width="756"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="report2.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>936, 67</value>
+  </metadata>
+  <data name="report2.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReportInfo.Created="03/27/2018 11:59:05" ReportInfo.Modified="07/01/2020 07:45:03" ReportInfo.CreatorVersion="2015.1.2.0"&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="virtualTrainingCenter.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_tblSettingSelect" ReferenceName="virtualTrainingCenter.prs_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldFile" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldInputID" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="prs_ReportOnlineExams" ReferenceName="virtualTrainingCenter.prs_ReportOnlineExams" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldName_Family" DataType="System.String"/&gt;
+      &lt;Column Name="fldCodeMeli" DataType="System.String"/&gt;
+      &lt;Column Name="fldTitleHeader" DataType="System.String"/&gt;
+      &lt;Column Name="fldHoldingTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldTypeTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldModdatZaman" DataType="System.String"/&gt;
+      &lt;Column Name="fldMeetingId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldZaman" DataType="System.String"/&gt;
+      &lt;Column Name="fldCountDaneshjoo" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldHeaderId" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String"/&gt;
+    &lt;Parameter Name="UniName" DataType="System.String"/&gt;
+    &lt;Parameter Name="Tarikh" DataType="System.String"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" RawPaperSize="9" LeftMargin="5" TopMargin="5" RightMargin="5" BottomMargin="5" FirstPageSource="15" OtherPagesSource="15"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="756" Height="166.27"&gt;
+      &lt;TableObject Name="Table8" Left="3.24" Top="2.27" Width="749.52" Height="122.04"&gt;
+        &lt;TableColumn Name="Column10" Width="177.04"/&gt;
+        &lt;TableColumn Name="Column11" Width="416.85"/&gt;
+        &lt;TableColumn Name="Column57" Width="1"/&gt;
+        &lt;TableColumn Name="Column58" Width="154.63"/&gt;
+        &lt;TableRow Name="Row11" Height="32.15"&gt;
+          &lt;TableCell Name="Cell30" Text="تاریخ چاپ: [prs_GetDate.fldTarikh]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell31" Text="[prs_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;گزارش آزمون های آنلاین برگذار شده دانشگاه [UniName] در تاریخ [Tarikh]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 13pt, style=Bold" ColSpan="2" RowSpan="4"/&gt;
+          &lt;TableCell Name="Cell32"/&gt;
+          &lt;TableCell Name="Cell87" RowSpan="2"&gt;
+            &lt;PictureObject Name="Picture1" Left="43.47" Top="3.03" Width="75.6" Height="68.8" DataColumn="prs_tblSettingSelect.fldFile"/&gt;
+          &lt;/TableCell&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="31.41"&gt;
+          &lt;TableCell Name="Cell35" Text="ساعت چاپ: [prs_GetDate.fldTime]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell84"/&gt;
+          &lt;TableCell Name="Cell85"/&gt;
+          &lt;TableCell Name="Cell88"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="29.54"&gt;
+          &lt;TableCell Name="Cell86" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell42" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell41" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell89" Text="وزارت علوم، تحقیقات و فناوری&amp;#13;&amp;#10;دانشگاه فنی و حرفه ای" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 10pt, style=Bold" RowSpan="2"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row14" Height="28.94"&gt;
+          &lt;TableCell Name="Cell45" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell46"/&gt;
+          &lt;TableCell Name="Cell47"/&gt;
+          &lt;TableCell Name="Cell90"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table2" Left="5.27" Top="135.42" Width="745.45" Height="30.85" Border.Lines="All"&gt;
+        &lt;TableColumn Name="Column6" Width="64.81"/&gt;
+        &lt;TableColumn Name="Column7" Width="74.32"/&gt;
+        &lt;TableColumn Name="Column8" Width="70.82"/&gt;
+        &lt;TableColumn Name="Column90" Width="106.69"/&gt;
+        &lt;TableColumn Name="Column91" Width="105.25"/&gt;
+        &lt;TableColumn Name="Column92" Width="107.57"/&gt;
+        &lt;TableColumn Name="Column93" Width="70.86"/&gt;
+        &lt;TableColumn Name="Column94" Width="107.51"/&gt;
+        &lt;TableColumn Name="Column95" Width="37.62"/&gt;
+        &lt;TableRow Name="Row5" Height="30.85"&gt;
+          &lt;TableCell Name="Cell19" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="تعداد شرکت کنندگان" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell20" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="مدت آزمون (دقیقه)" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell21" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="زمان آزمون" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell122" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نوع برگزاری" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell123" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نوع آزمون" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell124" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="عنوان آزمون" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell125" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="کدملی" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell126" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام و نام خانوادگی" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 9pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell127" Border.Lines="Left" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 9pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="168.6" Width="756" Height="26.09" DataSource="prs_ReportOnlineExams"&gt;
+      &lt;TextObject Name="Text1" Left="215.48" Width="105.83" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldHoldingTitle]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text2" Left="321.8" Width="105.4" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldTypeTitle]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text3" Left="426.82" Width="108.46" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldTitleHeader]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text4" Left="605.58" Width="107.3" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldName_Family]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text5" Left="712.91" Width="37.79" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[Row#]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text6" Left="535.28" Width="70.29" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldCodeMeli]" Duplicates="Merge" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text7" Left="70.31" Width="73.39" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldModdatZaman]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text8" Left="143.61" Width="71.85" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldZaman]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;TextObject Name="Text9" Left="6.04" Width="63.95" Height="24.57" Border.Lines="All" EvenStyle="Style1" Text="[prs_ReportOnlineExams.fldCountDaneshjoo]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="197.01" Width="756"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>266</value>
+  </metadata>
+</root>

@@ -1,0 +1,640 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{BAB3AAAB-5289-48FA-8CEE-4978A68DECCE}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>FMSReportProject</RootNamespace>
+    <AssemblyName>FMSReportProject</AssemblyName>
+    <TargetFrameworkVersion>v4.7</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework">
+      <HintPath>..\packages\EntityFramework.6.1.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer">
+      <HintPath>..\packages\EntityFramework.6.1.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="FastReport, Version=2015.1.2.0, Culture=neutral, PublicKeyToken=417583d16d08abed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\FastReports\FastReport.Net Demo\FastReport.dll</HintPath>
+    </Reference>
+    <Reference Include="MyLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\FMS\RasaFMS\FMS\bin\MyLib.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Base, Version=2020.5.1.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a" />
+    <Reference Include="Stimulsoft.Data, Version=2020.5.1.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a" />
+    <Reference Include="Stimulsoft.Design, Version=2020.5.1.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\Stimulsoft Designer 2020.5.1\Stimulsoft.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Report, Version=2020.5.1.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AyMelk.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AyMelk.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Baskool.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Baskool.Designer.cs">
+      <DependentUpon>Baskool.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Daramad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Daramad.Designer.cs">
+      <DependentUpon>Daramad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetAccounting.cs">
+      <DependentUpon>DataSetAccounting.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DataSetAccounting.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetAccounting.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetAutomation.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetAutomation.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form3.Designer.cs">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form4.Designer.cs">
+      <DependentUpon>Form4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form5.Designer.cs">
+      <DependentUpon>Form5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form6.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form6.Designer.cs">
+      <DependentUpon>Form6.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAccounting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAccounting.Designer.cs">
+      <DependentUpon>FormAccounting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAutomation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAutomation.Designer.cs">
+      <DependentUpon>FormAutomation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAyMelk.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAyMelk.Designer.cs">
+      <DependentUpon>FormAyMelk.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormLocoPreferment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLocoPreferment.Designer.cs">
+      <DependentUpon>FormLocoPreferment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMedicalExaminations.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMedicalExaminations.Designer.cs">
+      <DependentUpon>FormMedicalExaminations.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPIS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPIS.Designer.cs">
+      <DependentUpon>FormPIS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormRaiKM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormRaiKM.Designer.cs">
+      <DependentUpon>FormRaiKM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormRaiSam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormRaiSam.Designer.cs">
+      <DependentUpon>FormRaiSam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormWirwCable.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormWirwCable.Designer.cs">
+      <DependentUpon>FormWirwCable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmVirtualTrainingCenter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmVirtualTrainingCenter.Designer.cs">
+      <DependentUpon>FrmVirtualTrainingCenter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LocoPreferment.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LocoPreferment.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="MedicalExaminations.cs">
+      <DependentUpon>MedicalExaminations.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MedicalExaminations.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MedicalExaminations.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Moadian.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moadian.Designer.cs">
+      <DependentUpon>Moadian.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MoadianDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MoadianDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Model1.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Model1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="Motevafiat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Motevafiat.Designer.cs">
+      <DependentUpon>Motevafiat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PIS.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PIS.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RaiKM.cs">
+      <DependentUpon>RaiKM.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="RaiKM.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RaiKM.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="RaiSamDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RaiSamDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="RasaFMSCommon.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RasaFMSCommon.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="RasaFMSDaramad.cs">
+      <DependentUpon>RasaFMSDaramad.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="RasaFMSDaramad.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RasaFMSDaramad.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="rasaFMSDBDataSet.cs">
+      <DependentUpon>rasaFMSDBDataSet.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="rasaFMSDBDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rasaFMSDBDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="RasaFMSDeceased.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RasaFMSDeceased.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="RasaFMSPayRoll.cs">
+      <DependentUpon>RasaFMSPayRoll.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="RasaFMSPayRoll.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RasaFMSPayRoll.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="spr_Pay_RptFishEydi_Result.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TrafficControlForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TrafficControlForm.Designer.cs">
+      <DependentUpon>TrafficControlForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VirtualTrainingCenter.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>VirtualTrainingCenter.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="WireCable.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>WireCable.xsd</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Baskool.resx">
+      <DependentUpon>Baskool.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Daramad.resx">
+      <DependentUpon>Daramad.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form3.resx">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form4.resx">
+      <DependentUpon>Form4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form5.resx">
+      <DependentUpon>Form5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form6.resx">
+      <DependentUpon>Form6.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAccounting.resx">
+      <DependentUpon>FormAccounting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAutomation.resx">
+      <DependentUpon>FormAutomation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAyMelk.resx">
+      <DependentUpon>FormAyMelk.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLocoPreferment.resx">
+      <DependentUpon>FormLocoPreferment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMedicalExaminations.resx">
+      <DependentUpon>FormMedicalExaminations.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPIS.resx">
+      <DependentUpon>FormPIS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRaiKM.resx">
+      <DependentUpon>FormRaiKM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRaiSam.resx">
+      <DependentUpon>FormRaiSam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormWirwCable.resx">
+      <DependentUpon>FormWirwCable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmVirtualTrainingCenter.resx">
+      <DependentUpon>FrmVirtualTrainingCenter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moadian.resx">
+      <DependentUpon>Moadian.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Motevafiat.resx">
+      <DependentUpon>Motevafiat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="TrafficControlForm.resx">
+      <DependentUpon>TrafficControlForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EntityDeploy Include="Model1.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>Model1.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <None Include="AyMelk.xsc">
+      <DependentUpon>AyMelk.xsd</DependentUpon>
+    </None>
+    <None Include="AyMelk.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>AyMelk.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="AyMelk.xss">
+      <DependentUpon>AyMelk.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsc">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet1.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet1.xss">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetAccounting.xsc">
+      <DependentUpon>DataSetAccounting.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetAccounting.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetAccounting.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetAccounting.xss">
+      <DependentUpon>DataSetAccounting.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetAutomation.xsc">
+      <DependentUpon>DataSetAutomation.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetAutomation.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetAutomation.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetAutomation.xss">
+      <DependentUpon>DataSetAutomation.xsd</DependentUpon>
+    </None>
+    <None Include="LocoPreferment.xsc">
+      <DependentUpon>LocoPreferment.xsd</DependentUpon>
+    </None>
+    <None Include="LocoPreferment.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>LocoPreferment.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="LocoPreferment.xss">
+      <DependentUpon>LocoPreferment.xsd</DependentUpon>
+    </None>
+    <None Include="MedicalExaminations.xsc">
+      <DependentUpon>MedicalExaminations.xsd</DependentUpon>
+    </None>
+    <None Include="MedicalExaminations.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>MedicalExaminations.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="MedicalExaminations.xss">
+      <DependentUpon>MedicalExaminations.xsd</DependentUpon>
+    </None>
+    <None Include="MoadianDataSet.xsc">
+      <DependentUpon>MoadianDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="MoadianDataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>MoadianDataSet.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="MoadianDataSet.xss">
+      <DependentUpon>MoadianDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Model1.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>Model1.edmx</DependentUpon>
+      <LastGenOutput>Model1.Context.cs</LastGenOutput>
+    </None>
+    <None Include="Model1.edmx.diagram">
+      <DependentUpon>Model1.edmx</DependentUpon>
+    </None>
+    <None Include="Model1.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>Model1.edmx</DependentUpon>
+      <LastGenOutput>Model1.cs</LastGenOutput>
+    </None>
+    <None Include="packages.config" />
+    <None Include="PIS.xsc">
+      <DependentUpon>PIS.xsd</DependentUpon>
+    </None>
+    <None Include="PIS.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>PIS.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PIS.xss">
+      <DependentUpon>PIS.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="RaiKM.xsc">
+      <DependentUpon>RaiKM.xsd</DependentUpon>
+    </None>
+    <None Include="RaiKM.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>RaiKM.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="RaiKM.xss">
+      <DependentUpon>RaiKM.xsd</DependentUpon>
+    </None>
+    <None Include="RaiSamDataSet.xsc">
+      <DependentUpon>RaiSamDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="RaiSamDataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>RaiSamDataSet.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="RaiSamDataSet.xss">
+      <DependentUpon>RaiSamDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="RasaFMSCommon.xsc">
+      <DependentUpon>RasaFMSCommon.xsd</DependentUpon>
+    </None>
+    <None Include="RasaFMSCommon.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>RasaFMSCommon.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="RasaFMSCommon.xss">
+      <DependentUpon>RasaFMSCommon.xsd</DependentUpon>
+    </None>
+    <None Include="RasaFMSDaramad.xsc">
+      <DependentUpon>RasaFMSDaramad.xsd</DependentUpon>
+    </None>
+    <None Include="RasaFMSDaramad.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>RasaFMSDaramad.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="RasaFMSDaramad.xss">
+      <DependentUpon>RasaFMSDaramad.xsd</DependentUpon>
+    </None>
+    <None Include="rasaFMSDBDataSet.xsc">
+      <DependentUpon>rasaFMSDBDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="rasaFMSDBDataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>rasaFMSDBDataSet.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="rasaFMSDBDataSet.xss">
+      <DependentUpon>rasaFMSDBDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="RasaFMSDeceased.xsc">
+      <DependentUpon>RasaFMSDeceased.xsd</DependentUpon>
+    </None>
+    <None Include="RasaFMSDeceased.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>RasaFMSDeceased.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="RasaFMSDeceased.xss">
+      <DependentUpon>RasaFMSDeceased.xsd</DependentUpon>
+    </None>
+    <None Include="RasaFMSPayRoll.xsc">
+      <DependentUpon>RasaFMSPayRoll.xsd</DependentUpon>
+    </None>
+    <None Include="RasaFMSPayRoll.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>RasaFMSPayRoll.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="RasaFMSPayRoll.xss">
+      <DependentUpon>RasaFMSPayRoll.xsd</DependentUpon>
+    </None>
+    <None Include="RptSanadHesabdari_Group.frx" />
+    <None Include="VirtualTrainingCenter.xsc">
+      <DependentUpon>VirtualTrainingCenter.xsd</DependentUpon>
+    </None>
+    <None Include="VirtualTrainingCenter.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>VirtualTrainingCenter.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="VirtualTrainingCenter.xss">
+      <DependentUpon>VirtualTrainingCenter.xsd</DependentUpon>
+    </None>
+    <None Include="WireCable.xsc">
+      <DependentUpon>WireCable.xsd</DependentUpon>
+    </None>
+    <None Include="WireCable.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>WireCable.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="WireCable.xss">
+      <DependentUpon>WireCable.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

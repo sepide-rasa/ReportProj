@@ -1,0 +1,1090 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="RptFishHoghoghi.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="RptFishHoghoghi.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReferencedAssemblies="System.dll&amp;#13;&amp;#10;System.Drawing.dll&amp;#13;&amp;#10;System.Windows.Forms.dll&amp;#13;&amp;#10;System.Data.dll&amp;#13;&amp;#10;System.Xml.dll&amp;#13;&amp;#10;MyLib.dll" TextQuality="AntiAlias" ReportInfo.Created="11/23/2012 12:56:58" ReportInfo.Modified="11/12/2025 09:55:46" ReportInfo.CreatorVersion="2023.2.17.0"&gt;
+  &lt;ScriptText&gt;using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Windows.Forms;
+using System.Drawing;
+using System.Data;
+using FastReport;
+using FastReport.Data;
+using FastReport.Dialog;
+using FastReport.Barcode;
+using FastReport.Table;
+using FastReport.Utils;
+
+namespace FastReport
+{
+  public class ReportScript
+  { 
+    
+    private void _StartReport(object sender, EventArgs e)
+    {    
+      
+    }
+    int m1,m2,k; 
+    private void DataFooter2_AfterData(object sender, EventArgs e)
+    {
+      m1= (int)Report.GetTotalValue(&amp;quot;m1&amp;quot;);
+      m2= (int)Report.GetTotalValue(&amp;quot;m2&amp;quot;);
+      k= (int)Report.GetTotalValue(&amp;quot;SumKosurat&amp;quot;);
+      Cell181.Text=&amp;quot;جمع مطالبات: &amp;quot;+Convert.ToInt32(m1+m2).ToString(&amp;quot;#,###&amp;quot;)+&amp;quot; ریال&amp;quot;;
+     Cell187.Text=&amp;quot;خالص پرداختی(به عدد): &amp;quot;+Convert.ToInt32((m1+m2)-k).ToString(&amp;quot;#,###&amp;quot;)+&amp;quot; ریال&amp;quot;;
+      if((m1+m2)-k&amp;gt;0)
+        Cell195.Text=&amp;quot;خالص پرداختی(به حروف): &amp;quot;+MyLib.NumberTool.Num2Str(Convert.ToUInt64(((m1+m2)-k)),1)+&amp;quot; ریال&amp;quot;;
+      else
+        Cell195.Text=&amp;quot;خالص پرداختی(به حروف): منفی &amp;quot;+MyLib.NumberTool.Num2Str(Convert.ToUInt64(((m1+m2)-k)*-1),1)+&amp;quot; ریال&amp;quot;;
+    }
+
+    private void DataFooter1_AfterData(object sender, EventArgs e)
+    {
+      m1= (int)Report.GetTotalValue(&amp;quot;m1&amp;quot;);
+      m2= (int)Report.GetTotalValue(&amp;quot;m2&amp;quot;);
+      k= (int)Report.GetTotalValue(&amp;quot;SumKosurat&amp;quot;);
+      Cell181.Text=&amp;quot;جمع مطالبات: &amp;quot;+Convert.ToInt32(m1+m2).ToString(&amp;quot;#,###&amp;quot;)+&amp;quot; ریال&amp;quot;;
+      Cell187.Text=&amp;quot;خالص پرداختی(به عدد): &amp;quot;+Convert.ToInt32((m1+m2)-k).ToString(&amp;quot;#,###&amp;quot;)+&amp;quot; ریال&amp;quot;;
+      if((m1+m2)-k&amp;gt;0)
+        Cell195.Text=&amp;quot;خالص پرداختی(به حروف): &amp;quot;+MyLib.NumberTool.Num2Str(Convert.ToUInt64(((m1+m2)-k)),1)+&amp;quot; ریال&amp;quot;;
+      else
+        Cell195.Text=&amp;quot;خالص پرداختی(به حروف): منفی &amp;quot;+MyLib.NumberTool.Num2Str(Convert.ToUInt64(((m1+m2)-k)*-1),1)+&amp;quot; ریال&amp;quot;;
+    }
+
+    private void DataFooter3_AfterData(object sender, EventArgs e)
+    {
+      m1= (int)Report.GetTotalValue(&amp;quot;m1&amp;quot;);
+      m2= (int)Report.GetTotalValue(&amp;quot;m2&amp;quot;);
+      k= (int)Report.GetTotalValue(&amp;quot;SumKosurat&amp;quot;);
+      Cell179.Text=&amp;quot;جمع کسورات: &amp;quot;+Convert.ToInt32(k).ToString(&amp;quot;#,###&amp;quot;)+&amp;quot; ریال&amp;quot;;
+      Cell187.Text=&amp;quot;خالص پرداختی(به عدد): &amp;quot;+Convert.ToInt32((m1+m2)-k).ToString(&amp;quot;#,###&amp;quot;)+&amp;quot; ریال&amp;quot;;
+      if((m1+m2)-k&amp;gt;0)
+        Cell195.Text=&amp;quot;خالص پرداختی(به حروف): &amp;quot;+MyLib.NumberTool.Num2Str(Convert.ToUInt64(((m1+m2)-k)),1)+&amp;quot; ریال&amp;quot;;
+      else
+        Cell195.Text=&amp;quot;خالص پرداختی(به حروف): منفی &amp;quot;+MyLib.NumberTool.Num2Str(Convert.ToUInt64(((m1+m2)-k)*-1),1)+&amp;quot; ریال&amp;quot;;
+    } 
+
+    private void Data1_BeforePrint(object sender, EventArgs e)
+    {
+      
+      int T=((Int32)Report.GetColumnValue(&amp;quot;spr_Pay_rptFishHoghoghi.fldTypeEstekhamId&amp;quot;));      
+      if(T==1){
+        Report.SetParameterValue(&amp;quot;tatilkari&amp;quot;,&amp;quot;تعطیل کاری&amp;quot;);
+        Report.SetParameterValue(&amp;quot;S&amp;quot;,&amp;quot;روز&amp;quot;);
+      }
+      else{    
+        Report.SetParameterValue(&amp;quot;tatilkari&amp;quot;,&amp;quot;اضافه کار روزتعطیل&amp;quot;);
+        Report.SetParameterValue(&amp;quot;S&amp;quot;,&amp;quot;ساعت&amp;quot;);
+      }
+    }
+  }     
+}
+&lt;/ScriptText&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="spr_Pay_rptFishHoghoghi" ReferenceName="rasaFMSPayRoll.spr_Pay_rptFishHoghoghi" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldPersonalId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldFatherName" DataType="System.String"/&gt;
+      &lt;Column Name="fldSh_Personali" DataType="System.String"/&gt;
+      &lt;Column Name="fldCodemeli" DataType="System.String"/&gt;
+      &lt;Column Name="fldServiceLocationTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldShomareHesab" DataType="System.String"/&gt;
+      &lt;Column Name="fldMashmolBime" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldBimeKarFarma" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldMandePasAndaz" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldMashmolMaliyat" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldKarkard" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldEzafeKar" DataType="System.Decimal"/&gt;
+      &lt;Column Name="fldGheybat" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldMamoriyat" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldTatilKar" DataType="System.Decimal"/&gt;
+      &lt;Column Name="fldYear" DataType="System.Int16"/&gt;
+      &lt;Column Name="fldMonth" DataType="System.String"/&gt;
+      &lt;Column Name="fldMandeVam" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldshift" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTedadNobatKari" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldImage" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldEzafeKar1" Alias="fldEzafeKar" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTatilKar1" Alias="fldTatilKar" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldEstelagi" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldTypeEstekhamId" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_Pay_RptFishHoghoghi_KosuratParam_Bank" ReferenceName="rasaFMSPayRoll.spr_Pay_RptFishHoghoghi_KosuratParam_Bank" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldMablagh" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldPersonalId" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_Pay_RptFishHoghoghi_Motalebat" ReferenceName="rasaFMSPayRoll.spr_Pay_RptFishHoghoghi_Motalebat" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldMablagh" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldPersonalId" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_Pay_RptTasvirShakh" ReferenceName="rasaFMSPayRoll.spr_Pay_RptTasvirShakh" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldEmployeeId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldImage" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="rptFishHoghoghi_Motalebat11" Alias="rptFishHoghoghi_Motalebat1" ReferenceName="rasaFMSPayRoll.rptFishHoghoghi_Motalebat1" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldItemsHoghughiTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldMablagh" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldPersonalId" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="rptFishHoghoghi_Motalebat21" Alias="rptFishHoghoghi_Motalebat2" ReferenceName="rasaFMSPayRoll.rptFishHoghoghi_Motalebat2" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldItemsHoghughiTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldMablagh" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldPersonalId" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_LogoReportWithUserId" ReferenceName="rasaFMSCommon.spr_LogoReportWithUserId" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldImage" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldCityName" DataType="System.String"/&gt;
+      &lt;Column Name="fldStateName" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_GetDate" ReferenceName="rasaFMSCommon.spr_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.TimeSpan"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_tblFileSelect" ReferenceName="rasaFMSCommon.spr_tblFileSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldImage" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldPasvand" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="Message" DataType="System.String" AsString=""/&gt;
+    &lt;Parameter Name="serial" DataType="System.String" Expression="' '"/&gt;
+    &lt;Parameter Name="tatilkari" DataType="System.String" AsString=""/&gt;
+    &lt;Parameter Name="S" DataType="System.String" AsString=""/&gt;
+    &lt;Parameter Name="flag" DataType="System.Int32" AsString=""/&gt;
+    &lt;Total Name="SumKosurat" Expression="[spr_Pay_RptFishHoghoghi_KosuratParam_Bank.fldMablagh]" Evaluator="Data4" PrintOn="GroupFooter1" ResetOnReprint="true"/&gt;
+    &lt;Total Name="m1" Expression="[rptFishHoghoghi_Motalebat1.fldMablagh]" Evaluator="Data3" PrintOn="GroupFooter1" ResetOnReprint="true"/&gt;
+    &lt;Total Name="m2" Expression="[rptFishHoghoghi_Motalebat2.fldMablagh]" Evaluator="Data2" PrintOn="GroupFooter1" ResetOnReprint="true"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="210.1" PaperHeight="148.1" RawPaperSize="11" LeftMargin="6.3" TopMargin="6.3" RightMargin="6.3" BottomMargin="6.3" Watermark.Font="Arial, 60pt" FirstPageSource="15"&gt;
+    &lt;GroupHeaderBand Name="GroupHeader1" Width="746.55" Condition="[spr_Pay_rptFishHoghoghi.fldPersonalId]"&gt;
+      &lt;DataBand Name="Data1" Top="4" Width="746.55" Height="510.07" BeforePrintEvent="Data1_BeforePrint" DataSource="spr_Pay_rptFishHoghoghi"&gt;
+        &lt;TableObject Name="Table2" Width="747.08" Height="509.59"&gt;
+          &lt;TableColumn Name="Column4" Width="90.68"/&gt;
+          &lt;TableColumn Name="Column5" Width="75.64"/&gt;
+          &lt;TableColumn Name="Column6" Width="114.35"/&gt;
+          &lt;TableColumn Name="Column7" Width="75.64"/&gt;
+          &lt;TableColumn Name="Column8" Width="114.35"/&gt;
+          &lt;TableColumn Name="Column9" Width="75.61"/&gt;
+          &lt;TableColumn Name="Column10" Width="110.1"/&gt;
+          &lt;TableColumn Name="Column11" Width="90.71"/&gt;
+          &lt;TableRow Name="Row4" Height="77.11"&gt;
+            &lt;TableCell Name="Cell10" Border.Lines="All" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"&gt;
+              &lt;PictureObject Name="Picture1" Left="7.94" Top="4.53" Width="72.21" Height="65.4" DataColumn="spr_tblFileSelect.fldImage"/&gt;
+              &lt;TextObject Name="Text3" Left="9.45" Top="37.8" Width="718.2" Height="415.8" VisibleExpression="[flag]==0" Border.Color="LightGray" Text="غیرقابل استناد" HorzAlign="Center" VertAlign="Center" Angle="315" Font="RasaFont, 48pt" TextFill.Color="135, 192, 192, 192"/&gt;
+            &lt;/TableCell&gt;
+            &lt;TableCell Name="Cell11" Border.Lines="All" Text="[spr_LogoReportWithUserId.fldName]&amp;#13;&amp;#10;فیش پرداخت حقوق&amp;#13;&amp;#10;[spr_Pay_rptFishHoghoghi.fldMonth] ماه [spr_Pay_rptFishHoghoghi.fldYear]" HorzAlign="Center" Font="RasaFont, 12pt, style=Bold" ColSpan="6"/&gt;
+            &lt;TableCell Name="Cell12" Border.Lines="All" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell13" Border.Lines="All" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell14" Border.Lines="All" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell35" Border.Lines="All" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell36" Border.Lines="All" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell37" Border.Lines="All" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"&gt;
+              &lt;PictureObject Name="Picture2" Left="6.8" Top="4.53" Width="75.6" Height="69.17" DataColumn="spr_LogoReportWithUserId.fldImage"/&gt;
+            &lt;/TableCell&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row5" Height="18.04"&gt;
+            &lt;TableCell Name="Cell15" Border.Lines="All" Text="مشمول بیمه:&amp;#13;&amp;#10;[spr_Pay_rptFishHoghoghi.fldMashmolBime]&amp;#13;&amp;#10;بیمه سهم کارفرما:&amp;#13;&amp;#10;[spr_Pay_rptFishHoghoghi.fldBimeKarFarma]&amp;#13;&amp;#10;مانده پس انداز:&amp;#13;&amp;#10;[spr_Pay_rptFishHoghoghi.fldMandePasAndaz]&amp;#13;&amp;#10;&amp;#13;&amp;#10;کارکرد: [spr_Pay_rptFishHoghoghi.fldKarkard]&amp;#13;&amp;#10;غیبت: [spr_Pay_rptFishHoghoghi.fldGheybat]&amp;#13;&amp;#10;اضافه کار: [spr_Pay_rptFishHoghoghi.fldEzafeKar]&amp;#13;&amp;#10;ماموریت: [spr_Pay_rptFishHoghoghi.fldMamoriyat]&amp;#13;&amp;#10;[tatilkari]: [spr_Pay_rptFishHoghoghi.fldTatilKar][S]&amp;#13;&amp;#10;حق شیفت: [spr_Pay_rptFishHoghoghi.fldshift]&amp;#13;&amp;#10;تعداد نوبت کاری: [spr_Pay_rptFishHoghoghi.fldTedadNobatKari]&amp;#13;&amp;#10;استعلاجی: [spr_Pay_rptFishHoghoghi.fldEstelagi]&amp;#13;&amp;#10;&amp;#13;&amp;#10;" RightToLeft="true" Font="RasaFont, 9pt" RowSpan="18"&gt;
+              &lt;Formats&gt;
+                &lt;NumberFormat UseLocale="false" DecimalDigits="0" NegativePattern="1"/&gt;
+                &lt;NumberFormat UseLocale="false" DecimalDigits="0"/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+              &lt;/Formats&gt;
+            &lt;/TableCell&gt;
+            &lt;TableCell Name="Cell16" Border.Lines="All" Fill.Color="Silver" Text="کسورات" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold" ColSpan="2"/&gt;
+            &lt;TableCell Name="Cell17" Border.Lines="All" Fill.Color="Silver" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell18" Border.Lines="All" Fill.Color="Silver" Text="مطالبات" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold" ColSpan="4"/&gt;
+            &lt;TableCell Name="Cell19" Border.Lines="All" Fill.Color="Silver" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell38" Border.Lines="All" Fill.Color="Silver" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell39" Border.Lines="All" Fill.Color="Silver" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell40" Border.Lines="All" Text="نام و نام خانوادگی:&amp;#13;&amp;#10;[spr_Pay_rptFishHoghoghi.fldName]&amp;#13;&amp;#10;نام پدر:&amp;#13;&amp;#10;[spr_Pay_rptFishHoghoghi.fldFatherName]&amp;#13;&amp;#10;شماره پرسنلی:&amp;#13;&amp;#10;[spr_Pay_rptFishHoghoghi.fldSh_Personali]&amp;#13;&amp;#10;کد ملی:&amp;#13;&amp;#10;[spr_Pay_rptFishHoghoghi.fldCodemeli]&amp;#13;&amp;#10;محل خدمت:&amp;#13;&amp;#10;[spr_Pay_rptFishHoghoghi.fldServiceLocationTitle]&amp;#13;&amp;#10;شماره حساب:&amp;#13;&amp;#10;[spr_Pay_rptFishHoghoghi.fldShomareHesab]" RightToLeft="true" Font="RasaFont, 9pt" RowSpan="24"&gt;
+              &lt;TextObject Name="Text1" Left="6.61" Top="346.35" Width="77.49" Height="72.75" Text="عکس پرسنلی" HorzAlign="Center" VertAlign="Center" Angle="315" Font="Microsoft Sans Serif, 10pt"/&gt;
+              &lt;PictureObject Name="Picture3" Left="2.18" Top="320.32" Width="87.89" Height="110.07" Border.Lines="Top" SizeMode="StretchImage"/&gt;
+              &lt;Formats&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+              &lt;/Formats&gt;
+            &lt;/TableCell&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row6" Height="18.04"&gt;
+            &lt;TableCell Name="Cell20" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell21" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell22" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell23" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell24" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell41" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell42" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell43" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row7" Height="18.04"&gt;
+            &lt;TableCell Name="Cell25" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell26" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell27" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell28" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell29" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell44" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell45" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell46" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row8" Height="18.04"&gt;
+            &lt;TableCell Name="Cell30" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell31" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell32" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell33" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell34" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell47" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell48" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell49" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row9" Height="18.04"&gt;
+            &lt;TableCell Name="Cell50" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell51" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell52" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell53" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell54" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell55" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell56" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell57" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row10" Height="18.04"&gt;
+            &lt;TableCell Name="Cell58" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell59" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell60" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell61" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell62" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell63" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell64" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell65" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row11" Height="17.57"&gt;
+            &lt;TableCell Name="Cell66" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell67" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell68" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell69" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell70" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell71" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell72" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell73" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row12" Height="18.04"&gt;
+            &lt;TableCell Name="Cell74" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell75" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell76" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell77" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell78" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell79" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell80" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell81" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row13" Height="18.04"&gt;
+            &lt;TableCell Name="Cell82" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell83" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"&gt;
+              &lt;LineObject Name="Line1" Top="0.66" Width="-89.05"/&gt;
+            &lt;/TableCell&gt;
+            &lt;TableCell Name="Cell84" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell85" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell86" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell87" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell88" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell89" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row14" Height="18.04"&gt;
+            &lt;TableCell Name="Cell90" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell91" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell92" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell93" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell94" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell95" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell96" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell97" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row15" Height="18.04"&gt;
+            &lt;TableCell Name="Cell98" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell99" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell100" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell101" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell102" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell103" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell104" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell105" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row16" Height="18.04"&gt;
+            &lt;TableCell Name="Cell106" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell107" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell108" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell109" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell110" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell111" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell112" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell113" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row17" Height="18.04"&gt;
+            &lt;TableCell Name="Cell114" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell115" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell116" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell117" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell118" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell119" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell120" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell121" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row18" Height="18.04"&gt;
+            &lt;TableCell Name="Cell122" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell123" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell124" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell125" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell126" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell127" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell128" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell129" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row19" Height="18.04"&gt;
+            &lt;TableCell Name="Cell130" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell131" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell132" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell133" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell134" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell135" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell136" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell137" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row20" Height="18.04"&gt;
+            &lt;TableCell Name="Cell138" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell139" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell140" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell141" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell142" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell143" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell144" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell145" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row21" Height="18.03"&gt;
+            &lt;TableCell Name="Cell146" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell147" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell148" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell149" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell150" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell151" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell152" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell153" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row22" Height="18.04"&gt;
+            &lt;TableCell Name="Cell154" Border.Lines="All" RightToLeft="true" Font="RasaFont, 9pt"&gt;
+              &lt;Formats&gt;
+                &lt;NumberFormat UseLocale="false" DecimalDigits="0" GroupSeparator="" NegativePattern="1"/&gt;
+                &lt;NumberFormat UseLocale="false" DecimalDigits="0" GroupSeparator=""/&gt;
+                &lt;NumberFormat UseLocale="false" DecimalDigits="0" GroupSeparator=""/&gt;
+                &lt;NumberFormat UseLocale="false" DecimalDigits="0" GroupSeparator=""/&gt;
+                &lt;NumberFormat UseLocale="false" DecimalDigits="0" GroupSeparator="" NegativePattern="1"/&gt;
+              &lt;/Formats&gt;
+            &lt;/TableCell&gt;
+            &lt;TableCell Name="Cell155" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell156" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell157" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell158" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell159" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell160" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell161" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt"&gt;
+              &lt;Formats&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;NumberFormat UseLocale="false" DecimalDigits="0" GroupSeparator=""/&gt;
+              &lt;/Formats&gt;
+            &lt;/TableCell&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row23" Height="18.04"&gt;
+            &lt;TableCell Name="Cell162" Border.Lines="Left, Bottom" Font="RasaFont, 10pt" RowSpan="6"/&gt;
+            &lt;TableCell Name="Cell163" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell164" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell165" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell166" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell167" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell168" Border.Lines="All" Fill.Color="198, 255, 255, 0" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell169" Border.Lines="All" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row24" Height="18.04"&gt;
+            &lt;TableCell Name="Cell170" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell171" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell172" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell173" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell174" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell175" Border.Lines="All" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell176" Border.Lines="All" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell177" Border.Lines="All" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row25" Height="18.04"&gt;
+            &lt;TableCell Name="Cell178" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell179" Border.Lines="All" Fill.Color="Silver" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold" ColSpan="2"/&gt;
+            &lt;TableCell Name="Cell180" Border.Lines="All" Fill.Color="Silver" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell181" Border.Lines="All" Fill.Color="Silver" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold" ColSpan="4"/&gt;
+            &lt;TableCell Name="Cell182" Border.Lines="All" Fill.Color="Silver" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell183" Border.Lines="All" Fill.Color="Silver" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell184" Border.Lines="All" Fill.Color="Silver" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell185" Border.Lines="All" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row26" Height="18.04"&gt;
+            &lt;TableCell Name="Cell186" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell187" Border.Lines="All" AfterDataEvent="Cell187_AfterData" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="1" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold" ColSpan="6"/&gt;
+            &lt;TableCell Name="Cell188" Border.Lines="All" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell189" Border.Lines="All" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell190" Border.Lines="All" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell191" Border.Lines="All" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell192" Border.Lines="All" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell193" Border.Lines="All" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row27" Height="18.04"&gt;
+            &lt;TableCell Name="Cell194" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell195" Border.Lines="All" Text="ماخذ محاسبه مالیات،سازمان امور مالیاتی می باشد." AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold" ColSpan="6"/&gt;
+            &lt;TableCell Name="Cell196" Border.Lines="All" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell197" Border.Lines="All" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell198" Border.Lines="All" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell199" Border.Lines="All" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell200" Border.Lines="All" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold"/&gt;
+            &lt;TableCell Name="Cell201" Border.Lines="All" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row28" Height="18.04"&gt;
+            &lt;TableCell Name="Cell202" Border.Lines="Bottom" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell203" Border.Lines="All" AfterDataEvent="Cell203_AfterData" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt, style=Bold" ColSpan="6"/&gt;
+            &lt;TableCell Name="Cell204" Border.Lines="All" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell205" Border.Lines="All" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell206" Border.Lines="All" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell207" Border.Lines="All" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell208" Border.Lines="All" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell209" Border.Lines="All" Font="RasaFont, 10pt, style=Bold"/&gt;
+          &lt;/TableRow&gt;
+        &lt;/TableObject&gt;
+        &lt;SubreportObject Name="Subreport2" Left="-3.78" Top="94.5" Width="559.44" Height="18.9" ReportPage="Page3" PrintOnParent="true"/&gt;
+        &lt;SubreportObject Name="Subreport1" Left="-3.78" Top="94.5" Width="559.44" Height="18.9" ReportPage="Page2" PrintOnParent="true"/&gt;
+        &lt;SubreportObject Name="Subreport3" Left="-3.78" Top="94.5" Width="559.44" Height="18.9" ReportPage="Page4" PrintOnParent="true"/&gt;
+        &lt;BarcodeObject Name="Barcode1" Left="-0.53" Top="402.08" Width="88.6" Height="105.23" AutoSize="false" Text="[serial]" ShowText="false" AllowExpressions="true" Barcode="QR Code" Barcode.ErrorCorrection="L" Barcode.Encoding="UTF8" Barcode.QuietZone="true"/&gt;
+      &lt;/DataBand&gt;
+      &lt;GroupFooterBand Name="GroupFooter1" Top="518.07" Width="746.55" AfterDataEvent="GroupFooter1_AfterData"/&gt;
+    &lt;/GroupHeaderBand&gt;
+  &lt;/ReportPage&gt;
+  &lt;ReportPage Name="Page2" Landscape="true" PaperWidth="210.1" PaperHeight="148.1" RawPaperSize="11" Watermark.Font="Arial, 60pt" FirstPageSource="15"&gt;
+    &lt;DataBand Name="Data2" Width="718.58" Height="18.14" AfterDataEvent="Data2_AfterData" DataSource="rptFishHoghoghi_Motalebat21" Filter="[rptFishHoghoghi_Motalebat2.fldPersonalId]==[spr_Pay_rptFishHoghoghi.fldPersonalId]"&gt;
+      &lt;TableObject Name="Table5" Left="289.17" Width="185.2" Height="18.14"&gt;
+        &lt;TableColumn Name="Column18" Width="75.59"/&gt;
+        &lt;TableColumn Name="Column19" Width="109.61"/&gt;
+        &lt;TableRow Name="Row32" Height="18.14"&gt;
+          &lt;TableCell Name="Cell216" Text="[rptFishHoghoghi_Motalebat2.fldMablagh]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell217" Text="[rptFishHoghoghi_Motalebat2.fldItemsHoghughiTitle]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;DataFooterBand Name="DataFooter1" Top="22.63" Width="718.58" Height="21.91" AfterDataEvent="DataFooter1_AfterData"/&gt;
+      &lt;Sort&gt;
+        &lt;Sort Expression="[rptFishHoghoghi_Motalebat2.radif]"/&gt;
+      &lt;/Sort&gt;
+    &lt;/DataBand&gt;
+  &lt;/ReportPage&gt;
+  &lt;ReportPage Name="Page3" Landscape="true" PaperWidth="210.1" PaperHeight="148.1" RawPaperSize="11" LeftMargin="6.3" TopMargin="6.3" RightMargin="6.3" BottomMargin="6.3" Watermark.Font="Arial, 60pt" FirstPageSource="15"&gt;
+    &lt;DataBand Name="Data3" Width="746.55" Height="18.14" AfterDataEvent="Data3_AfterData" DataSource="rptFishHoghoghi_Motalebat11" Filter="[rptFishHoghoghi_Motalebat1.fldPersonalId]==[spr_Pay_rptFishHoghoghi.fldPersonalId]"&gt;
+      &lt;TableObject Name="Table3" Left="476.28" Width="185.2" Height="18.14"&gt;
+        &lt;TableColumn Name="Column14" Width="75.59"/&gt;
+        &lt;TableColumn Name="Column15" Width="109.61"/&gt;
+        &lt;TableRow Name="Row30" Height="18.14"&gt;
+          &lt;TableCell Name="Cell212" AfterDataEvent="Data3_AfterData" Text="[rptFishHoghoghi_Motalebat1.fldMablagh]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell213" Text="[rptFishHoghoghi_Motalebat1.fldItemsHoghughiTitle]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;DataFooterBand Name="DataFooter2" Top="22.63" Width="746.55" Height="18.14" AfterDataEvent="DataFooter2_AfterData"/&gt;
+      &lt;Sort&gt;
+        &lt;Sort Expression="[rptFishHoghoghi_Motalebat1.radif]"/&gt;
+      &lt;/Sort&gt;
+    &lt;/DataBand&gt;
+  &lt;/ReportPage&gt;
+  &lt;ReportPage Name="Page4" RawPaperSize="9" Watermark.Font="Arial, 60pt" FirstPageSource="15"&gt;
+    &lt;DataBand Name="Data4" Width="718.2" Height="18.14" DataSource="spr_Pay_RptFishHoghoghi_KosuratParam_Bank" Filter="[spr_Pay_RptFishHoghoghi_KosuratParam_Bank.fldPersonalId]==[spr_Pay_rptFishHoghoghi.fldPersonalId]"&gt;
+      &lt;TableObject Name="Table6" Left="98.28" Width="185.2" Height="18.14"&gt;
+        &lt;TableColumn Name="Column20" Width="75.59"/&gt;
+        &lt;TableColumn Name="Column21" Width="109.61"/&gt;
+        &lt;TableRow Name="Row33" Height="18.14"&gt;
+          &lt;TableCell Name="Cell218" Text="[spr_Pay_RptFishHoghoghi_KosuratParam_Bank.fldMablagh]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell219" Text="[spr_Pay_RptFishHoghoghi_KosuratParam_Bank.fldTitle]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;DataFooterBand Name="DataFooter3" Top="22.85" Width="718.2" Height="23.07" AfterDataEvent="DataFooter3_AfterData"/&gt;
+    &lt;/DataBand&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="rasaFMSDBDataSet.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>203, 15</value>
+  </metadata>
+  <metadata name="binFish.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>372, 16</value>
+  </metadata>
+  <metadata name="sp_Pay_rptFishHoghoghiTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>568, 16</value>
+  </metadata>
+  <metadata name="sp_Pay_rptFishHoghoghi_KosuratParam_BankTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 55</value>
+  </metadata>
+  <metadata name="sp_Pay_rptFishHoghoghi_MotalebatTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>388, 55</value>
+  </metadata>
+  <metadata name="sp_Com_tblPictureSelectTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>708, 55</value>
+  </metadata>
+  <metadata name="binSetting.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 94</value>
+  </metadata>
+  <metadata name="sp_Pay_rptListPardakhtEzafekari_TatilkariTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>124, 94</value>
+  </metadata>
+  <metadata name="sp_Com_tblSettingSelectTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>469, 94</value>
+  </metadata>
+  <metadata name="sp_Com_tblImagesSelectTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>728, 94</value>
+  </metadata>
+  <metadata name="sp_Com_tblTasvirShakhsSelectTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 133</value>
+  </metadata>
+  <metadata name="RptFishHoghoghi1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>306, 133</value>
+  </metadata>
+  <data name="RptFishHoghoghi1.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" ReferencedAssemblies="System.dll&amp;#13;&amp;#10;System.Drawing.dll&amp;#13;&amp;#10;System.Windows.Forms.dll&amp;#13;&amp;#10;System.Data.dll&amp;#13;&amp;#10;System.Xml.dll&amp;#13;&amp;#10;MyLib.dll" TextQuality="AntiAlias" ReportInfo.Created="11/23/2012 12:56:58" ReportInfo.Modified="11/12/2025 09:55:46" ReportInfo.CreatorVersion="2023.2.17.0"&gt;
+  &lt;ScriptText&gt;using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Windows.Forms;
+using System.Drawing;
+using System.Data;
+using FastReport;
+using FastReport.Data;
+using FastReport.Dialog;
+using FastReport.Barcode;
+using FastReport.Table;
+using FastReport.Utils;
+
+namespace FastReport
+{
+  public class ReportScript
+  {
+    
+    private void GroupFooter1_AfterData(object sender, EventArgs e)
+    {
+      
+    }
+    int m1,m2,k;
+    private void DataFooter2_AfterData(object sender, EventArgs e)
+    {
+      m1= (int)Report.GetTotalValue(&amp;quot;m1&amp;quot;);
+      m2= (int)Report.GetTotalValue(&amp;quot;m2&amp;quot;);
+      k= (int)Report.GetTotalValue(&amp;quot;SumKosurat&amp;quot;);
+      Cell181.Text=&amp;quot;جمع مطالبات: &amp;quot;+Convert.ToInt32(m1+m2).ToString(&amp;quot;#,###&amp;quot;)+&amp;quot; ریال&amp;quot;;
+     txtPay.Text=&amp;quot;خالص پرداختی(به عدد): &amp;quot;+Convert.ToInt32((m1+m2)-k).ToString(&amp;quot;#,###&amp;quot;)+&amp;quot; ریال&amp;quot;;
+     txtHorof.Text=&amp;quot;خالص پرداختی(به حروف): &amp;quot;+MyLib.NumberTool.Num2Str(Convert.ToUInt32((m1+m2)-k),1)+&amp;quot; ریال&amp;quot;;
+    }
+
+    private void DataFooter1_AfterData(object sender, EventArgs e)
+    {
+      m1= (int)Report.GetTotalValue(&amp;quot;m1&amp;quot;);
+      m2= (int)Report.GetTotalValue(&amp;quot;m2&amp;quot;);
+      k= (int)Report.GetTotalValue(&amp;quot;SumKosurat&amp;quot;);
+      Cell181.Text=&amp;quot;جمع مطالبات: &amp;quot;+Convert.ToInt32(m1+m2).ToString(&amp;quot;#,###&amp;quot;)+&amp;quot; ریال&amp;quot;;
+      txtPay.Text=&amp;quot;خالص پرداختی(به عدد): &amp;quot;+Convert.ToInt32((m1+m2)-k).ToString(&amp;quot;#,###&amp;quot;)+&amp;quot; ریال&amp;quot;;
+      txtHorof.Text=&amp;quot;خالص پرداختی(به حروف): &amp;quot;+MyLib.NumberTool.Num2Str(Convert.ToUInt32((m1+m2)-k),1)+&amp;quot; ریال&amp;quot;;
+    }
+
+    private void DataFooter3_AfterData(object sender, EventArgs e)
+    {
+      m1= (int)Report.GetTotalValue(&amp;quot;m1&amp;quot;);
+      m2= (int)Report.GetTotalValue(&amp;quot;m2&amp;quot;);
+      k= (int)Report.GetTotalValue(&amp;quot;SumKosurat&amp;quot;);
+      Cell179.Text=&amp;quot;جمع کسورات: &amp;quot;+Convert.ToInt32(k).ToString(&amp;quot;#,###&amp;quot;)+&amp;quot; ریال&amp;quot;;
+      txtPay.Text=&amp;quot;خالص پرداختی(به عدد): &amp;quot;+Convert.ToInt32((m1+m2)-k).ToString(&amp;quot;#,###&amp;quot;)+&amp;quot; ریال&amp;quot;;
+      txtHorof.Text=&amp;quot;خالص پرداختی(به حروف): &amp;quot;+MyLib.NumberTool.Num2Str(Convert.ToUInt32((m1+m2)-k),1)+&amp;quot; ریال&amp;quot;;
+    }
+  }     
+}
+&lt;/ScriptText&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="Yellow" Font="Arial, 10pt"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="sp_Com_tblPictureSelect" ReferenceName="rasaFMSDBDataSet.sp_Com_tblPictureSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldPicture" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldSettingId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="sp_Com_tblSettingSelect" ReferenceName="rasaFMSDBDataSet.sp_Com_tblSettingSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldCity" DataType="System.String"/&gt;
+      &lt;Column Name="fldState" DataType="System.String"/&gt;
+      &lt;Column Name="fldShahrdarName" DataType="System.String"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="sp_Pay_rptFishHoghoghi" ReferenceName="rasaFMSDBDataSet.sp_Pay_rptFishHoghoghi" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldFatherName" DataType="System.String"/&gt;
+      &lt;Column Name="fldServiceLocationTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldShomareHesab" DataType="System.String"/&gt;
+      &lt;Column Name="fldBimeKarFarma" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldMandePasAndaz" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldMashmolMaliyat" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldKarkard" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldGheybat" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldYear" DataType="System.Int16"/&gt;
+      &lt;Column Name="fldMonth" DataType="System.String"/&gt;
+      &lt;Column Name="fldMashmolBime" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldPersonalId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldEzafeKar" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldMamoriyat" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldTatilKar" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldMandeVam" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldSh_Personali" DataType="System.String"/&gt;
+      &lt;Column Name="fldCodemeli" DataType="System.String"/&gt;
+      &lt;Column Name="fldEstelagi" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldshift" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTedadNobatKari" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldImage" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldTypeEstekhamId" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="sp_Pay_rptFishHoghoghi_KosuratParam_Bank" ReferenceName="rasaFMSDBDataSet.sp_Pay_rptFishHoghoghi_KosuratParam_Bank" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldMablagh" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldPersonalId" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="sp_Pay_rptFishHoghoghi_Motalebat" ReferenceName="rasaFMSDBDataSet.sp_Pay_rptFishHoghoghi_Motalebat" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldMablagh" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldPersonalId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldTitle" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="sp_Com_tblImagesSelect" ReferenceName="rasaFMSDBDataSet.sp_Com_tblImagesSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldImage" DataType="System.Byte[]" BindableControl="Picture"/&gt;
+      &lt;Column Name="fldBankId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldBankFixedId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldSettingId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldDesc" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="rptFishHoghoghi_Motalebat1" ReferenceName="rasaFMSDBDataSet.rptFishHoghoghi_Motalebat1" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldItemsHoghughiTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldMablagh" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldPersonalId" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="rptFishHoghoghi_Motalebat2" ReferenceName="rasaFMSDBDataSet.rptFishHoghoghi_Motalebat2" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldItemsHoghughiTitle" DataType="System.String"/&gt;
+      &lt;Column Name="fldMablagh" DataType="System.String"/&gt;
+      &lt;Column Name="fldPersonalId" DataType="System.Int32"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="Message" DataType="System.String" AsString=""/&gt;
+    &lt;Total Name="SumKosurat" Expression="[sp_Pay_rptFishHoghoghi_KosuratParam_Bank.fldMablagh]" Evaluator="Data4" PrintOn="GroupFooter1" ResetOnReprint="true"/&gt;
+    &lt;Total Name="m1" Expression="[rptFishHoghoghi_Motalebat1.fldMablagh]" Evaluator="Data3" PrintOn="GroupFooter1" ResetOnReprint="true"/&gt;
+    &lt;Total Name="m2" Expression="[rptFishHoghoghi_Motalebat2.fldMablagh]" Evaluator="Data2" PrintOn="GroupFooter1" ResetOnReprint="true"/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" Landscape="true" PaperWidth="210.1" PaperHeight="148.1" RawPaperSize="11" LeftMargin="6.3" TopMargin="6.3" RightMargin="6.3" BottomMargin="6.3" Watermark.Font="Arial, 60pt" FirstPageSource="15"&gt;
+    &lt;ReportTitleBand Name="ReportTitle1" Width="746.55"/&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Top="4" Width="746.55"/&gt;
+    &lt;GroupHeaderBand Name="GroupHeader1" Top="8" Width="746.55" Condition="[sp_Pay_rptFishHoghoghi.fldPersonalId]"&gt;
+      &lt;DataBand Name="Data1" Top="12" Width="746.55" Height="610.47" BeforePrintEvent="Data1_BeforePrint" AfterDataEvent="Data1_AfterData" DataSource="sp_Pay_rptFishHoghoghi"&gt;
+        &lt;SubreportObject Name="Subreport2" Left="1.89" Top="175.77" Width="559.44" Height="18.9" ReportPage="Page3" PrintOnParent="true"/&gt;
+        &lt;SubreportObject Name="Subreport3" Left="-1.89" Top="175.77" Width="559.44" Height="18.9" ReportPage="Page4" PrintOnParent="true"/&gt;
+        &lt;SubreportObject Name="Subreport1" Left="3.78" Top="175.77" Width="559.44" Height="18.9" ReportPage="Page2" PrintOnParent="true"/&gt;
+        &lt;TextObject Name="Text1" Left="237.2" Top="9.45" Width="272.16" Height="52.92" Text="[sp_Com_tblSettingSelect.fldTitle]&amp;#13;&amp;#10;فیش پرداخت حقوق&amp;#13;&amp;#10;[sp_Pay_rptFishHoghoghi.fldMonth] ماه [sp_Pay_rptFishHoghoghi.fldYear]" HorzAlign="Center" Font="RasaFont, 10pt"/&gt;
+        &lt;PictureObject Name="Picture1" Left="15.12" Top="9.45" Width="73.71" Height="64.26" DataColumn="sp_Com_tblImagesSelect.fldImage"/&gt;
+        &lt;PictureObject Name="Picture2" Left="652.05" Top="9.45" Width="73.71" Height="64.26" DataColumn="sp_Com_tblPictureSelect.fldPicture"/&gt;
+        &lt;TextObject Name="Text2" Left="15.12" Top="90.72" Width="710.64" Height="20.79" Text="نام و نام خانوادگی: [sp_Pay_rptFishHoghoghi.fldName]		[sp_Pay_rptFishHoghoghi.fldMonth] ماه [sp_Pay_rptFishHoghoghi.fldYear]		شماره حساب: [sp_Pay_rptFishHoghoghi.fldShomareHesab]" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+        &lt;TextObject Name="Text3" Left="15.12" Top="117.18" Width="710.64" Height="20.79" Text="نام پدر: [sp_Pay_rptFishHoghoghi.fldFatherName]		کد ملی: [sp_Pay_rptFishHoghoghi.fldNationalCode]	شماره پرسنلی: [sp_Pay_rptFishHoghoghi.fldShomarePersoneli]	کارکرد ماهانه:[sp_Pay_rptFishHoghoghi.fldKarkard] روز" HorzAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+        &lt;TableObject Name="Table1" Left="44.42" Top="156.87" Width="657.72" Height="396.9" Border.Lines="All"&gt;
+          &lt;TableColumn Name="Column22" Width="86.94"/&gt;
+          &lt;TableColumn Name="Column23" Width="132.3"/&gt;
+          &lt;TableColumn Name="Column24" Width="86.94"/&gt;
+          &lt;TableColumn Name="Column25" Width="132.3"/&gt;
+          &lt;TableColumn Name="Column26" Width="86.94"/&gt;
+          &lt;TableColumn Name="Column27" Width="132.3"/&gt;
+          &lt;TableRow Name="Row34"&gt;
+            &lt;TableCell Name="Cell220" Border.Lines="All" Fill.Color="Silver" Text="کسورات" HorzAlign="Center" Font="RasaFont, 10pt" ColSpan="2"/&gt;
+            &lt;TableCell Name="Cell221" Border.Lines="All" Fill.Color="Silver" HorzAlign="Center" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell222" Border.Lines="All" Fill.Color="Silver" Text="مطالبات" HorzAlign="Center" Font="RasaFont, 10pt" ColSpan="4"/&gt;
+            &lt;TableCell Name="Cell223" Border.Lines="All" Fill.Color="Silver" HorzAlign="Center" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell224" Border.Lines="All" Fill.Color="Silver" HorzAlign="Center" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell245" Border.Lines="All" Fill.Color="Silver" HorzAlign="Center" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row35"&gt;
+            &lt;TableCell Name="Cell225" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell226" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell227" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell228" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell229" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell246" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row36"&gt;
+            &lt;TableCell Name="Cell230" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell231" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell232" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell233" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell234" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell247" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row37"&gt;
+            &lt;TableCell Name="Cell235" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell236" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell237" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell238" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell239" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell248" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row38"&gt;
+            &lt;TableCell Name="Cell240" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell241" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell242" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell243" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell244" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell249" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row39"&gt;
+            &lt;TableCell Name="Cell250" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell251" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell252" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell253" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell254" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell255" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row40"&gt;
+            &lt;TableCell Name="Cell256" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell257" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell258" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell259" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell260" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell261" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row41"&gt;
+            &lt;TableCell Name="Cell262" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell263" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell264" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell265" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell266" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell267" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row42"&gt;
+            &lt;TableCell Name="Cell268" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell269" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell270" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell271" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell272" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell273" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row43"&gt;
+            &lt;TableCell Name="Cell274" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell275" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell276" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell277" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell278" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell279" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row44"&gt;
+            &lt;TableCell Name="Cell280" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell281" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell282" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell283" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell284" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell285" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row45"&gt;
+            &lt;TableCell Name="Cell286" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell287" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell288" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell289" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell290" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell291" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row46"&gt;
+            &lt;TableCell Name="Cell292" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell293" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell294" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell295" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell296" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell297" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row47"&gt;
+            &lt;TableCell Name="Cell298" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell299" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell300" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell301" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell302" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell303" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row48"&gt;
+            &lt;TableCell Name="Cell304" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell305" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell306" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell307" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell308" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell309" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row49"&gt;
+            &lt;TableCell Name="Cell310" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell311" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell312" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell313" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell314" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell315" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row50"&gt;
+            &lt;TableCell Name="Cell316" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell317" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell318" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell319" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell320" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell321" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row51"&gt;
+            &lt;TableCell Name="Cell322" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell323" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell324" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell325" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell326" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell327" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row52"&gt;
+            &lt;TableCell Name="Cell328" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell329" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell330" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell331" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell332" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell333" Border.Lines="All" Fill.Color="Yellow" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row53"&gt;
+            &lt;TableCell Name="Cell334" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell335" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell336" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell337" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell338" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell339" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+          &lt;TableRow Name="Row54"&gt;
+            &lt;TableCell Name="Cell179" Border.Lines="All" Fill.Color="Silver" HorzAlign="Center" Font="RasaFont, 10pt" ColSpan="2"/&gt;
+            &lt;TableCell Name="Cell341" Border.Lines="All" Fill.Color="Silver" HorzAlign="Center" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell181" Border.Lines="All" Fill.Color="Silver" HorzAlign="Center" Font="RasaFont, 10pt" ColSpan="4"/&gt;
+            &lt;TableCell Name="Cell343" Border.Lines="All" Fill.Color="Silver" HorzAlign="Center" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell344" Border.Lines="All" Fill.Color="Silver" HorzAlign="Center" Font="RasaFont, 10pt"/&gt;
+            &lt;TableCell Name="Cell345" Border.Lines="All" Fill.Color="Silver" HorzAlign="Center" Font="RasaFont, 10pt"/&gt;
+          &lt;/TableRow&gt;
+        &lt;/TableObject&gt;
+        &lt;TextObject Name="txtPay" Left="497.07" Top="563.22" Width="228.69" Height="20.79" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+        &lt;TextObject Name="Text5" Left="15.12" Top="563.22" Width="436.59" Height="20.79" Text="[Message]" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+        &lt;TextObject Name="txtHorof" Left="15.12" Top="589.68" Width="712.53" Height="20.79" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+      &lt;/DataBand&gt;
+      &lt;GroupFooterBand Name="GroupFooter1" Top="626.47" Width="746.55" AfterDataEvent="GroupFooter1_AfterData"/&gt;
+    &lt;/GroupHeaderBand&gt;
+    &lt;PageFooterBand Name="PageFooter1" Top="630.47" Width="746.55"/&gt;
+  &lt;/ReportPage&gt;
+  &lt;ReportPage Name="Page3" Landscape="true" PaperWidth="210.1" PaperHeight="148.1" RawPaperSize="11" LeftMargin="6.3" TopMargin="6.3" RightMargin="6.3" BottomMargin="6.3" Watermark.Font="Arial, 60pt" FirstPageSource="15"&gt;
+    &lt;DataBand Name="Data3" Width="746.55" Height="18.14" AfterDataEvent="Data3_AfterData" Filter="[rptFishHoghoghi_Motalebat1.fldPersonalId]==[sp_Pay_rptFishHoghoghi.fldPersonalId]"&gt;
+      &lt;TableObject Name="Table3" Left="476.28" Width="185.2" Height="18.14"&gt;
+        &lt;TableColumn Name="Column14" Width="75.59"/&gt;
+        &lt;TableColumn Name="Column15" Width="109.61"/&gt;
+        &lt;TableRow Name="Row30" Height="18.14"&gt;
+          &lt;TableCell Name="Cell212" AfterDataEvent="Data3_AfterData" Text="[rptFishHoghoghi_Motalebat1.fldMablagh]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell213" Text="[rptFishHoghoghi_Motalebat1.fldItemsHoghughiTitle]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;DataFooterBand Name="DataFooter2" Top="22.14" Width="746.55" Height="15.12" AfterDataEvent="DataFooter2_AfterData"/&gt;
+    &lt;/DataBand&gt;
+  &lt;/ReportPage&gt;
+  &lt;ReportPage Name="Page2" Landscape="true" PaperWidth="210.1" PaperHeight="148.1" RawPaperSize="11" Watermark.Font="Arial, 60pt" FirstPageSource="15"&gt;
+    &lt;DataBand Name="Data2" Width="718.58" Height="18.14" AfterDataEvent="Data2_AfterData" Filter="[rptFishHoghoghi_Motalebat2.fldPersonalId]==[sp_Pay_rptFishHoghoghi.fldPersonalId]"&gt;
+      &lt;TableObject Name="Table5" Left="289.17" Width="185.2" Height="18.14"&gt;
+        &lt;TableColumn Name="Column18" Width="75.59"/&gt;
+        &lt;TableColumn Name="Column19" Width="109.61"/&gt;
+        &lt;TableRow Name="Row32" Height="18.14"&gt;
+          &lt;TableCell Name="Cell216" Text="[rptFishHoghoghi_Motalebat2.fldMablagh]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell217" Text="[rptFishHoghoghi_Motalebat2.fldItemsHoghughiTitle]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;DataFooterBand Name="DataFooter1" Top="22.14" Width="718.58" Height="26.46" AfterDataEvent="DataFooter1_AfterData"/&gt;
+    &lt;/DataBand&gt;
+  &lt;/ReportPage&gt;
+  &lt;ReportPage Name="Page4" RawPaperSize="9" Watermark.Font="Arial, 60pt" FirstPageSource="15"&gt;
+    &lt;DataBand Name="Data4" Width="718.2" Height="18.14" Filter="[sp_Pay_rptFishHoghoghi_KosuratParam_Bank.fldPersonalId]==[sp_Pay_rptFishHoghoghi.fldPersonalId]"&gt;
+      &lt;TableObject Name="Table6" Left="98.28" Width="185.2" Height="18.14"&gt;
+        &lt;TableColumn Name="Column20" Width="75.59"/&gt;
+        &lt;TableColumn Name="Column21" Width="109.61"/&gt;
+        &lt;TableRow Name="Row33" Height="18.14"&gt;
+          &lt;TableCell Name="Cell218" Text="[sp_Pay_rptFishHoghoghi_KosuratParam_Bank.fldMablagh]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="0" Format.DecimalSeparator="." Format.GroupSeparator="," Format.NegativePattern="0" AutoShrink="FontSize" HorzAlign="Right" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell219" Text="[sp_Pay_rptFishHoghoghi_KosuratParam_Bank.fldTitle]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;DataFooterBand Name="DataFooter3" Top="22.14" Width="718.2" Height="34.02" AfterDataEvent="DataFooter3_AfterData"/&gt;
+    &lt;/DataBand&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="rasaFMSPayRoll.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>596, 133</value>
+  </metadata>
+  <metadata name="bindingSource1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>459, 133</value>
+  </metadata>
+  <metadata name="spr_Pay_rptFishHoghoghiTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>733, 133</value>
+  </metadata>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>226</value>
+  </metadata>
+</root>

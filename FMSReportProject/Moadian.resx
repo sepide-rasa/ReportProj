@@ -1,0 +1,420 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="amanat.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="amanat.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" TextQuality="AntiAlias" SmoothGraphics="true" ReportInfo.Created="05/24/2010 10:18:50" ReportInfo.Modified="09/04/2025 11:33:08" ReportInfo.CreatorVersion="2023.2.17.0"&gt;
+  &lt;ScriptText&gt;using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Windows.Forms;
+using System.Drawing;
+using System.Data;
+using FastReport;
+using FastReport.Data;
+using FastReport.Dialog;
+using FastReport.Barcode;
+using FastReport.Table;
+using FastReport.Utils;
+
+namespace FastReport
+{
+  public class ReportScript
+  { 
+
+    
+  }
+}
+&lt;/ScriptText&gt;
+  &lt;Styles&gt;
+    &lt;Style Name="Style1" Fill.Color="232, 244, 255" Font="Arial, 10pt"/&gt;
+  &lt;/Styles&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_tblSooratHesab_HeaderSelect" ReferenceName="moadianDataSet.prs_tblSooratHesab_HeaderSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldTaxId" DataType="System.String"/&gt;
+      &lt;Column Name="fldIndatim" DataType="System.String"/&gt;
+      &lt;Column Name="fldIndati2m" DataType="System.String"/&gt;
+      &lt;Column Name="fldInty" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldInp" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldInno" DataType="System.String"/&gt;
+      &lt;Column Name="fldIrtaxId" DataType="System.String"/&gt;
+      &lt;Column Name="fldKharidarId" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldForooshandeId" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int64"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldf_Name" DataType="System.String"/&gt;
+      &lt;Column Name="fldkh_name" DataType="System.String"/&gt;
+      &lt;Column Name="fldTypeSooratHesab" DataType="System.String"/&gt;
+      &lt;Column Name="fldNamePettern" DataType="System.String"/&gt;
+      &lt;Column Name="fldStatus" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldStatusName" DataType="System.String"/&gt;
+      &lt;Column Name="fldReferenceNumber" DataType="System.String"/&gt;
+      &lt;Column Name="fldUid" DataType="System.String"/&gt;
+      &lt;Column Name="fldf_NationalCode" DataType="System.String"/&gt;
+      &lt;Column Name="fldkh_fldNationalCode" DataType="System.String"/&gt;
+      &lt;Column Name="fldf_CodeEghtesadi" DataType="System.String"/&gt;
+      &lt;Column Name="fldkh_CodeEghtesadi" DataType="System.String"/&gt;
+      &lt;Column Name="fldSubject" DataType="System.String"/&gt;
+      &lt;Column Name="fldFunctionName" DataType="System.String"/&gt;
+      &lt;Column Name="fldSerializeObject" DataType="System.String"/&gt;
+      &lt;Column Name="fldShomareFish" DataType="System.String"/&gt;
+      &lt;Column Name="SumSooratHesab" DataType="System.String"/&gt;
+      &lt;Column Name="fldRaveshTasviye" DataType="System.String"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="UserName" DataType="System.String" AsString=""/&gt;
+    &lt;Parameter Name="AzTarikh" DataType="System.String" AsString=""/&gt;
+    &lt;Parameter Name="TaTarikh" DataType="System.String" AsString=""/&gt;
+    &lt;Parameter Name="Forushande" DataType="System.String" AsString=""/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" RawPaperSize="9" LeftMargin="6.3" TopMargin="6.3" RightMargin="6.3" BottomMargin="6.3" Watermark.Font="Arial, 60pt" LastPageSource="1" FirstPageSource="1"&gt;
+    &lt;PageHeaderBand Name="PageHeader1" Width="746.17" Height="165.19"&gt;
+      &lt;TableObject Name="Table8" Left="6.43" Top="2.51" Width="733.3" Height="97.16"&gt;
+        &lt;TableColumn Name="Column39" Width="162.92"/&gt;
+        &lt;TableColumn Name="Column40" Width="216.22"/&gt;
+        &lt;TableColumn Name="Column41" Width="256.64"/&gt;
+        &lt;TableColumn Name="Column49" Width="97.52"/&gt;
+        &lt;TableRow Name="Row8" Height="23.91"&gt;
+          &lt;TableCell Name="Cell58" Text="تاریخ چاپ: " AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell59" Text="سامانه جامع یکپارچه و هوشمند مودیان مالیاتی&amp;#13;&amp;#10;صورتحساب [Forushande] از تاریخ [AzTarikh] تا تاریخ [TaTarikh]" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold" ColSpan="2" RowSpan="4"&gt;
+            &lt;Formats&gt;
+              &lt;GeneralFormat/&gt;
+              &lt;GeneralFormat/&gt;
+              &lt;GeneralFormat/&gt;
+            &lt;/Formats&gt;
+          &lt;/TableCell&gt;
+          &lt;TableCell Name="Cell60" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 12pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell71" Font="Arial, 10pt" RowSpan="4"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row2" Height="24.67"&gt;
+          &lt;TableCell Name="Cell6" Text="ساعت چاپ: " AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell7" RightToLeft="true" Font="Arial, 10pt"/&gt;
+          &lt;TableCell Name="Cell8" Font="Arial, 10pt"/&gt;
+          &lt;TableCell Name="Cell72" Font="Arial, 10pt"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row3" Height="23.91"&gt;
+          &lt;TableCell Name="Cell11" Text="کاربر چاپ کننده: [UserName]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell12" RightToLeft="true" Font="Arial, 10pt"/&gt;
+          &lt;TableCell Name="Cell13" Font="Arial, 10pt"/&gt;
+          &lt;TableCell Name="Cell73" Font="Arial, 10pt"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row9" Height="24.67"&gt;
+          &lt;TableCell Name="Cell61" Text="صفحه [Page#] از [TotalPages#]" AutoShrink="FontSize" VertAlign="Center" RightToLeft="true" Font="RasaFont, 10pt"&gt;
+            &lt;Formats&gt;
+              &lt;GeneralFormat/&gt;
+              &lt;GeneralFormat/&gt;
+            &lt;/Formats&gt;
+          &lt;/TableCell&gt;
+          &lt;TableCell Name="Cell62" RightToLeft="true" Font="Arial, 10pt"/&gt;
+          &lt;TableCell Name="Cell63" Font="Arial, 10pt"/&gt;
+          &lt;TableCell Name="Cell74" Font="Arial, 10pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+      &lt;TableObject Name="Table1" Left="5.91" Top="137.23" Width="734.35" Height="27.96"&gt;
+        &lt;TableColumn Name="Column1" Width="72.91"/&gt;
+        &lt;TableColumn Name="Column2" Width="71.9"/&gt;
+        &lt;TableColumn Name="Column3" Width="83.32"/&gt;
+        &lt;TableColumn Name="Column4" Width="80.13"/&gt;
+        &lt;TableColumn Name="Column42" Width="77.73"/&gt;
+        &lt;TableColumn Name="Column43" Width="154.21"/&gt;
+        &lt;TableColumn Name="Column44" Width="72.02"/&gt;
+        &lt;TableColumn Name="Column45" Width="74.88"/&gt;
+        &lt;TableColumn Name="Column77" Width="47.25"/&gt;
+        &lt;TableRow Name="Row1" Height="27.96"&gt;
+          &lt;TableCell Name="Cell1" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="وضعیت" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell2" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="روش تسویه" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell3" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="جمع مبلغ" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell4" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="کداقتصادی" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell64" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="شناسه ملی" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell65" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="نام خریدار" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell66" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="شماره فیش" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell67" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="تاریخ صدور" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+          &lt;TableCell Name="Cell102" Border.Lines="All" Fill="Glass" Fill.Color="SkyBlue" Fill.Blend="0.2" Fill.Hatch="true" Text="ردیف" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt, style=Bold"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/PageHeaderBand&gt;
+    &lt;DataBand Name="Data1" Top="169.23" Width="746.17" Height="27.96" Border.Lines="All" CanGrow="true" Guides="0" DataSource="prs_tblSooratHesab_HeaderSelect"&gt;
+      &lt;TableObject Name="Table11" Left="5.91" Width="734.35" Height="27.96" PrintOnParent="true"&gt;
+        &lt;TableColumn Name="Column78" Width="72.91"/&gt;
+        &lt;TableColumn Name="Column79" Width="71.9"/&gt;
+        &lt;TableColumn Name="Column80" Width="83.32"/&gt;
+        &lt;TableColumn Name="Column81" Width="80.13"/&gt;
+        &lt;TableColumn Name="Column82" Width="77.73"/&gt;
+        &lt;TableColumn Name="Column83" Width="154.21"/&gt;
+        &lt;TableColumn Name="Column84" Width="72.02"/&gt;
+        &lt;TableColumn Name="Column85" Width="74.88"/&gt;
+        &lt;TableColumn Name="Column86" Width="47.25"/&gt;
+        &lt;TableRow Name="Row12" Height="27.96"&gt;
+          &lt;TableCell Name="Cell103" Border.Lines="All" Text="[prs_tblSooratHesab_HeaderSelect.fldStatusName]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell104" Border.Lines="All" Text="[prs_tblSooratHesab_HeaderSelect.fldRaveshTasviye]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell105" Border.Lines="All" Text="[prs_tblSooratHesab_HeaderSelect.SumSooratHesab]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell106" Border.Lines="All" Text="[prs_tblSooratHesab_HeaderSelect.fldkh_CodeEghtesadi]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" RightToLeft="true" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell107" Border.Lines="All" Text="[prs_tblSooratHesab_HeaderSelect.fldkh_fldNationalCode]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell108" Border.Lines="All" Text="[prs_tblSooratHesab_HeaderSelect.fldkh_name]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell109" Border.Lines="All" Text="[prs_tblSooratHesab_HeaderSelect.fldShomareFish]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell110" Border.Lines="All" Text="[prs_tblSooratHesab_HeaderSelect.fldIndatim]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt"/&gt;
+          &lt;TableCell Name="Cell111" Border.Lines="All" Text="[Row#]" AutoShrink="FontSize" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 11pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/DataBand&gt;
+    &lt;ReportSummaryBand Name="ReportSummary1" Top="201.23" Width="746.17"/&gt;
+    &lt;PageFooterBand Name="PageFooter1" Top="205.27" Width="746.17" Height="56.7"/&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+  <metadata name="moadianDataSet.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>246, 17</value>
+  </metadata>
+  <metadata name="bindingSource1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>109, 17</value>
+  </metadata>
+  <metadata name="prs_tblSooratHesab_HeaderSelectTableAdapter.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>388, 17</value>
+  </metadata>
+  <metadata name="report1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>696, 17</value>
+  </metadata>
+  <data name="report1.ReportResourceString" xml:space="preserve">
+    <value>﻿&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;Report ScriptLanguage="CSharp" StartReportEvent="_StartReport" ReportInfo.Created="09/08/2016 12:36:07" ReportInfo.Modified="09/04/2025 11:33:08" ReportInfo.CreatorVersion="2023.2.17.0"&gt;
+  &lt;ScriptText&gt;using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Windows.Forms;
+using System.Drawing;
+using System.Data;
+using FastReport;
+using FastReport.Data;
+using FastReport.Dialog;
+using FastReport.Barcode;
+using FastReport.Table;
+using FastReport.Utils;
+
+namespace FastReport
+{
+  public class ReportScript
+  {
+
+    private void _StartReport(object sender, EventArgs e)
+    {
+      if(((String)Report.GetParameterValue(&amp;quot;Vagon_Keshesh&amp;quot;))==&amp;quot;1&amp;quot;)
+      {
+        Page1.Visible=true;
+        Page2.Visible=false;
+      }
+      else if(((String)Report.GetParameterValue(&amp;quot;Vagon_Keshesh&amp;quot;))==&amp;quot;2&amp;quot;)
+      {
+        Page1.Visible=false;
+        Page2.Visible=true;
+      }
+      else if(((String)Report.GetParameterValue(&amp;quot;Vagon_Keshesh&amp;quot;))==&amp;quot;3&amp;quot;)
+      {
+        Page1.Visible=true;
+        Page2.Visible=true;
+      }
+    }
+  }
+}
+&lt;/ScriptText&gt;
+  &lt;Dictionary&gt;
+    &lt;TableDataSource Name="prs_GetDate" ReferenceName="dataSet1.prs_GetDate" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldDateTime" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldTarikh" DataType="System.String"/&gt;
+      &lt;Column Name="fldTime" DataType="System.TimeSpan"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;TableDataSource Name="spr_tblGhabrInfoSelect" ReferenceName="moadianDataSet.spr_tblGhabrInfoSelect" DataType="System.Int32" Enabled="true"&gt;
+      &lt;Column Name="fldId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldName" DataType="System.String"/&gt;
+      &lt;Column Name="fldFamily" DataType="System.String"/&gt;
+      &lt;Column Name="fldNameFather" DataType="System.String"/&gt;
+      &lt;Column Name="fldBDate" DataType="System.String"/&gt;
+      &lt;Column Name="fldDeathDate" DataType="System.String"/&gt;
+      &lt;Column Name="fldObjectId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldUserId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldOrganId" DataType="System.Int32"/&gt;
+      &lt;Column Name="fldDate" DataType="System.DateTime"/&gt;
+      &lt;Column Name="fldStatus" DataType="System.Byte"/&gt;
+      &lt;Column Name="fldStatusName" DataType="System.String"/&gt;
+      &lt;Column Name="fldTabaghe" DataType="System.Byte"/&gt;
+    &lt;/TableDataSource&gt;
+    &lt;Parameter Name="barcode" DataType="System.String" AsString=""/&gt;
+    &lt;Parameter Name="Vagon_Keshesh" DataType="System.String" AsString=""/&gt;
+  &lt;/Dictionary&gt;
+  &lt;ReportPage Name="Page1" BottomMargin="0" Watermark.Font="Arial, 60pt"&gt;
+    &lt;ReportTitleBand Name="ReportTitle1" Width="718.2" Height="85.05"&gt;
+      &lt;TextObject Name="Text12" Left="4.73" Top="9.45" Width="132.3" Height="28.35" Text="تاریخ چاپ :[prs_GetDate.fldTarikh]&amp;#13;&amp;#10;" HorzAlign="Justify" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt"/&gt;
+      &lt;TextObject Name="Text13" Left="4.73" Top="37.8" Width="132.3" Height="28.35" Text="زمان چاپ: [prs_GetDate.fldTime]" HorzAlign="Justify" VertAlign="Center" RightToLeft="true" Font="RasaFont, 9pt"/&gt;
+      &lt;TextObject Name="Text1" Left="288.22" Top="47.25" Width="122.85" Height="18.9" Text="سند مالکیت" HorzAlign="Center" VertAlign="Center" Font="RasaFont, 12pt, style=Bold"/&gt;
+    &lt;/ReportTitleBand&gt;
+    &lt;DataBand Name="Data4" Top="89.09" Width="718.2" Height="728.84"&gt;
+      &lt;TableObject Name="Table3" Left="5.58" Width="707.05" Height="605.18"&gt;
+        &lt;TableColumn Name="Column9" Width="147.2"/&gt;
+        &lt;TableColumn Name="Column10" Width="496.85"/&gt;
+        &lt;TableColumn Name="Column11" Width="63"/&gt;
+        &lt;TableRow Name="Row11" Height="226.8"&gt;
+          &lt;TableCell Name="Cell70" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt" ColSpan="3"&gt;
+            &lt;TextObject Name="Text61" Left="550.02" Top="11.4" Width="147.44" Height="28.35" Text="مشخصات مالک:" VertAlign="Center" RightToLeft="true" Font="RasaFont, 16pt, style=Bold"/&gt;
+            &lt;TextObject Name="Text62" Left="3.21" Top="44.37" Width="694.22" Height="137.93" Text="نام: [spr_tblGhabrInfoSelect.fldName]  نام خانوادگی: [spr_tblGhabrInfoSelect.fldFamily]  نام پدر: [spr_tblGhabrInfoSelect.fldNameFather]&amp;#13;&amp;#10;شماره شناسنامه:  تاریخ تولد: [spr_tblGhabrInfoSelect.fldBDate] &amp;#13;&amp;#10;طبقه: [spr_tblGhabrInfoSelect.fldTabaghe]" AutoShrink="FontSize" HorzAlign="Justify" RightToLeft="true" Font="RasaFont, 12pt" LineHeight="34.02"&gt;
+              &lt;Formats&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+              &lt;/Formats&gt;
+            &lt;/TextObject&gt;
+          &lt;/TableCell&gt;
+          &lt;TableCell Name="Cell71" Border.Lines="All" RightToLeft="true" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell72" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row12" Height="189.38"&gt;
+          &lt;TableCell Name="Cell73" Border.Lines="All" Text="&amp;#13;&amp;#10;&amp;#13;&amp;#10;" RightToLeft="true" Font="RasaFont, 10pt" ColSpan="3"&gt;
+            &lt;BarcodeObject Name="Barcode7" Left="18.9" Top="9.45" Width="148" Height="166" Text="https://www.google.com/maps?q=36.3818,54.913" AllowExpressions="true" Barcode="QR Code" Barcode.ErrorCorrection="L" Barcode.Encoding="UTF8" Barcode.QuietZone="true"/&gt;
+          &lt;/TableCell&gt;
+          &lt;TableCell Name="Cell74" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+          &lt;TableCell Name="Cell75" Border.Lines="All" Font="RasaFont, 10pt"/&gt;
+        &lt;/TableRow&gt;
+        &lt;TableRow Name="Row13" Height="189"&gt;
+          &lt;TableCell Name="Cell76" Border.Lines="All" Font="RasaFont, 10pt" ColSpan="3"&gt;
+            &lt;TextObject Name="Text63" Left="9.45" Top="9.45" Width="689.85" Height="160.65" Text="این شخص می تواند با شرایط ذیل به مشارٌالیه واگذار نماید تا مورد استفاده خود و فامیل درجه یک سببی یا نسبی قرار دهد.&amp;#13;&amp;#10;الف: فامیل درجه یک سببی یا نسبی عبارتند از: فرزند، برادر، خواهر، همسر، پدر و مادر خود و همسر&amp;#13;&amp;#10;ب: متقاضی متهد می شود هزینه حمل، تقسیل، تدفین و سایر مخارج مربوطه را طبق تعرفه سازمان هنگام استفاده بپردازد&amp;#13;&amp;#10;ج: مسئولیت مربوط به صحت موارد اعلام شده بعهده متقاضی بوده و فقط اسامی اعلام شده حق استفاده از قبر را خواهند داشت. در غیر این صورت از دفن جلوگیری به عمل خواهد آمد&amp;#13;&amp;#10;" HorzAlign="Right" Font="RasaFont, 12pt" LineHeight="34.02"&gt;
+              &lt;Formats&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+                &lt;GeneralFormat/&gt;
+              &lt;/Formats&gt;
+            &lt;/TextObject&gt;
+          &lt;/TableCell&gt;
+          &lt;TableCell Name="Cell77" Font="Arial, 10pt"/&gt;
+          &lt;TableCell Name="Cell78" Border.Lines="All" Font="Arial, 10pt"/&gt;
+        &lt;/TableRow&gt;
+      &lt;/TableObject&gt;
+    &lt;/DataBand&gt;
+  &lt;/ReportPage&gt;
+&lt;/Report&gt;
+</value>
+  </data>
+</root>

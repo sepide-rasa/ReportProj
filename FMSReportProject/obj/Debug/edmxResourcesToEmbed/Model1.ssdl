@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="RasaFMSPayRollDBModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <Function Name="spr_Pay_RptFishEydi" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Year" Type="smallint" Mode="In" />
+    <Parameter Name="Month" Type="tinyint" Mode="In" />
+    <Parameter Name="NobatPardakht" Type="tinyint" Mode="In" />
+    <Parameter Name="Personal" Type="int" Mode="In" />
+  </Function>
+  <EntityContainer Name="RasaFMSPayRollDBModelStoreContainer" />
+</Schema>
